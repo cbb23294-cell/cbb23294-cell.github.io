@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-29T11:58:20Z",
+    "activity_generated_at": "2026-11-29T12:00:35Z",
     "empty_reasons": {
       "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
@@ -110,7 +110,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/help-cooldown.json…"
       ],
       "open": 6,
-      "status_updated": "2026-11-29T11:57:34Z",
+      "status_updated": "2026-11-29T11:58:25Z",
       "total": 88,
       "workstream": "pool-optimization"
     },
@@ -153,7 +153,7 @@
     }
   ],
   "claimed_now": [],
-  "content_latest_at": "2026-11-29T11:57:34Z",
+  "content_latest_at": "2026-11-29T11:58:25Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -186,8 +186,8 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-29T11:58:21Z",
-  "generated_at_utc": "2026-11-29T11:58:21Z",
+  "generated_at": "2026-11-29T12:00:35Z",
+  "generated_at_utc": "2026-11-29T12:00:35Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -255,7 +255,10 @@
   },
   "pool": {
     "cap": 45,
-    "disabled": [],
+    "disabled": [
+      "xingchi-7",
+      "xingchi-8"
+    ],
     "entries": [
       {
         "cap": 1000,
@@ -1235,8 +1238,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-7",
         "used": 60
@@ -1251,8 +1254,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-8",
         "used": 56
@@ -1450,14 +1453,17 @@
         "used": 0
       }
     ],
-    "healthy_entries": 149,
+    "healthy_entries": 147,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "pool_health": {
     "cap": 45,
-    "disabled": [],
+    "disabled": [
+      "xingchi-7",
+      "xingchi-8"
+    ],
     "entries": [
       {
         "cap": 1000,
@@ -2437,8 +2443,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-7",
         "used": 60
@@ -2453,8 +2459,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-8",
         "used": 56
@@ -2652,14 +2658,14 @@
         "used": 0
       }
     ],
-    "healthy_entries": 149,
+    "healthy_entries": 147,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "recent_completions": [
     {
-      "age_sec": 100702,
+      "age_sec": 100837,
       "board_zh": "池优化",
       "completed_at": "2026-11-28T07:59:58Z",
       "completed_by": "pool-optimization-seat-1-8168-24c8c2fb",
@@ -2671,7 +2677,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 132040,
+      "age_sec": 132175,
       "board_zh": "运维",
       "completed_at": "2026-11-27T23:17:40Z",
       "completed_by": "pool-optimization",
@@ -2683,7 +2689,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 174866,
+      "age_sec": 175000,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:23:54Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2695,7 +2701,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 174994,
+      "age_sec": 175129,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:21:46Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2707,7 +2713,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 177538,
+      "age_sec": 177673,
       "board_zh": "安全",
       "completed_at": "2026-11-27T10:39:21Z",
       "completed_by": "security-seat-1-23279-f017f1b6",
@@ -2719,7 +2725,7 @@
       "workstream": "security"
     },
     {
-      "age_sec": 183363,
+      "age_sec": 183498,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-11-27T09:02:17Z",
       "completed_by": "cloud-script-migration-seat-1-4101-27c65d51",
@@ -2731,7 +2737,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 184529,
+      "age_sec": 184664,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T08:42:51Z",
       "completed_by": null,
@@ -2743,7 +2749,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 191376,
+      "age_sec": 191511,
       "board_zh": "运维",
       "completed_at": "2026-11-27T06:48:44Z",
       "completed_by": "operations-seat-1-2005-0cf7b677",
@@ -2755,7 +2761,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 195292,
+      "age_sec": 195427,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:43:28Z",
       "completed_by": "cloud-script-migration",
@@ -2767,7 +2773,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 197454,
+      "age_sec": 197589,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:07:26Z",
       "completed_by": "float",
@@ -2846,7 +2852,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T11:57:34Z"
+        "updated": "2026-11-29T11:58:25Z"
       },
       "tasks": {
         "done": 82,
