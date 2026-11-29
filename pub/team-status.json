@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-29T01:41:09Z",
+    "activity_generated_at": "2026-11-29T01:43:50Z",
     "empty_reasons": {
       "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
@@ -186,8 +186,8 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-29T01:41:10Z",
-  "generated_at_utc": "2026-11-29T01:41:10Z",
+  "generated_at": "2026-11-29T01:43:51Z",
+  "generated_at_utc": "2026-11-29T01:43:51Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -255,7 +255,10 @@
   },
   "pool": {
     "cap": 45,
-    "disabled": [],
+    "disabled": [
+      "xingchi-4",
+      "xingchi-6"
+    ],
     "entries": [
       {
         "cap": 1000,
@@ -1015,7 +1018,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -1023,7 +1026,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -1031,7 +1034,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -1039,7 +1042,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 1000,
@@ -1235,8 +1238,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-4",
         "used": 54
@@ -1251,8 +1254,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-6",
         "used": 59
@@ -1450,14 +1453,17 @@
         "used": 0
       }
     ],
-    "healthy_entries": 149,
+    "healthy_entries": 147,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "pool_health": {
     "cap": 45,
-    "disabled": [],
+    "disabled": [
+      "xingchi-4",
+      "xingchi-6"
+    ],
     "entries": [
       {
         "cap": 1000,
@@ -2217,7 +2223,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -2225,7 +2231,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -2233,7 +2239,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 300,
@@ -2241,7 +2247,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 82
+        "used": 83
       },
       {
         "cap": 1000,
@@ -2437,8 +2443,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-4",
         "used": 54
@@ -2453,8 +2459,8 @@
       },
       {
         "cap": 200000,
-        "enabled": true,
-        "healthy": true,
+        "enabled": false,
+        "healthy": false,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-6",
         "used": 59
@@ -2652,14 +2658,14 @@
         "used": 0
       }
     ],
-    "healthy_entries": 149,
+    "healthy_entries": 147,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "recent_completions": [
     {
-      "age_sec": 63671,
+      "age_sec": 63831,
       "board_zh": "池优化",
       "completed_at": "2026-11-28T07:59:58Z",
       "completed_by": "pool-optimization-seat-1-8168-24c8c2fb",
@@ -2671,7 +2677,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 95009,
+      "age_sec": 95169,
       "board_zh": "运维",
       "completed_at": "2026-11-27T23:17:40Z",
       "completed_by": "pool-optimization",
@@ -2683,7 +2689,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 137834,
+      "age_sec": 137995,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:23:54Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2695,7 +2701,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 137963,
+      "age_sec": 138123,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:21:46Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2707,7 +2713,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 140507,
+      "age_sec": 140668,
       "board_zh": "安全",
       "completed_at": "2026-11-27T10:39:21Z",
       "completed_by": "security-seat-1-23279-f017f1b6",
@@ -2719,7 +2725,7 @@
       "workstream": "security"
     },
     {
-      "age_sec": 146332,
+      "age_sec": 146492,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-11-27T09:02:17Z",
       "completed_by": "cloud-script-migration-seat-1-4101-27c65d51",
@@ -2731,7 +2737,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 147498,
+      "age_sec": 147658,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T08:42:51Z",
       "completed_by": null,
@@ -2743,7 +2749,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 154345,
+      "age_sec": 154505,
       "board_zh": "运维",
       "completed_at": "2026-11-27T06:48:44Z",
       "completed_by": "operations-seat-1-2005-0cf7b677",
@@ -2755,7 +2761,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 158261,
+      "age_sec": 158421,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:43:28Z",
       "completed_by": "cloud-script-migration",
@@ -2767,7 +2773,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 160423,
+      "age_sec": 160583,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:07:26Z",
       "completed_by": "float",
