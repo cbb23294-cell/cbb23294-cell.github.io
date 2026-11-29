@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-29T01:46:25Z",
+    "activity_generated_at": "2026-11-29T01:48:40Z",
     "empty_reasons": {
       "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
@@ -95,7 +95,7 @@
       "name_zh": "云脚本迁移",
       "next_open": [],
       "open": 0,
-      "status_updated": "2026-11-29T01:32:52Z",
+      "status_updated": "2026-11-29T01:48:38Z",
       "total": 25,
       "workstream": "cloud-script-migration"
     },
@@ -110,7 +110,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/help-cooldown.json…"
       ],
       "open": 6,
-      "status_updated": "2026-11-29T01:46:16Z",
+      "status_updated": "2026-11-29T01:47:26Z",
       "total": 88,
       "workstream": "pool-optimization"
     },
@@ -123,7 +123,7 @@
         "[inputs: fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.2…"
       ],
       "open": 1,
-      "status_updated": "2026-11-29T01:32:20Z",
+      "status_updated": "2026-11-29T01:47:41Z",
       "total": 17,
       "workstream": "security"
     },
@@ -136,7 +136,7 @@
         "[inputs: fleet-ops/tombstone-increment-extract.json…"
       ],
       "open": 1,
-      "status_updated": "2026-11-29T01:31:30Z",
+      "status_updated": "2026-11-29T01:47:06Z",
       "total": 24,
       "workstream": "operations"
     },
@@ -147,13 +147,13 @@
       "name_zh": "空间数据",
       "next_open": [],
       "open": 0,
-      "status_updated": "2026-11-29T01:32:36Z",
+      "status_updated": "2026-11-29T01:48:22Z",
       "total": 16,
       "workstream": "spaces-data"
     }
   ],
   "claimed_now": [],
-  "content_latest_at": "2026-11-29T01:46:16Z",
+  "content_latest_at": "2026-11-29T01:48:38Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -186,8 +186,8 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-29T01:46:25Z",
-  "generated_at_utc": "2026-11-29T01:46:25Z",
+  "generated_at": "2026-11-29T01:48:40Z",
+  "generated_at_utc": "2026-11-29T01:48:40Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -255,10 +255,7 @@
   },
   "pool": {
     "cap": 45,
-    "disabled": [
-      "xingchi-4",
-      "xingchi-6"
-    ],
+    "disabled": [],
     "entries": [
       {
         "cap": 1000,
@@ -1238,11 +1235,11 @@
       },
       {
         "cap": 200000,
-        "enabled": false,
-        "healthy": false,
+        "enabled": true,
+        "healthy": true,
         "model": "gpt-6.1-sol",
-        "provider": "xingchi-4",
-        "used": 54
+        "provider": "xingchi-7",
+        "used": 0
       },
       {
         "cap": 200000,
@@ -1254,11 +1251,11 @@
       },
       {
         "cap": 200000,
-        "enabled": false,
-        "healthy": false,
+        "enabled": true,
+        "healthy": true,
         "model": "gpt-6.1-sol",
-        "provider": "xingchi-6",
-        "used": 59
+        "provider": "xingchi-8",
+        "used": 0
       },
       {
         "cap": 300,
@@ -1453,17 +1450,14 @@
         "used": 0
       }
     ],
-    "healthy_entries": 147,
+    "healthy_entries": 149,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "pool_health": {
     "cap": 45,
-    "disabled": [
-      "xingchi-4",
-      "xingchi-6"
-    ],
+    "disabled": [],
     "entries": [
       {
         "cap": 1000,
@@ -2443,11 +2437,11 @@
       },
       {
         "cap": 200000,
-        "enabled": false,
-        "healthy": false,
+        "enabled": true,
+        "healthy": true,
         "model": "gpt-6.1-sol",
-        "provider": "xingchi-4",
-        "used": 54
+        "provider": "xingchi-7",
+        "used": 0
       },
       {
         "cap": 200000,
@@ -2459,11 +2453,11 @@
       },
       {
         "cap": 200000,
-        "enabled": false,
-        "healthy": false,
+        "enabled": true,
+        "healthy": true,
         "model": "gpt-6.1-sol",
-        "provider": "xingchi-6",
-        "used": 59
+        "provider": "xingchi-8",
+        "used": 0
       },
       {
         "cap": 300,
@@ -2658,14 +2652,14 @@
         "used": 0
       }
     ],
-    "healthy_entries": 147,
+    "healthy_entries": 149,
     "ok": true,
     "reachable": true,
     "used_today": 0
   },
   "recent_completions": [
     {
-      "age_sec": 63986,
+      "age_sec": 64121,
       "board_zh": "池优化",
       "completed_at": "2026-11-28T07:59:58Z",
       "completed_by": "pool-optimization-seat-1-8168-24c8c2fb",
@@ -2677,7 +2671,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 95324,
+      "age_sec": 95459,
       "board_zh": "运维",
       "completed_at": "2026-11-27T23:17:40Z",
       "completed_by": "pool-optimization",
@@ -2689,7 +2683,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 138150,
+      "age_sec": 138285,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:23:54Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2701,7 +2695,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 138278,
+      "age_sec": 138414,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:21:46Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2713,7 +2707,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 140823,
+      "age_sec": 140958,
       "board_zh": "安全",
       "completed_at": "2026-11-27T10:39:21Z",
       "completed_by": "security-seat-1-23279-f017f1b6",
@@ -2725,7 +2719,7 @@
       "workstream": "security"
     },
     {
-      "age_sec": 146647,
+      "age_sec": 146782,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-11-27T09:02:17Z",
       "completed_by": "cloud-script-migration-seat-1-4101-27c65d51",
@@ -2737,7 +2731,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 147813,
+      "age_sec": 147948,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T08:42:51Z",
       "completed_by": null,
@@ -2749,7 +2743,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 154660,
+      "age_sec": 154795,
       "board_zh": "运维",
       "completed_at": "2026-11-27T06:48:44Z",
       "completed_by": "operations-seat-1-2005-0cf7b677",
@@ -2761,7 +2755,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 158576,
+      "age_sec": 158711,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:43:28Z",
       "completed_by": "cloud-script-migration",
@@ -2773,7 +2767,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 160738,
+      "age_sec": 160874,
       "board_zh": "运维",
       "completed_at": "2026-11-27T05:07:26Z",
       "completed_by": "float",
@@ -2809,7 +2803,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T01:32:52Z"
+        "updated": "2026-11-29T01:48:38Z"
       },
       "tasks": {
         "done": 25,
@@ -2828,7 +2822,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T01:31:30Z"
+        "updated": "2026-11-29T01:47:06Z"
       },
       "tasks": {
         "done": 23,
@@ -2852,7 +2846,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T01:46:16Z"
+        "updated": "2026-11-29T01:47:26Z"
       },
       "tasks": {
         "done": 82,
@@ -2884,7 +2878,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T01:32:20Z"
+        "updated": "2026-11-29T01:47:41Z"
       },
       "tasks": {
         "done": 16,
@@ -2908,7 +2902,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T01:32:36Z"
+        "updated": "2026-11-29T01:48:22Z"
       },
       "tasks": {
         "done": 16,
