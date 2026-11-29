@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-29T12:19:57Z",
+    "activity_generated_at": "2026-11-29T12:22:17Z",
     "empty_reasons": {
-      "claimed_now": "no open board task carries a live claim record",
+      "claimed_now": null,
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -23,15 +23,22 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-11-28T07:59:58Z",
+      "claimed_count": 3,
+      "current_task": {
+        "claimed_at": "2026-11-29T12:21:42Z",
+        "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+        "claimed_by_zh": "池优化 席位21133",
+        "claimed_for": "35秒",
+        "task_id": "pool-092",
+        "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…"
+      },
+      "cycle_started_at": "2026-11-29T12:21:42Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "35秒",
+      "elapsed_sec": 35,
+      "last_cycle_ended": "2026-11-29T12:22:12Z",
       "name_zh": "池优化",
-      "state": "idle",
+      "state": "running",
       "workstream": "pool-optimization"
     },
     {
@@ -93,14 +100,50 @@
       "done": 25,
       "escalation_latest": "2026-11-27T08:28:29Z ALERT pub_stale trigger=pub kind=collector_dead file=token-perks.json local_state=stale local_age_sec=129734…",
       "name_zh": "云脚本迁移",
-      "next_open": [],
-      "open": 0,
+      "next_open": [
+        "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md]…"
+      ],
+      "open": 1,
       "status_updated": "2026-11-29T12:12:58Z",
-      "total": 25,
+      "total": 26,
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 35,
+          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+          "claimed_by_zh": "池优化 席位21133",
+          "claimed_for": "35秒",
+          "task_id": "pool-090",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 35,
+          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+          "claimed_by_zh": "池优化 席位21133",
+          "claimed_for": "35秒",
+          "task_id": "pool-091",
+          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 35,
+          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+          "claimed_by_zh": "池优化 席位21133",
+          "claimed_for": "35秒",
+          "task_id": "pool-092",
+          "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
+          "workstream": "pool-optimization"
+        }
+      ],
       "done": 82,
       "escalation_latest": "blocked-file: out/task-086/BLOCKED.md",
       "name_zh": "池优化",
@@ -109,9 +152,9 @@
         "[gated] [inputs: llm-workers/manager.py, llm-workers/meetings/20261123T0…",
         "[inputs: llm-workers/manager.py, llm-workers/help-cooldown.json…"
       ],
-      "open": 6,
-      "status_updated": "2026-11-29T12:16:20Z",
-      "total": 88,
+      "open": 10,
+      "status_updated": "2026-11-29T12:21:43Z",
+      "total": 92,
       "workstream": "pool-optimization"
     },
     {
@@ -120,11 +163,12 @@
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "安全",
       "next_open": [
-        "[inputs: fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.2…"
+        "[inputs: fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.2…",
+        "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md]…"
       ],
-      "open": 1,
+      "open": 2,
       "status_updated": "2026-11-29T12:12:03Z",
-      "total": 17,
+      "total": 18,
       "workstream": "security"
     },
     {
@@ -133,11 +177,13 @@
       "escalation_latest": "blocked-file: out/task-023/BLOCKED.md",
       "name_zh": "运维",
       "next_open": [
-        "[inputs: fleet-ops/tombstone-increment-extract.json…"
+        "[inputs: fleet-ops/tombstone-increment-extract.json…",
+        "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+        "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…"
       ],
-      "open": 1,
+      "open": 4,
       "status_updated": "2026-11-29T12:11:57Z",
-      "total": 24,
+      "total": 27,
       "workstream": "operations"
     },
     {
@@ -145,15 +191,51 @@
       "done": 16,
       "escalation_latest": "runner exit: 1",
       "name_zh": "空间数据",
-      "next_open": [],
-      "open": 0,
+      "next_open": [
+        "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…"
+      ],
+      "open": 1,
       "status_updated": "2026-11-29T12:12:28Z",
-      "total": 16,
+      "total": 17,
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [],
-  "content_latest_at": "2026-11-29T12:16:20Z",
+  "claimed_now": [
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 35,
+      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "claimed_by_zh": "池优化 席位21133",
+      "claimed_for": "35秒",
+      "task_id": "pool-090",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 35,
+      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "claimed_by_zh": "池优化 席位21133",
+      "claimed_for": "35秒",
+      "task_id": "pool-091",
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 35,
+      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "claimed_by_zh": "池优化 席位21133",
+      "claimed_for": "35秒",
+      "task_id": "pool-092",
+      "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
+      "workstream": "pool-optimization"
+    }
+  ],
+  "content_latest_at": "2026-11-29T12:21:43Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -186,12 +268,35 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-29T12:19:58Z",
-  "generated_at_utc": "2026-11-29T12:19:58Z",
+  "generated_at": "2026-11-29T12:22:17Z",
+  "generated_at_utc": "2026-11-29T12:22:17Z",
   "live_pi_workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "token-harbor/deepseek-v4.1-flash:free": 4
+    },
+    "running": [
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21199,
+        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21200,
+        "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21202,
+        "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21203,
+        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      }
+    ],
+    "total": 4
   },
   "managers": [
     {
@@ -983,7 +1088,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 0
+        "used": 8
       },
       {
         "cap": 300,
@@ -1015,7 +1120,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -1023,7 +1128,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -1031,7 +1136,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -1039,7 +1144,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 1000,
@@ -1231,7 +1336,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 124
+        "used": 126
       },
       {
         "cap": 200000,
@@ -1239,7 +1344,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 5
+        "used": 6
       },
       {
         "cap": 200000,
@@ -1247,7 +1352,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 115
+        "used": 117
       },
       {
         "cap": 200000,
@@ -1255,7 +1360,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 5
+        "used": 7
       },
       {
         "cap": 300,
@@ -2185,7 +2290,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 0
+        "used": 8
       },
       {
         "cap": 300,
@@ -2217,7 +2322,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -2225,7 +2330,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -2233,7 +2338,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 300,
@@ -2241,7 +2346,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 171
+        "used": 174
       },
       {
         "cap": 1000,
@@ -2433,7 +2538,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 124
+        "used": 126
       },
       {
         "cap": 200000,
@@ -2441,7 +2546,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 5
+        "used": 6
       },
       {
         "cap": 200000,
@@ -2449,7 +2554,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 115
+        "used": 117
       },
       {
         "cap": 200000,
@@ -2457,7 +2562,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 5
+        "used": 7
       },
       {
         "cap": 300,
@@ -2659,7 +2764,43 @@
   },
   "recent_completions": [
     {
-      "age_sec": 101998,
+      "age_sec": 4,
+      "board_zh": "池优化",
+      "completed_at": "2026-11-29T12:22:12Z",
+      "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "completed_by_zh": "池优化 席位21133",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-090",
+      "task_no": 90,
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 16,
+      "board_zh": "池优化",
+      "completed_at": "2026-11-29T12:22:00Z",
+      "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "completed_by_zh": "池优化 席位21133",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-091",
+      "task_no": 91,
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 30,
+      "board_zh": "池优化",
+      "completed_at": "2026-11-29T12:21:46Z",
+      "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "completed_by_zh": "池优化 席位21133",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-092",
+      "task_no": 92,
+      "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 102138,
       "board_zh": "池优化",
       "completed_at": "2026-11-28T07:59:58Z",
       "completed_by": "pool-optimization-seat-1-8168-24c8c2fb",
@@ -2671,7 +2812,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 133336,
+      "age_sec": 133476,
       "board_zh": "运维",
       "completed_at": "2026-11-27T23:17:40Z",
       "completed_by": "pool-optimization",
@@ -2683,7 +2824,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 176162,
+      "age_sec": 176302,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:23:54Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2695,7 +2836,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 176291,
+      "age_sec": 176430,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:21:46Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2707,7 +2848,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 178835,
+      "age_sec": 178975,
       "board_zh": "安全",
       "completed_at": "2026-11-27T10:39:21Z",
       "completed_by": "security-seat-1-23279-f017f1b6",
@@ -2719,7 +2860,7 @@
       "workstream": "security"
     },
     {
-      "age_sec": 184659,
+      "age_sec": 184799,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-11-27T09:02:17Z",
       "completed_by": "cloud-script-migration-seat-1-4101-27c65d51",
@@ -2731,7 +2872,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 185825,
+      "age_sec": 185965,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T08:42:51Z",
       "completed_by": null,
@@ -2741,42 +2882,6 @@
       "task_no": 86,
       "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
       "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 192672,
-      "board_zh": "运维",
-      "completed_at": "2026-11-27T06:48:44Z",
-      "completed_by": "operations-seat-1-2005-0cf7b677",
-      "completed_by_zh": "运维 席位2005",
-      "completed_ts_source": "done",
-      "task_id": "oper-024",
-      "task_no": 24,
-      "title": "[inputs: llm-workers/tasks/operations/out/task-022/audit-report.md…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 196589,
-      "board_zh": "运维",
-      "completed_at": "2026-11-27T05:43:28Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
-      "completed_ts_source": "done",
-      "task_id": "oper-022",
-      "task_no": 22,
-      "title": "[inputs: llm-workers/event_stream.jsonl, fleet-ops/board-store-slim.json…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 198751,
-      "board_zh": "运维",
-      "completed_at": "2026-11-27T05:07:26Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
-      "completed_ts_source": "done",
-      "task_id": "oper-021",
-      "task_no": 21,
-      "title": "[inputs: llm-workers/help_dispatches.jsonl, llm-workers/event_stream.jso…",
-      "workstream": "operations"
     }
   ],
   "tracked_jobs": {
@@ -2786,12 +2891,61 @@
     "total": 58
   },
   "workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "token-harbor/deepseek-v4.1-flash:free": 4
+    },
+    "running": [
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21199,
+        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21200,
+        "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21202,
+        "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+      },
+      {
+        "model": "token-harbor/deepseek-v4.1-flash:free",
+        "pid": 21203,
+        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      }
+    ],
+    "total": 4
   },
-  "workers_detail": [],
-  "workers_running": [],
+  "workers_detail": [
+    {
+      "count": 4,
+      "model": "token-harbor/deepseek-v4.1-flash:free"
+    }
+  ],
+  "workers_running": [
+    {
+      "model": "token-harbor/deepseek-v4.1-flash:free",
+      "pid": 21199,
+      "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+    },
+    {
+      "model": "token-harbor/deepseek-v4.1-flash:free",
+      "pid": 21200,
+      "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+    },
+    {
+      "model": "token-harbor/deepseek-v4.1-flash:free",
+      "pid": 21202,
+      "title": "[code] [boss-accept]  Worker model grouping: per-kind candidate groups with in-g"
+    },
+    {
+      "model": "token-harbor/deepseek-v4.1-flash:free",
+      "pid": 21203,
+      "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+    }
+  ],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -2808,8 +2962,13 @@
       "tasks": {
         "done": 25,
         "exists": true,
-        "next_open": [],
-        "open": 0
+        "next_open": [
+          {
+            "full": true,
+            "title": "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] rc=124 attribution for all five manager lines + restart-entry audit [est:30m] | Meeting ruling 2026-11-29 (baseline item A8): supervisor-state today shows last_rc=124 for the float, migration, operations, security and spaces manager jobs, but the security line's own log shows a clean 'nothing to do' exit - one rc value is being read as five different realities. Do: (1) per line, correlate supervisor state, manager log and child-process exits for the same run and attribute each 124 (idle-but-slow wrapper, genuine work timeout, wrapper error, stale state) - a guest hypothesis 'process leak, not backlog' is UNVERIFIED, test it, do not quote it; (2) fix only the attributed cause per line, never a blanket timeout raise; (3) audit every proxy restart entry point in the fleet and confirm each goes through restart_proxy.sh with its drain guard (meeting correction to baseline A10: the guard already landed 2026-11-26 - hunt bypasses, do not rebuild it). Deliverable: rc124-attribution.md in this workstream with per-line verdicts and evidence pointers. Metrics: lines with a written attribution - baseline 1 of 5 (security, by its log); target 5 of 5, plus restart entries inventoried with zero unguarded paths. Recheck 2026-12-02. | exists: rc124-attribution.md"
+          }
+        ],
+        "open": 1
       }
     },
     "operations": {
@@ -2831,9 +2990,17 @@
           {
             "full": true,
             "title": "[code] [boss-accept] [inputs: fleet-ops/tombstone-increment-extract.json, llm-workers/meetings/20261127-recurrence-note.md, fleet-ops/recurrence-meeting-datapack-20261127.md] Tombstone burst attribution (recurrence-meeting ruling 2026-11-27, note meetings/20261127-recurrence-note.md ruling 2) [est:30m] | Attribute the 2026-11-27 tombstone burst: 2802 vanished records, each id minted once, first_seen 2026-11-27T04:07:02Z..04:13Z, all on the pool-optimization (1868) and operations (934) boards, texts are historical tasks. The staged extract carries every burst record (id, ws, fingerprint, first/last seen, text head). For the burst as a whole and for a 20-record sample: name the minting writer and mechanism (which process, which sync call, which board content it parsed), using supervisor cycle logs and the code versions in force (input-gate patch ~03:50Z, EXEC_RE fix ~04:06Z, the boss's verification batch 04:07-04:13Z). Distinguish production-cycle minting from verification-side effects with evidence, not plausibility. Tombstones stay archived: do not delete or edit the store; end with a disposition proposal for the 2026-11-29 recheck (keep / cold-archive compaction) and, if the mechanism can still mint, a guard proposal. Deliverable: out/<task>/attribution.md, first line exactly: # Tombstone attribution. Metric: burst mechanism named with log/code evidence; sample attribution 20/20; due 2026-11-29; recheck 2026-12-03. | selftest:# Tombstone attribution (claimed-by pool-optimization 2026-11-27T23:17:13Z) (completion claimed by pool-optimization 2026-11-27T23:17:41Z - pending boss acceptance)"
+          },
+          {
+            "full": true,
+            "title": "[code] [inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect-and-upgrade.md] Digest five-face work inventory: kill the open-count-only caliber [est:40m] | Meeting ruling 2026-11-29 (baseline item A1 adopted): the boss reported 'basically no work' from open=3 while 5 tasks sat pending-boss, 8 ledger items stood un-eradicated and 3 promises were overdue. Extend the EXISTING oper-009 digest (no new report, no new file) to carry five reconciled faces every cycle: open tasks, pending-boss tasks with age, un-eradicated ledger items, overdue promises, live production anomalies - deduplicated by task or problem-class link. Retirement: the open-count-only work caliber everywhere it is quoted. Metrics: digest faces reconciled against board-store.json and PROBLEM-LEDGER.md - baseline 0 of 5 faces present; target 5 of 5 with zero unexplained differences. Recheck 2026-12-02. | selftest:# Five-face reconciliation"
+          },
+          {
+            "full": true,
+            "title": "[code] [inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect-and-upgrade.md] Wake-to-report closure: a boss-wake event is not done until disposition + report are on it [est:30m] | Meeting ruling 2026-11-29 (baseline item A4, corrected by the floor: the wake-to-report budget is ALREADY ruled at <=5 min, do not re-invent it). LAND in the existing event lifecycle + digest: every boss-wake event gains disposition fields (owning task, check result, user-report evidence pointer); the digest lists wakes with no disposition, dispositions with no report, and reports with no measured evidence. First step is measurement only: replay the last 7 days of the event stream and publish the current closure rate as the baseline inside the deliverable. Metrics: wake closure rate - baseline from the 7-day replay (to be measured, not guessed); target 100 percent of wakes carrying disposition + report evidence, report latency tracked against the standing <=5 min rule. Recheck 2026-12-06. | selftest:# Wake-closure replay"
           }
         ],
-        "open": 1
+        "open": 4
       }
     },
     "pool-optimization": {
@@ -2844,9 +3011,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-11-29T12:16:20Z"
+        "tasks_open": 3,
+        "tasks_total": 3,
+        "updated": "2026-11-29T12:21:43Z"
       },
       "tasks": {
         "done": 82,
@@ -2865,7 +3032,7 @@
             "title": "[code] [boss-accept] [inputs: llm-workers/manager.py, llm-workers/help-cooldown.json, llm-workers/help_dispatches.jsonl, llm-workers/meetings/20261127-help-merge-note.md, llm-workers/event_stream.jsonl] Help-evidence integrity fix (boss filing 2026-11-27, from the user's status check): two measured defects in the help machinery's EVIDENCE layer (the dispatch machinery itself works - 111 re-dispatch log lines 2026-11-24..26). | (1) CLASSIFIER MISFIRE: the production help-cooldown.json record for the 2026-11-26T18:18Z task-018 cycle carries class=selftest for a REAL production help failure (providers=[wusrouter], fails=153) - record_help_failure's classification keys off marker words in the task text (clou-018's acceptance text contains 'selftest'). Classification must come from the failure's own evidence (attempt outcomes / exit / selftest run attached to THIS dispatch), never from task-text wording; unclassifiable = unknown. (2) ATTRIBUTION VOID: help_dispatches.jsonl holds 150 rows (2026-11-24T12:14Z..2026-11-26T18:18Z), ALL dispatch_path=manual and ALL verdict=no_advance - zero rows recorded as idle_sweep although the idle sweep runs every watch cycle and cross-line help demonstrably happened. Either the sweep never dispatches or its provenance is lost before the writer runs; find which, fix it so the dispatch decision's provenance (assigner + dispatch_path + dispatch_timestamp, pool-054 amendment 3) is carried INTO the event at dispatch time. (3) SEGMENT 3 - THE MERGE (help-merge meeting amendment 2026-11-27): re-dispatch candidate selection gains idle float-seat capacity (idle help's idea folded into re-dispatch per the user's order); float_sweep's standalone dispatch retires or folds ONLY per the operations forensics verdict (oper-021, ruling 2) - never before that verdict; the help verdict readback merges into the re-dispatch verdict path; the help_dispatches writer becomes the unified event source. This task does NOT unfreeze pool-054. Deliverable: out/<task>/deliverable.md whose FIRST LINE is exactly: # Help-evidence integrity - carrying the drill evidence and the 10-event production sample. Acceptance (production-path evidence, no marker-only claims): (a) a drill task whose text contains the word 'selftest' but whose help attempt fails upstream records class=upstream (or unknown), never selftest; (b) the next 10 production help events carry dispatch_path values matching their true trigger, with at least one idle_sweep row if the sweep fires in that window - or a written finding, backed by sweep logs, that the sweep genuinely never had an eligible moment, itself then filed as the next defect; (c) segment 3: production evidence that a re-dispatch drew on an idle float seat and the dispatch event carries its provenance; dispatch entry points go 2 -> 1; (d) manager selftest + manager-watch selftest full pass. Recheck 2026-12-03. | selftest:# Help-evidence integrity (claimed-by pool-optimization-seat-1-7061-1d0310a7 2026-11-27T11:23:35Z) (completion claimed by pool-optimization-seat-1-7061-1d0310a7 2026-11-27T11:23:56Z - pending boss acceptance)"
           }
         ],
-        "open": 6
+        "open": 10
       }
     },
     "security": {
@@ -2887,9 +3054,13 @@
           {
             "full": true,
             "title": "[code] [boss-accept] [inputs: fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.249ef543cde2.drift, fleet-ops/drift-evidence-copies/control.json.20261126T122552Z.b897a081a05b.drift, llm-workers/meetings/20261127-recurrence-note.md, fleet-ops/recurrence-meeting-datapack-20261127.md, llm-workers/control.json] Config-drift writer forensics (recurrence-meeting ruling 2026-11-27, ruling 3) [est:40m] | The sentinel reverted 21 config drifts since 2026-11-22 and the writer is still unknown. Staged evidence: the only two preserved drift byte-files (both control.json) - preservation covering 2 of 21 events is itself a finding to record. For each of the 21 config.drift_reverted events (timestamps in the event stream; ask operations for the extract if you cannot read it staged): correlate preserved bytes, blessed sha history and manager cycle timing; verdict per event = writer named / bypass class named / unknown with the missing evidence named. Then state the single-writer convergence design (who may write control.json and its sibling configs, how the write is authorized and read back) - design only, no production change in this task. Deliverable: out/<task>/drift-forensics.md, first line exactly: # Config-drift forensics. Metric: 21/21 events carry a verdict; unknowns name their missing evidence; due 2026-11-29; recheck 2026-12-03. | selftest:# Config-drift forensics (claimed-by security-seat-1-23279-f017f1b6 2026-11-27T10:38:26Z) (completion claimed by security-seat-1-23279-f017f1b6 2026-11-27T10:39:22Z - pending boss acceptance)"
+          },
+          {
+            "full": true,
+            "title": "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Config write-entrance and freeze-ownership audit for control.json [est:30m] | Meeting ruling 2026-11-29 (baseline item A12, narrowed by the floor: no writer census exists yet, so measure before redesigning). Do: (1) census every writer of control.json and the blessed set over the last 7 days from the event stream and file history - who wrote, through which entrance, blessed or reverted (drift count is the baseline: 4th unblessed drift on 2026-11-26, another sentinel revert this morning 2026-11-29); (2) list every live freeze marker with owner, reason and release condition - ownerless or condition-met freezes get a named disposition proposal for the boss, do not lift them yourself; (3) verify in an ISOLATED copy (never the production stream or config): legal change lands and blesses, unblessed change is reverted with an event, stale freeze with met condition can be released through the ruled path. Deliverable: config-write-audit.md in this workstream. HARD BANS: do not edit control.json or blessed files; do not restart any production service. Metrics: write entrances with an event-trail - baseline unmeasured, drift recurring; target every production write entrance named with its trail, zero unnamed entrances. Recheck 2026-12-06. | exists: config-write-audit.md"
           }
         ],
-        "open": 1
+        "open": 2
       }
     },
     "spaces-data": {
@@ -2907,8 +3078,13 @@
       "tasks": {
         "done": 16,
         "exists": true,
-        "next_open": [],
-        "open": 0
+        "next_open": [
+          {
+            "full": true,
+            "title": "[code] [boss-accept] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the ai-quota catalogue publish chain end-to-end + three-clock stall probe [est:50m] | Meeting ruling 2026-11-29 (winning point vs baseline: the baseline scheduled this for 12-02 and saw only the import side; the floor proved the chain has TWO breaks - the publish end has produced nothing since 2026-11-25 AND the import refusal only got logged tonight - and the catalogue has been frozen 4 days, so recovery is P0-paced, not 12-02). Owner: spaces-data. Actor for the publish-end repair: cloud-script-migration (cross-line dependency stated here per the owner/actor rule; acceptance stays with the boss). Do: (1) locate and fix the publish-end break so a fresh ai-quota-catalog.json is produced by the normal path (the publish side was left off InstaBox migration - find where it actually lives now); (2) prove one real new datum travels source to published file to space import to page-visible, with the three clocks (source time, publish success time, import-visible time) recorded separately - never stamp a fresh date on stale data; (3) add a stall probe feeding the EXISTING oper-009 digest: catalogue age beyond its own 26h freshness window raises a digest flag the same cycle. Retirement: manual date patching and 'verified in an interactive shell' as publish acceptance. Metrics: catalogue generatedAt - baseline frozen at 2026-11-25T04:44:06Z, entry dates stuck at 2026-11-26; target end-to-end fresh within one publish cycle and stall flag proven by replaying the 11-25 freeze sample. Recheck 2026-11-30. | selftest:# Three-clock end-to-end proof"
+          }
+        ],
+        "open": 1
       }
     }
   }
