@@ -1,32 +1,50 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-29T08:42:38Z",
+  "generatedAt": "2026-11-29T10:44:08Z",
   "judged": true,
   "round": "freebie-scan",
   "deals": [
     {
-      "title": "中国电信 TeleAgent 免费云电脑及积分",
-      "summary": "免费领取4核8G云电脑及6000积分，首登3000积分有效至2027年2月。",
+      "title": "TeleAgent 免费领取4核8G云电脑与6000积分",
+      "summary": "手机号登录可领免费云电脑权益及6000积分，其中首登3000积分有效至2027年2月。",
       "category": "云与算力",
       "sourceKey": "linuxdo",
       "url": "https://linux.do/t/topic/3201913",
       "conditions": [
-        "需注册"
+        "需手机号登录",
+        "需等待资源分配",
+        "其中3000积分为首次登录赠送，另3000积分为本月赠礼"
       ],
       "isHot": true
     },
     {
-      "title": "Tebi.io 50G 免费对象存储",
-      "summary": "Tebi.io提供合计50G免费对象存储，需至少选择两个存储地点。",
+      "title": "Tebi.io 免费50G对象存储",
+      "summary": "免费提供50G对象存储空间，使用时至少选择两个存储地点。",
       "category": "云与算力",
       "sourceKey": "linuxdo",
       "url": "https://linux.do/t/topic/23970",
-      "conditions": [],
+      "conditions": [
+        "需至少选择两个存储地点"
+      ],
       "isHot": false
     },
     {
-      "title": "Viddit AI 新账号赠送视频生成积分",
-      "summary": "新账号赠送的积分可用于免费生成一次4秒、480p的短片。",
+      "title": "LinkAGI 新用户免费领取5元API额度",
+      "summary": "新用户注册、加入QQ群并在原帖留言，经客服核对后可获5元API额度。",
+      "category": "AI 与 API",
+      "sourceKey": "v2ex",
+      "url": "https://www.v2ex.com/t/1260660#reply3",
+      "conditions": [
+        "需注册",
+        "限新用户",
+        "需加入QQ群342205412",
+        "需在原帖留言并经客服核对"
+      ],
+      "isHot": false
+    },
+    {
+      "title": "Viddit AI 新账号赠送一次视频生成额度",
+      "summary": "新账号赠送积分，可用于生成一次4秒、480p的AI短片。",
       "category": "AI 与 API",
       "sourceKey": "v2ex",
       "url": "https://www.v2ex.com/t/1260643#reply0",
@@ -37,20 +55,35 @@
       "isHot": false
     },
     {
-      "title": "Zooproxy 动态住宅IP免费流量兑换",
-      "summary": "注册后可在控制台凭兑换码免费领取动态住宅IP流量，摘要未注明流量大小。",
-      "category": "其他福利",
+      "title": "Proxy001 注册赠送500M动态住宅IP流量",
+      "summary": "新用户注册即送500M动态住宅IP流量，无需充值；另有1G流量兑换码先到先得。",
+      "category": "开发工具",
+      "sourceKey": "v2ex",
+      "url": "https://www.v2ex.com/t/1260555#reply1",
+      "conditions": [
+        "需注册",
+        "500M注册赠送流量限新用户",
+        "额外1G流量兑换码先到先得，兑完即止"
+      ],
+      "isHot": false,
+      "content": "1. 注册即送 500M 动态流量 新用户注册后自动到账，住宅动态 IP 可直接跑测试，不用先充值。 2. 额外放出 4 个 1G 流量 CDK 兑换码，先到先得，兑完即止： CDK 1：[TLI0OUHH28OL4GYLGUDDI1KHV7EDGFDX] CDK 2：[2VWCRJOIVW14W0UIPPN48M535IUJ53KA] CDK 3：[EJ2C4VPMA6PL80JPGW231YBA8TF67OAR]"
+    },
+    {
+      "title": "Zooproxy 免费兑换动态住宅IP流量",
+      "summary": "注册后可在控制台使用公布的CDK免费兑换动态住宅IP流量，摘要未注明流量大小。",
+      "category": "开发工具",
       "sourceKey": "v2ex",
       "url": "https://www.v2ex.com/t/1260410#reply0",
       "conditions": [
-        "需注册"
+        "需注册",
+        "需在控制台兑换CDK"
       ],
       "isHot": false,
       "content": "✅再免费送动态住宅 ip 流量，注册，进入控制台找到 cdk 兑换即可\nCZM9-JT8S-WGPA 833T-5NGE-J3WU RBKL-HLBB-3SML H2GU-9QLA-3QDR HXH5-KJHF-ACKE"
     },
     {
       "title": "Bread and Fred 限时免费领取",
-      "summary": "限时免费领取游戏《Bread and Fred》。",
+      "summary": "Epic限时免费领取《Bread and Fred》。",
       "category": "游戏",
       "sourceKey": "epic",
       "url": "https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362",
@@ -61,25 +94,27 @@
     },
     {
       "title": "NodeWarden 免费自建密码管理器",
-      "summary": "可在Cloudflare Workers上免费自建兼容Bitwarden的NodeWarden密码管理器。",
+      "summary": "可在Cloudflare Workers上免费自建兼容Bitwarden的私人密码管理器。",
       "category": "软件限免",
       "sourceKey": "appinn",
       "url": "https://www.appinn.com/nodewarden-update-1/",
-      "conditions": [],
+      "conditions": [
+        "需自行部署到Cloudflare Workers"
+      ],
       "isHot": false
     },
     {
-      "title": "PVE 开源免费虚拟化平台",
-      "summary": "免费使用开源虚拟化平台 PVE，在一台电脑或服务器上创建和管理多台虚拟机。",
-      "category": "开发工具",
+      "title": "Proxmox VE（PVE）开源免费虚拟化平台",
+      "summary": "免费使用基于 Debian 和 KVM 的开源虚拟化平台，创建和管理多台虚拟机。",
+      "category": "云与算力",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/pve.html",
       "conditions": [],
       "isHot": false
     },
     {
-      "title": "网易叭哥说免费 AI 语音输入法",
-      "summary": "免费使用网易叭哥说 AI 语音输入法，来源宣称终身免费。",
+      "title": "网易叭哥说 AI 语音输入法终身免费",
+      "summary": "终身免费使用 AI 语音输入法，支持说错改口和去除口头禅。",
       "category": "AI 与 API",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/bageshuo.html",
@@ -87,8 +122,8 @@
       "isHot": false
     },
     {
-      "title": "Koofr 永久免费 10GB 网盘空间",
-      "summary": "免费获得 Koofr 永久 10GB 网盘空间，支持 WebDAV 和 rclone。",
+      "title": "Koofr 永久免费 10G 网盘空间",
+      "summary": "可获得永久免费不限速的 10G 网盘空间，支持 WebDAV 和 rclone。",
       "category": "云与算力",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/p/koofr",
@@ -97,7 +132,7 @@
     },
     {
       "title": "微软中文输入法免费使用",
-      "summary": "免费使用微软中文输入法，提供无广告界面并支持个人词库迁移。",
+      "summary": "免费使用简洁无广告的微软中文输入法，支持个人词库迁移。",
       "category": "软件限免",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/weiruanshurufa.html",
@@ -105,8 +140,8 @@
       "isHot": false
     },
     {
-      "title": "MDM 免费开源跨平台下载器",
-      "summary": "免费使用开源下载器 MDM，支持跨平台运行及 BT、磁力链接下载。",
+      "title": "MDM 免费开源跨平台下载管理器",
+      "summary": "免费使用开源跨平台下载管理器，支持 BT 和磁力链接下载。",
       "category": "软件限免",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/mdm.html",
@@ -115,7 +150,7 @@
     },
     {
       "title": "MarkText 免费开源 Markdown 编辑器",
-      "summary": "免费使用开源 Markdown 编辑器 MarkText，提供单屏编辑体验。",
+      "summary": "免费使用轻量开源的 Markdown 编辑器，提供单屏编辑体验。",
       "category": "软件限免",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/marktext.html",
@@ -124,16 +159,16 @@
     },
     {
       "title": "腾讯 WorkBuddy 免费使用 DeepSeek 模型",
-      "summary": "可在腾讯 WorkBuddy 中免费使用 DeepSeek 模型，具体额度未披露。",
+      "summary": "可在腾讯 WorkBuddy 中免费使用 DeepSeek 模型。",
       "category": "AI 与 API",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/workbuddy.html",
       "conditions": [],
-      "isHot": true
+      "isHot": false
     },
     {
-      "title": "ArtCraft 免费开源创作工具",
-      "summary": "免费使用开源创作工具 ArtCraft，作为图像编辑、视频剪辑等软件的替代选择。",
+      "title": "ArtCraft 免费开源创意工具",
+      "summary": "免费获取开源 ArtCraft，提供面向修图、设计与视频后期的 Adobe 软件替代工具。",
       "category": "软件限免",
       "sourceKey": "iplaysoft",
       "url": "https://www.iplaysoft.com/artcraft.html",
@@ -146,55 +181,55 @@
       "sourceKey": "linuxdo",
       "status": "ok",
       "newCount": 2,
-      "error": "已抓到 · 数据未公示；取数方式：使用本批9条候选的标题、链接和摘要筛选，未另行读取网页正文。"
+      "error": "已抓到 · 数据未公示；取数方式：本批脚本提供的9条公开标题、链接与摘要，未补抓完整正文；counts为入选条数。"
     },
     {
       "sourceKey": "v2ex",
       "status": "ok",
-      "newCount": 2,
-      "error": "已抓到 · 数据未公示；取数方式：使用本批12条候选的标题、链接和摘要筛选；已排除北京时间2026年11月28日18:00截止的活动，兑换码仅摘录输入中完整显示的部分。"
+      "newCount": 4,
+      "error": "已抓到 · 数据未公示；取数方式：本批脚本提供的12条公开标题、链接与摘要，未补抓完整正文；兑换码仅摘录已提供的完整部分，counts为入选条数。"
     },
     {
       "sourceKey": "nodeseek",
       "status": "ok",
       "newCount": 0,
-      "error": "无新增；取数方式：检查本批候选小表，该来源未提供候选，不代表已核验站点实时更新。"
+      "error": "无新增；取数方式：本批候选表未提供该来源条目，未另行取数；counts为入选条数。"
     },
     {
       "sourceKey": "hostloc",
       "status": "ok",
       "newCount": 0,
-      "error": "无新增；取数方式：检查本批候选小表，该来源未提供候选，不代表已核验站点实时更新。"
+      "error": "无新增；取数方式：本批候选表未提供该来源条目，未另行取数；counts为入选条数。"
     },
     {
       "sourceKey": "epic",
       "status": "ok",
       "newCount": 1,
-      "error": "已抓到 · 数据未公示；取数方式：使用本批1条候选的标题、链接和摘要筛选，原价与截止时间按输入保留。"
+      "error": "已抓到 · 数据未公示；取数方式：本批脚本提供的1条标题、链接与摘要，未补抓商店页面；原价文本照录，未推算年度价值，counts为入选条数。"
     },
     {
       "sourceKey": "appinn",
       "status": "ok",
       "newCount": 1,
-      "error": "已抓到 · 数据未公示；取数方式：使用本批1条候选的标题、链接和摘要筛选，未另行读取网页正文。"
+      "error": "已抓到 · 数据未公示；取数方式：本批脚本提供的1条公开标题、链接与摘要，未补抓完整正文；counts为入选条数。"
     },
     {
       "sourceKey": "ghxi",
       "status": "ok",
       "newCount": 0,
-      "error": "无新增；取数方式：检查本批候选小表，该来源未提供候选，不代表已核验站点实时更新。"
+      "error": "无新增；取数方式：本批候选表未提供该来源条目，未另行取数；counts为入选条数。"
     },
     {
       "sourceKey": "iplaysoft",
       "status": "ok",
       "newCount": 8,
-      "error": "已抓到 · 数据未公示；取数方式：仅依据本批18条候选的标题、链接及摘要筛选，收录8条明确标注免费的项目；原价、截止时间及额外领取条件未公示，Koofr仅收录摘要明确的10GB免费空间。"
+      "error": "已抓到 · 数据未公示；取数方式：仅依据本批18条候选的标题、链接和摘要筛选，收录8条明确免费项目；未提供正文及完整领取细则，未补写未公示信息。"
     },
     {
       "sourceKey": "github",
       "status": "ok",
       "newCount": 0,
-      "error": "无新增；取数方式：仅依据本批3条仓库更新摘要筛选，均为免费资源清单或福利聚合项目，未提供可直接确认领取条件的具体福利，不将清单更新作为独立福利收录。"
+      "error": "无新增；取数方式：仅依据本批3条候选的标题、链接和摘要筛选，均为汇总清单，未提供具体免费项目及其领取条件，未收录为独立福利。"
     }
   ],
   "hostlocQueries": [
@@ -203,20 +238,6 @@
     "site:hostloc.com 试用",
     "site:hostloc.com 羊毛",
     "site:hostloc.com 免费领取"
-  ],
-  "filtered": [
-    {
-      "title": "LinkAGI 新用户可领5元API额度",
-      "reason": "无明确免费信号"
-    },
-    {
-      "title": "Proxy001 注册赠500M动态流量及流量兑换码",
-      "reason": "无明确免费信号"
-    },
-    {
-      "title": "Midalo 新用户5美元API试用额度",
-      "reason": "无明确免费信号"
-    }
   ],
   "egress": "vm"
 }
