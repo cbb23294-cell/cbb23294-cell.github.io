@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-29T12:22:17Z",
+    "activity_generated_at": "2026-11-29T12:24:42Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -16,7 +16,7 @@
       "cycle_started_source": null,
       "elapsed": null,
       "elapsed_sec": null,
-      "last_cycle_ended": "2026-11-27T09:02:17Z",
+      "last_cycle_ended": null,
       "name_zh": "云脚本迁移",
       "state": "idle",
       "workstream": "cloud-script-migration"
@@ -25,18 +25,18 @@
       "active_jobs": 0,
       "claimed_count": 3,
       "current_task": {
-        "claimed_at": "2026-11-29T12:21:42Z",
+        "claimed_at": "2026-11-29T12:23:44Z",
         "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
         "claimed_by_zh": "池优化 席位21133",
-        "claimed_for": "35秒",
+        "claimed_for": "58秒",
         "task_id": "pool-092",
         "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…"
       },
-      "cycle_started_at": "2026-11-29T12:21:42Z",
+      "cycle_started_at": "2026-11-29T12:23:44Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "35秒",
-      "elapsed_sec": 35,
-      "last_cycle_ended": "2026-11-29T12:22:12Z",
+      "elapsed": "58秒",
+      "elapsed_sec": 58,
+      "last_cycle_ended": "2026-11-29T12:24:26Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -56,28 +56,42 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-11-27T23:17:40Z",
+      "claimed_count": 1,
+      "current_task": {
+        "claimed_at": "2026-11-29T12:24:37Z",
+        "claimed_by": "operations-seat-1-21835-4ea66a4b",
+        "claimed_by_zh": "运维 席位21835",
+        "claimed_for": "5秒",
+        "task_id": "oper-026",
+        "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…"
+      },
+      "cycle_started_at": "2026-11-29T12:24:37Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "5秒",
+      "elapsed_sec": 5,
+      "last_cycle_ended": "2026-11-29T12:24:24Z",
       "name_zh": "运维",
-      "state": "idle",
+      "state": "running",
       "workstream": "operations"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": null,
+      "claimed_count": 1,
+      "current_task": {
+        "claimed_at": "2026-11-29T12:24:36Z",
+        "claimed_by": "spaces-data-seat-1-21827-0e5f96a3",
+        "claimed_by_zh": "空间数据 席位21827",
+        "claimed_for": "6秒",
+        "task_id": "spac-017",
+        "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…"
+      },
+      "cycle_started_at": "2026-11-29T12:24:36Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "6秒",
+      "elapsed_sec": 6,
+      "last_cycle_ended": "2026-11-29T12:24:38Z",
       "name_zh": "空间数据",
-      "state": "idle",
+      "state": "running",
       "workstream": "spaces-data"
     },
     {
@@ -104,7 +118,7 @@
         "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md]…"
       ],
       "open": 1,
-      "status_updated": "2026-11-29T12:12:58Z",
+      "status_updated": "2026-11-29T12:23:36Z",
       "total": 26,
       "workstream": "cloud-script-migration"
     },
@@ -112,33 +126,33 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 35,
-          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_age_sec": 58,
+          "claimed_at": "2026-11-29T12:23:44Z",
           "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
           "claimed_by_zh": "池优化 席位21133",
-          "claimed_for": "35秒",
+          "claimed_for": "58秒",
           "task_id": "pool-090",
           "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 35,
-          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_age_sec": 58,
+          "claimed_at": "2026-11-29T12:23:44Z",
           "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
           "claimed_by_zh": "池优化 席位21133",
-          "claimed_for": "35秒",
+          "claimed_for": "58秒",
           "task_id": "pool-091",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 35,
-          "claimed_at": "2026-11-29T12:21:42Z",
+          "claimed_age_sec": 58,
+          "claimed_at": "2026-11-29T12:23:44Z",
           "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
           "claimed_by_zh": "池优化 席位21133",
-          "claimed_for": "35秒",
+          "claimed_for": "58秒",
           "task_id": "pool-092",
           "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
           "workstream": "pool-optimization"
@@ -167,12 +181,24 @@
         "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md]…"
       ],
       "open": 2,
-      "status_updated": "2026-11-29T12:12:03Z",
+      "status_updated": "2026-11-29T12:23:36Z",
       "total": 18,
       "workstream": "security"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 5,
+          "claimed_at": "2026-11-29T12:24:37Z",
+          "claimed_by": "operations-seat-1-21835-4ea66a4b",
+          "claimed_by_zh": "运维 席位21835",
+          "claimed_for": "5秒",
+          "task_id": "oper-026",
+          "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+          "workstream": "operations"
+        }
+      ],
       "done": 23,
       "escalation_latest": "blocked-file: out/task-023/BLOCKED.md",
       "name_zh": "运维",
@@ -182,12 +208,24 @@
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…"
       ],
       "open": 4,
-      "status_updated": "2026-11-29T12:11:57Z",
+      "status_updated": "2026-11-29T12:23:37Z",
       "total": 27,
       "workstream": "operations"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "空间数据",
+          "claimed_age_sec": 6,
+          "claimed_at": "2026-11-29T12:24:36Z",
+          "claimed_by": "spaces-data-seat-1-21827-0e5f96a3",
+          "claimed_by_zh": "空间数据 席位21827",
+          "claimed_for": "6秒",
+          "task_id": "spac-017",
+          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…",
+          "workstream": "spaces-data"
+        }
+      ],
       "done": 16,
       "escalation_latest": "runner exit: 1",
       "name_zh": "空间数据",
@@ -195,7 +233,7 @@
         "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…"
       ],
       "open": 1,
-      "status_updated": "2026-11-29T12:12:28Z",
+      "status_updated": "2026-11-29T12:23:36Z",
       "total": 17,
       "workstream": "spaces-data"
     }
@@ -203,39 +241,61 @@
   "claimed_now": [
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 35,
-      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_age_sec": 58,
+      "claimed_at": "2026-11-29T12:23:44Z",
       "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
       "claimed_by_zh": "池优化 席位21133",
-      "claimed_for": "35秒",
+      "claimed_for": "58秒",
       "task_id": "pool-090",
       "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 35,
-      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_age_sec": 58,
+      "claimed_at": "2026-11-29T12:23:44Z",
       "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
       "claimed_by_zh": "池优化 席位21133",
-      "claimed_for": "35秒",
+      "claimed_for": "58秒",
       "task_id": "pool-091",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 35,
-      "claimed_at": "2026-11-29T12:21:42Z",
+      "claimed_age_sec": 58,
+      "claimed_at": "2026-11-29T12:23:44Z",
       "claimed_by": "pool-optimization-seat-1-21133-9a84bd70",
       "claimed_by_zh": "池优化 席位21133",
-      "claimed_for": "35秒",
+      "claimed_for": "58秒",
       "task_id": "pool-092",
       "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
       "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "空间数据",
+      "claimed_age_sec": 6,
+      "claimed_at": "2026-11-29T12:24:36Z",
+      "claimed_by": "spaces-data-seat-1-21827-0e5f96a3",
+      "claimed_by_zh": "空间数据 席位21827",
+      "claimed_for": "6秒",
+      "task_id": "spac-017",
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…",
+      "workstream": "spaces-data"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 5,
+      "claimed_at": "2026-11-29T12:24:37Z",
+      "claimed_by": "operations-seat-1-21835-4ea66a4b",
+      "claimed_by_zh": "运维 席位21835",
+      "claimed_for": "5秒",
+      "task_id": "oper-026",
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
     }
   ],
-  "content_latest_at": "2026-11-29T12:21:43Z",
+  "content_latest_at": "2026-11-29T12:23:37Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -268,10 +328,11 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-29T12:22:17Z",
-  "generated_at_utc": "2026-11-29T12:22:17Z",
+  "generated_at": "2026-11-29T12:24:42Z",
+  "generated_at_utc": "2026-11-29T12:24:42Z",
   "live_pi_workers": {
     "by_model": {
+      "crowllm/deepseek-v4-flash-0731-thinking:free": 4,
       "token-harbor/deepseek-v4.1-flash:free": 4
     },
     "running": [
@@ -294,9 +355,29 @@
         "model": "token-harbor/deepseek-v4.1-flash:free",
         "pid": 21203,
         "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21859,
+        "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21860,
+        "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21889,
+        "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21890,
+        "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
       }
     ],
-    "total": 4
+    "total": 8
   },
   "managers": [
     {
@@ -368,7 +449,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 2
+        "used": 3
       },
       {
         "cap": 1000,
@@ -376,7 +457,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 2
+        "used": 3
       },
       {
         "cap": 1000,
@@ -1088,7 +1169,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 8
+        "used": 17
       },
       {
         "cap": 300,
@@ -1336,7 +1417,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 126
+        "used": 133
       },
       {
         "cap": 200000,
@@ -1344,7 +1425,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 6
+        "used": 12
       },
       {
         "cap": 200000,
@@ -1352,7 +1433,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 117
+        "used": 121
       },
       {
         "cap": 200000,
@@ -1360,7 +1441,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 7
+        "used": 14
       },
       {
         "cap": 300,
@@ -1570,7 +1651,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 2
+        "used": 3
       },
       {
         "cap": 1000,
@@ -1578,7 +1659,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 2
+        "used": 3
       },
       {
         "cap": 1000,
@@ -2290,7 +2371,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 8
+        "used": 17
       },
       {
         "cap": 300,
@@ -2538,7 +2619,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 126
+        "used": 133
       },
       {
         "cap": 200000,
@@ -2546,7 +2627,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 6
+        "used": 12
       },
       {
         "cap": 200000,
@@ -2554,7 +2635,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 117
+        "used": 121
       },
       {
         "cap": 200000,
@@ -2562,7 +2643,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 7
+        "used": 14
       },
       {
         "cap": 300,
@@ -2765,8 +2846,20 @@
   "recent_completions": [
     {
       "age_sec": 4,
+      "board_zh": "空间数据",
+      "completed_at": "2026-11-29T12:24:38Z",
+      "completed_by": "spaces-data-seat-1-21827-0e5f96a3",
+      "completed_by_zh": "空间数据 席位21827",
+      "completed_ts_source": "result.txt",
+      "task_id": "spac-017",
+      "task_no": 17,
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the…",
+      "workstream": "spaces-data"
+    },
+    {
+      "age_sec": 16,
       "board_zh": "池优化",
-      "completed_at": "2026-11-29T12:22:12Z",
+      "completed_at": "2026-11-29T12:24:26Z",
       "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
       "completed_by_zh": "池优化 席位21133",
       "completed_ts_source": "result.txt",
@@ -2776,7 +2869,31 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 16,
+      "age_sec": 17,
+      "board_zh": "池优化",
+      "completed_at": "2026-11-29T12:24:24Z",
+      "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
+      "completed_by_zh": "池优化 席位21133",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-092",
+      "task_no": 92,
+      "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 18,
+      "board_zh": "运维",
+      "completed_at": "2026-11-29T12:24:24Z",
+      "completed_by": "operations-seat-1-21835-4ea66a4b",
+      "completed_by_zh": "运维 席位21835",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-026",
+      "task_no": 26,
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 162,
       "board_zh": "池优化",
       "completed_at": "2026-11-29T12:22:00Z",
       "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
@@ -2788,19 +2905,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 30,
-      "board_zh": "池优化",
-      "completed_at": "2026-11-29T12:21:46Z",
-      "completed_by": "pool-optimization-seat-1-21133-9a84bd70",
-      "completed_by_zh": "池优化 席位21133",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-092",
-      "task_no": 92,
-      "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 102138,
+      "age_sec": 102283,
       "board_zh": "池优化",
       "completed_at": "2026-11-28T07:59:58Z",
       "completed_by": "pool-optimization-seat-1-8168-24c8c2fb",
@@ -2812,7 +2917,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 133476,
+      "age_sec": 133621,
       "board_zh": "运维",
       "completed_at": "2026-11-27T23:17:40Z",
       "completed_by": "pool-optimization",
@@ -2824,7 +2929,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 176302,
+      "age_sec": 176447,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:23:54Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2836,7 +2941,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 176430,
+      "age_sec": 176576,
       "board_zh": "池优化",
       "completed_at": "2026-11-27T11:21:46Z",
       "completed_by": "pool-optimization-seat-1-7061-1d0310a7",
@@ -2848,7 +2953,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 178975,
+      "age_sec": 179120,
       "board_zh": "安全",
       "completed_at": "2026-11-27T10:39:21Z",
       "completed_by": "security-seat-1-23279-f017f1b6",
@@ -2858,30 +2963,6 @@
       "task_no": 17,
       "title": "[inputs: fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.2…",
       "workstream": "security"
-    },
-    {
-      "age_sec": 184799,
-      "board_zh": "云脚本迁移",
-      "completed_at": "2026-11-27T09:02:17Z",
-      "completed_by": "cloud-script-migration-seat-1-4101-27c65d51",
-      "completed_by_zh": "云脚本迁移 席位4101",
-      "completed_ts_source": "done",
-      "task_id": "clou-025",
-      "task_no": 25,
-      "title": "[inputs: llm-workers/event_stream.jsonl, llm-workers/meetings/20261127-h…",
-      "workstream": "cloud-script-migration"
-    },
-    {
-      "age_sec": 185965,
-      "board_zh": "池优化",
-      "completed_at": "2026-11-27T08:42:51Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-086",
-      "task_no": 86,
-      "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
-      "workstream": "pool-optimization"
     }
   ],
   "tracked_jobs": {
@@ -2892,6 +2973,7 @@
   },
   "workers": {
     "by_model": {
+      "crowllm/deepseek-v4-flash-0731-thinking:free": 4,
       "token-harbor/deepseek-v4.1-flash:free": 4
     },
     "running": [
@@ -2914,11 +2996,35 @@
         "model": "token-harbor/deepseek-v4.1-flash:free",
         "pid": 21203,
         "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21859,
+        "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21860,
+        "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21889,
+        "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
+      },
+      {
+        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+        "pid": 21890,
+        "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
       }
     ],
-    "total": 4
+    "total": 8
   },
   "workers_detail": [
+    {
+      "count": 4,
+      "model": "crowllm/deepseek-v4-flash-0731-thinking:free"
+    },
     {
       "count": 4,
       "model": "token-harbor/deepseek-v4.1-flash:free"
@@ -2944,6 +3050,26 @@
       "model": "token-harbor/deepseek-v4.1-flash:free",
       "pid": 21203,
       "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
+    },
+    {
+      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+      "pid": 21859,
+      "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+    },
+    {
+      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+      "pid": 21860,
+      "title": "[code] [boss-accept]  Restore the ai-quota catalogue publish chain end-to-end + "
+    },
+    {
+      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+      "pid": 21889,
+      "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
+    },
+    {
+      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
+      "pid": 21890,
+      "title": "[code]  Wake-to-report closure: a boss-wake event is not done until disposition "
     }
   ],
   "workstreams": {
@@ -2957,7 +3083,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T12:12:58Z"
+        "updated": "2026-11-29T12:23:36Z"
       },
       "tasks": {
         "done": 25,
@@ -2979,9 +3105,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-11-29T12:11:57Z"
+        "tasks_open": 1,
+        "tasks_total": 1,
+        "updated": "2026-11-29T12:23:37Z"
       },
       "tasks": {
         "done": 23,
@@ -2997,7 +3123,7 @@
           },
           {
             "full": true,
-            "title": "[code] [inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect-and-upgrade.md] Wake-to-report closure: a boss-wake event is not done until disposition + report are on it [est:30m] | Meeting ruling 2026-11-29 (baseline item A4, corrected by the floor: the wake-to-report budget is ALREADY ruled at <=5 min, do not re-invent it). LAND in the existing event lifecycle + digest: every boss-wake event gains disposition fields (owning task, check result, user-report evidence pointer); the digest lists wakes with no disposition, dispositions with no report, and reports with no measured evidence. First step is measurement only: replay the last 7 days of the event stream and publish the current closure rate as the baseline inside the deliverable. Metrics: wake closure rate - baseline from the 7-day replay (to be measured, not guessed); target 100 percent of wakes carrying disposition + report evidence, report latency tracked against the standing <=5 min rule. Recheck 2026-12-06. | selftest:# Wake-closure replay"
+            "title": "[code] [inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect-and-upgrade.md] Wake-to-report closure: a boss-wake event is not done until disposition + report are on it [est:30m] | Meeting ruling 2026-11-29 (baseline item A4, corrected by the floor: the wake-to-report budget is ALREADY ruled at <=5 min, do not re-invent it). LAND in the existing event lifecycle + digest: every boss-wake event gains disposition fields (owning task, check result, user-report evidence pointer); the digest lists wakes with no disposition, dispositions with no report, and reports with no measured evidence. First step is measurement only: replay the last 7 days of the event stream and publish the current closure rate as the baseline inside the deliverable. Metrics: wake closure rate - baseline from the 7-day replay (to be measured, not guessed); target 100 percent of wakes carrying disposition + report evidence, report latency tracked against the standing <=5 min rule. Recheck 2026-12-06. | selftest:# Wake-closure replay (claimed-by operations-seat-1-21835-4ea66a4b 2026-11-29T12:24:37Z)"
           }
         ],
         "open": 4
@@ -3045,7 +3171,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-11-29T12:12:03Z"
+        "updated": "2026-11-29T12:23:36Z"
       },
       "tasks": {
         "done": 16,
@@ -3071,9 +3197,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-11-29T12:12:28Z"
+        "tasks_open": 1,
+        "tasks_total": 1,
+        "updated": "2026-11-29T12:23:36Z"
       },
       "tasks": {
         "done": 16,
@@ -3081,7 +3207,7 @@
         "next_open": [
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the ai-quota catalogue publish chain end-to-end + three-clock stall probe [est:50m] | Meeting ruling 2026-11-29 (winning point vs baseline: the baseline scheduled this for 12-02 and saw only the import side; the floor proved the chain has TWO breaks - the publish end has produced nothing since 2026-11-25 AND the import refusal only got logged tonight - and the catalogue has been frozen 4 days, so recovery is P0-paced, not 12-02). Owner: spaces-data. Actor for the publish-end repair: cloud-script-migration (cross-line dependency stated here per the owner/actor rule; acceptance stays with the boss). Do: (1) locate and fix the publish-end break so a fresh ai-quota-catalog.json is produced by the normal path (the publish side was left off InstaBox migration - find where it actually lives now); (2) prove one real new datum travels source to published file to space import to page-visible, with the three clocks (source time, publish success time, import-visible time) recorded separately - never stamp a fresh date on stale data; (3) add a stall probe feeding the EXISTING oper-009 digest: catalogue age beyond its own 26h freshness window raises a digest flag the same cycle. Retirement: manual date patching and 'verified in an interactive shell' as publish acceptance. Metrics: catalogue generatedAt - baseline frozen at 2026-11-25T04:44:06Z, entry dates stuck at 2026-11-26; target end-to-end fresh within one publish cycle and stall flag proven by replaying the 11-25 freeze sample. Recheck 2026-11-30. | selftest:# Three-clock end-to-end proof"
+            "title": "[code] [boss-accept] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Restore the ai-quota catalogue publish chain end-to-end + three-clock stall probe [est:50m] | Meeting ruling 2026-11-29 (winning point vs baseline: the baseline scheduled this for 12-02 and saw only the import side; the floor proved the chain has TWO breaks - the publish end has produced nothing since 2026-11-25 AND the import refusal only got logged tonight - and the catalogue has been frozen 4 days, so recovery is P0-paced, not 12-02). Owner: spaces-data. Actor for the publish-end repair: cloud-script-migration (cross-line dependency stated here per the owner/actor rule; acceptance stays with the boss). Do: (1) locate and fix the publish-end break so a fresh ai-quota-catalog.json is produced by the normal path (the publish side was left off InstaBox migration - find where it actually lives now); (2) prove one real new datum travels source to published file to space import to page-visible, with the three clocks (source time, publish success time, import-visible time) recorded separately - never stamp a fresh date on stale data; (3) add a stall probe feeding the EXISTING oper-009 digest: catalogue age beyond its own 26h freshness window raises a digest flag the same cycle. Retirement: manual date patching and 'verified in an interactive shell' as publish acceptance. Metrics: catalogue generatedAt - baseline frozen at 2026-11-25T04:44:06Z, entry dates stuck at 2026-11-26; target end-to-end fresh within one publish cycle and stall flag proven by replaying the 11-25 freeze sample. Recheck 2026-11-30. | selftest:# Three-clock end-to-end proof (claimed-by spaces-data-seat-1-21827-0e5f96a3 2026-11-29T12:24:36Z)"
           }
         ],
         "open": 1
