@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-30T09:15:04Z",
+    "activity_generated_at": "2026-11-30T09:17:37Z",
     "empty_reasons": {
-      "claimed_now": null,
+      "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -23,22 +23,15 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 2,
-      "current_task": {
-        "claimed_at": "2026-11-30T09:12:08Z",
-        "claimed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-        "claimed_by_zh": "池优化 席位36927",
-        "claimed_for": "2分钟",
-        "task_id": "pool-095",
-        "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…"
-      },
-      "cycle_started_at": "2026-11-30T09:12:08Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "2分钟",
-      "elapsed_sec": 176,
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
       "last_cycle_ended": "2026-11-30T09:12:38Z",
       "name_zh": "池优化",
-      "state": "running",
+      "state": "idle",
       "workstream": "pool-optimization"
     },
     {
@@ -56,22 +49,15 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 3,
-      "current_task": {
-        "claimed_at": "2026-11-30T09:14:16Z",
-        "claimed_by": "operations-seat-1-36404-941f84f6",
-        "claimed_by_zh": "运维 席位36404",
-        "claimed_for": "48秒",
-        "task_id": "oper-031",
-        "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…"
-      },
-      "cycle_started_at": "2026-11-30T09:14:16Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "48秒",
-      "elapsed_sec": 48,
-      "last_cycle_ended": "2026-11-30T09:14:58Z",
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
+      "last_cycle_ended": "2026-11-30T09:16:01Z",
       "name_zh": "运维",
-      "state": "running",
+      "state": "idle",
       "workstream": "operations"
     },
     {
@@ -116,30 +102,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 176,
-          "claimed_at": "2026-11-30T09:12:08Z",
-          "claimed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-          "claimed_by_zh": "池优化 席位36927",
-          "claimed_for": "2分钟",
-          "task_id": "pool-091",
-          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 176,
-          "claimed_at": "2026-11-30T09:12:08Z",
-          "claimed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-          "claimed_by_zh": "池优化 席位36927",
-          "claimed_for": "2分钟",
-          "task_id": "pool-095",
-          "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
-          "workstream": "pool-optimization"
-        }
-      ],
+      "claimed_now": [],
       "done": 82,
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "池优化",
@@ -168,41 +131,7 @@
       "workstream": "security"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "运维",
-          "claimed_age_sec": 48,
-          "claimed_at": "2026-11-30T09:14:16Z",
-          "claimed_by": "operations-seat-1-36404-941f84f6",
-          "claimed_by_zh": "运维 席位36404",
-          "claimed_for": "48秒",
-          "task_id": "oper-029",
-          "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
-          "workstream": "operations"
-        },
-        {
-          "board_zh": "运维",
-          "claimed_age_sec": 48,
-          "claimed_at": "2026-11-30T09:14:16Z",
-          "claimed_by": "operations-seat-1-36404-941f84f6",
-          "claimed_by_zh": "运维 席位36404",
-          "claimed_for": "48秒",
-          "task_id": "oper-030",
-          "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
-          "workstream": "operations"
-        },
-        {
-          "board_zh": "运维",
-          "claimed_age_sec": 48,
-          "claimed_at": "2026-11-30T09:14:16Z",
-          "claimed_by": "operations-seat-1-36404-941f84f6",
-          "claimed_by_zh": "运维 席位36404",
-          "claimed_for": "48秒",
-          "task_id": "oper-031",
-          "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
-          "workstream": "operations"
-        }
-      ],
+      "claimed_now": [],
       "done": 23,
       "escalation_latest": "blocked-file: out/task-023/BLOCKED.md",
       "name_zh": "运维",
@@ -231,63 +160,7 @@
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 176,
-      "claimed_at": "2026-11-30T09:12:08Z",
-      "claimed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-      "claimed_by_zh": "池优化 席位36927",
-      "claimed_for": "2分钟",
-      "task_id": "pool-091",
-      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 176,
-      "claimed_at": "2026-11-30T09:12:08Z",
-      "claimed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-      "claimed_by_zh": "池优化 席位36927",
-      "claimed_for": "2分钟",
-      "task_id": "pool-095",
-      "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "运维",
-      "claimed_age_sec": 48,
-      "claimed_at": "2026-11-30T09:14:16Z",
-      "claimed_by": "operations-seat-1-36404-941f84f6",
-      "claimed_by_zh": "运维 席位36404",
-      "claimed_for": "48秒",
-      "task_id": "oper-029",
-      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    },
-    {
-      "board_zh": "运维",
-      "claimed_age_sec": 48,
-      "claimed_at": "2026-11-30T09:14:16Z",
-      "claimed_by": "operations-seat-1-36404-941f84f6",
-      "claimed_by_zh": "运维 席位36404",
-      "claimed_for": "48秒",
-      "task_id": "oper-030",
-      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    },
-    {
-      "board_zh": "运维",
-      "claimed_age_sec": 48,
-      "claimed_at": "2026-11-30T09:14:16Z",
-      "claimed_by": "operations-seat-1-36404-941f84f6",
-      "claimed_by_zh": "运维 席位36404",
-      "claimed_for": "48秒",
-      "task_id": "oper-031",
-      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    }
-  ],
+  "claimed_now": [],
   "content_latest_at": "2026-11-30T09:13:40Z",
   "escalations_human": {
     "cloud-script-migration": {
@@ -321,35 +194,12 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-30T09:15:04Z",
-  "generated_at_utc": "2026-11-30T09:15:04Z",
+  "generated_at": "2026-11-30T09:17:38Z",
+  "generated_at_utc": "2026-11-30T09:17:38Z",
   "live_pi_workers": {
-    "by_model": {
-      "groq/allam-2-7b": 4
-    },
-    "running": [
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36449,
-        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36450,
-        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36451,
-        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36452,
-        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -527,7 +377,7 @@
         "healthy": true,
         "model": "allam-2-7b",
         "provider": "groq",
-        "used": 433
+        "used": 439
       },
       {
         "cap": 45,
@@ -719,7 +569,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 20000,
@@ -727,7 +577,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -735,7 +585,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -743,7 +593,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -751,7 +601,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -759,7 +609,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -767,7 +617,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -775,7 +625,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -783,7 +633,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -791,7 +641,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -799,7 +649,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 200000,
@@ -807,7 +657,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-2",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 20000,
@@ -815,7 +665,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -823,7 +673,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -831,7 +681,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -839,7 +689,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -847,7 +697,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -855,7 +705,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -863,7 +713,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -871,7 +721,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -879,7 +729,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -887,7 +737,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 200000,
@@ -895,7 +745,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-3",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 1000,
@@ -1383,7 +1233,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 177
+        "used": 181
       },
       {
         "cap": 200000,
@@ -1391,7 +1241,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 164
+        "used": 167
       },
       {
         "cap": 200000,
@@ -1723,7 +1573,7 @@
         "healthy": true,
         "model": "allam-2-7b",
         "provider": "groq",
-        "used": 433
+        "used": 439
       },
       {
         "cap": 45,
@@ -1915,7 +1765,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 20000,
@@ -1923,7 +1773,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1931,7 +1781,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1939,7 +1789,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1947,7 +1797,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1955,7 +1805,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1963,7 +1813,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1971,7 +1821,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1979,7 +1829,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1987,7 +1837,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 20000,
@@ -1995,7 +1845,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 148
+        "used": 149
       },
       {
         "cap": 200000,
@@ -2003,7 +1853,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-2",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 20000,
@@ -2011,7 +1861,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2019,7 +1869,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2027,7 +1877,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2035,7 +1885,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2043,7 +1893,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2051,7 +1901,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2059,7 +1909,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2067,7 +1917,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2075,7 +1925,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 20000,
@@ -2083,7 +1933,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 310
+        "used": 311
       },
       {
         "cap": 200000,
@@ -2091,7 +1941,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-3",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 1000,
@@ -2579,7 +2429,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 177
+        "used": 181
       },
       {
         "cap": 200000,
@@ -2587,7 +2437,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 164
+        "used": 167
       },
       {
         "cap": 200000,
@@ -2805,55 +2655,67 @@
   },
   "recent_completions": [
     {
-      "age_sec": 6,
+      "age_sec": 96,
       "board_zh": "运维",
-      "completed_at": "2026-11-30T09:14:58Z",
-      "completed_by": "operations-seat-1-36404-941f84f6",
-      "completed_by_zh": "运维 席位36404",
+      "completed_at": "2026-11-30T09:16:01Z",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "oper-030",
-      "task_no": 30,
-      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "task_id": "task-031",
+      "task_no": 31,
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 14,
+      "age_sec": 132,
+      "board_zh": "运维",
+      "completed_at": "2026-11-30T09:15:25Z",
+      "completed_by": null,
+      "completed_by_zh": null,
+      "completed_ts_source": "result.txt",
+      "task_id": "task-030",
+      "task_no": 30,
+      "title": null,
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 167,
       "board_zh": "运维",
       "completed_at": "2026-11-30T09:14:49Z",
-      "completed_by": "operations-seat-1-36404-941f84f6",
-      "completed_by_zh": "运维 席位36404",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "oper-029",
+      "task_id": "task-029",
       "task_no": 29,
-      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 145,
+      "age_sec": 299,
       "board_zh": "池优化",
       "completed_at": "2026-11-30T09:12:38Z",
-      "completed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-      "completed_by_zh": "池优化 席位36927",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-091",
+      "task_id": "task-091",
       "task_no": 91,
-      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 147,
+      "age_sec": 301,
       "board_zh": "池优化",
       "completed_at": "2026-11-30T09:12:36Z",
-      "completed_by": "pool-optimization-seat-1-36927-4c0a5cef",
-      "completed_by_zh": "池优化 席位36927",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-095",
+      "task_id": "task-095",
       "task_no": 95,
-      "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 277,
+      "age_sec": 430,
       "board_zh": "运维",
       "completed_at": "2026-11-30T09:10:27Z",
       "completed_by": null,
@@ -2865,19 +2727,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 476,
-      "board_zh": "运维",
-      "completed_at": "2026-11-30T09:07:07Z",
-      "completed_by": "operations-seat-1-36404-941f84f6",
-      "completed_by_zh": "运维 席位36404",
-      "completed_ts_source": "result.txt",
-      "task_id": "oper-031",
-      "task_no": 31,
-      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 41578,
+      "age_sec": 41731,
       "board_zh": "运维",
       "completed_at": "2026-11-29T21:42:06Z",
       "completed_by": null,
@@ -2889,7 +2739,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 46448,
+      "age_sec": 46602,
       "board_zh": "运维",
       "completed_at": "2026-11-29T20:20:55Z",
       "completed_by": null,
@@ -2901,19 +2751,19 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 55897,
+      "age_sec": 56051,
       "board_zh": "池优化",
       "completed_at": "2026-11-29T17:43:26Z",
-      "completed_by": "pool-optimization-seat-1-18382-0aff0b86",
-      "completed_by_zh": "池优化 席位18382",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-092",
+      "task_id": "task-092",
       "task_no": 92,
-      "title": "[inputs: llm-workers/manager.py, llm-workers/mgr-routing/routing.py…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 56282,
+      "age_sec": 56436,
       "board_zh": "运维",
       "completed_at": "2026-11-29T17:37:01Z",
       "completed_by": null,
@@ -2932,61 +2782,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "groq/allam-2-7b": 4
-    },
-    "running": [
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36449,
-        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36450,
-        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36451,
-        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-      },
-      {
-        "model": "groq/allam-2-7b",
-        "pid": 36452,
-        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 4,
-      "model": "groq/allam-2-7b"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "groq/allam-2-7b",
-      "pid": 36449,
-      "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-    },
-    {
-      "model": "groq/allam-2-7b",
-      "pid": 36450,
-      "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-    },
-    {
-      "model": "groq/allam-2-7b",
-      "pid": 36451,
-      "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
-    },
-    {
-      "model": "groq/allam-2-7b",
-      "pid": 36452,
-      "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
