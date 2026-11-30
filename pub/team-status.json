@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-11-30T13:26:49Z",
+    "activity_generated_at": "2026-11-30T13:29:10Z",
     "empty_reasons": {
-      "claimed_now": "no open board task carries a live claim record",
+      "claimed_now": null,
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -23,15 +23,22 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-11-30T13:14:58Z",
+      "claimed_count": 2,
+      "current_task": {
+        "claimed_at": "2026-11-30T13:29:04Z",
+        "claimed_by": "pool-optimization-seat-1-3898-dfb6d004",
+        "claimed_by_zh": "池优化 席位3898",
+        "claimed_for": "6秒",
+        "task_id": "pool-095",
+        "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…"
+      },
+      "cycle_started_at": "2026-11-30T13:29:04Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "6秒",
+      "elapsed_sec": 6,
+      "last_cycle_ended": "2026-11-30T13:29:10Z",
       "name_zh": "池优化",
-      "state": "idle",
+      "state": "running",
       "workstream": "pool-optimization"
     },
     {
@@ -49,15 +56,22 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-11-30T13:17:43Z",
+      "claimed_count": 3,
+      "current_task": {
+        "claimed_at": "2026-11-30T13:29:05Z",
+        "claimed_by": "operations-seat-1-3844-7c05a14e",
+        "claimed_by_zh": "运维 席位3844",
+        "claimed_for": "5秒",
+        "task_id": "oper-031",
+        "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…"
+      },
+      "cycle_started_at": "2026-11-30T13:29:05Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "5秒",
+      "elapsed_sec": 5,
+      "last_cycle_ended": "2026-11-30T13:29:06Z",
       "name_zh": "运维",
-      "state": "idle",
+      "state": "running",
       "workstream": "operations"
     },
     {
@@ -102,7 +116,30 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 6,
+          "claimed_at": "2026-11-30T13:29:04Z",
+          "claimed_by": "pool-optimization-seat-1-3898-dfb6d004",
+          "claimed_by_zh": "池优化 席位3898",
+          "claimed_for": "6秒",
+          "task_id": "pool-091",
+          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 6,
+          "claimed_at": "2026-11-30T13:29:04Z",
+          "claimed_by": "pool-optimization-seat-1-3898-dfb6d004",
+          "claimed_by_zh": "池优化 席位3898",
+          "claimed_for": "6秒",
+          "task_id": "pool-095",
+          "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
+          "workstream": "pool-optimization"
+        }
+      ],
       "done": 82,
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "池优化",
@@ -112,7 +149,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/help-cooldown.json…"
       ],
       "open": 13,
-      "status_updated": "2026-11-30T13:19:02Z",
+      "status_updated": "2026-11-30T13:29:05Z",
       "total": 95,
       "workstream": "pool-optimization"
     },
@@ -131,7 +168,41 @@
       "workstream": "security"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 5,
+          "claimed_at": "2026-11-30T13:29:05Z",
+          "claimed_by": "operations-seat-1-3844-7c05a14e",
+          "claimed_by_zh": "运维 席位3844",
+          "claimed_for": "5秒",
+          "task_id": "oper-029",
+          "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 5,
+          "claimed_at": "2026-11-30T13:29:05Z",
+          "claimed_by": "operations-seat-1-3844-7c05a14e",
+          "claimed_by_zh": "运维 席位3844",
+          "claimed_for": "5秒",
+          "task_id": "oper-030",
+          "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 5,
+          "claimed_at": "2026-11-30T13:29:05Z",
+          "claimed_by": "operations-seat-1-3844-7c05a14e",
+          "claimed_by_zh": "运维 席位3844",
+          "claimed_for": "5秒",
+          "task_id": "oper-031",
+          "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
+          "workstream": "operations"
+        }
+      ],
       "done": 23,
       "escalation_latest": "blocked-file: out/task-023/BLOCKED.md",
       "name_zh": "运维",
@@ -141,7 +212,7 @@
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…"
       ],
       "open": 8,
-      "status_updated": "2026-11-30T13:18:56Z",
+      "status_updated": "2026-11-30T13:29:05Z",
       "total": 31,
       "workstream": "operations"
     },
@@ -160,8 +231,64 @@
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [],
-  "content_latest_at": "2026-11-30T13:19:26Z",
+  "claimed_now": [
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 6,
+      "claimed_at": "2026-11-30T13:29:04Z",
+      "claimed_by": "pool-optimization-seat-1-3898-dfb6d004",
+      "claimed_by_zh": "池优化 席位3898",
+      "claimed_for": "6秒",
+      "task_id": "pool-091",
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 6,
+      "claimed_at": "2026-11-30T13:29:04Z",
+      "claimed_by": "pool-optimization-seat-1-3898-dfb6d004",
+      "claimed_by_zh": "池优化 席位3898",
+      "claimed_for": "6秒",
+      "task_id": "pool-095",
+      "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 5,
+      "claimed_at": "2026-11-30T13:29:05Z",
+      "claimed_by": "operations-seat-1-3844-7c05a14e",
+      "claimed_by_zh": "运维 席位3844",
+      "claimed_for": "5秒",
+      "task_id": "oper-029",
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 5,
+      "claimed_at": "2026-11-30T13:29:05Z",
+      "claimed_by": "operations-seat-1-3844-7c05a14e",
+      "claimed_by_zh": "运维 席位3844",
+      "claimed_for": "5秒",
+      "task_id": "oper-030",
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 5,
+      "claimed_at": "2026-11-30T13:29:05Z",
+      "claimed_by": "operations-seat-1-3844-7c05a14e",
+      "claimed_by_zh": "运维 席位3844",
+      "claimed_for": "5秒",
+      "task_id": "oper-031",
+      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    }
+  ],
+  "content_latest_at": "2026-11-30T13:29:05Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -194,12 +321,56 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-11-30T13:26:51Z",
-  "generated_at_utc": "2026-11-30T13:26:51Z",
+  "generated_at": "2026-11-30T13:29:11Z",
+  "generated_at_utc": "2026-11-30T13:29:11Z",
   "live_pi_workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "groq/allam-2-7b": 4,
+      "groq/allam-2-7b#strict": 4
+    },
+    "running": [
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3931,
+        "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3932,
+        "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3933,
+        "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3934,
+        "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3963,
+        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3965,
+        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3966,
+        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3967,
+        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+      }
+    ],
+    "total": 8
   },
   "managers": [
     {
@@ -377,7 +548,7 @@
         "healthy": true,
         "model": "allam-2-7b",
         "provider": "groq",
-        "used": 467
+        "used": 469
       },
       {
         "cap": 45,
@@ -1233,7 +1404,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 299
+        "used": 301
       },
       {
         "cap": 200000,
@@ -1241,7 +1412,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 309
+        "used": 310
       },
       {
         "cap": 200000,
@@ -1249,7 +1420,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 319
+        "used": 320
       },
       {
         "cap": 200000,
@@ -1257,7 +1428,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 292
+        "used": 293
       },
       {
         "cap": 300,
@@ -1573,7 +1744,7 @@
         "healthy": true,
         "model": "allam-2-7b",
         "provider": "groq",
-        "used": 467
+        "used": 469
       },
       {
         "cap": 45,
@@ -2429,7 +2600,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 299
+        "used": 301
       },
       {
         "cap": 200000,
@@ -2437,7 +2608,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 309
+        "used": 310
       },
       {
         "cap": 200000,
@@ -2445,7 +2616,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 319
+        "used": 320
       },
       {
         "cap": 200000,
@@ -2453,7 +2624,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 292
+        "used": 293
       },
       {
         "cap": 300,
@@ -2655,47 +2826,11 @@
   },
   "recent_completions": [
     {
-      "age_sec": 546,
-      "board_zh": "运维",
-      "completed_at": "2026-11-30T13:17:43Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "oper-031",
-      "task_no": 31,
-      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 690,
-      "board_zh": "运维",
-      "completed_at": "2026-11-30T13:15:19Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "done",
-      "task_id": "oper-029",
-      "task_no": 29,
-      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 711,
+      "age_sec": 0,
       "board_zh": "池优化",
-      "completed_at": "2026-11-30T13:14:58Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-095",
-      "task_no": 95,
-      "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 711,
-      "board_zh": "池优化",
-      "completed_at": "2026-11-30T13:14:57Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_at": "2026-11-30T13:29:10Z",
+      "completed_by": "pool-optimization-seat-1-3898-dfb6d004",
+      "completed_by_zh": "池优化 席位3898",
       "completed_ts_source": "result.txt",
       "task_id": "pool-091",
       "task_no": 91,
@@ -2703,19 +2838,55 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 768,
+      "age_sec": 3,
       "board_zh": "运维",
-      "completed_at": "2026-11-30T13:14:01Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "done",
+      "completed_at": "2026-11-30T13:29:06Z",
+      "completed_by": "operations-seat-1-3844-7c05a14e",
+      "completed_by_zh": "运维 席位3844",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-029",
+      "task_no": 29,
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 3,
+      "board_zh": "运维",
+      "completed_at": "2026-11-30T13:29:06Z",
+      "completed_by": "operations-seat-1-3844-7c05a14e",
+      "completed_by_zh": "运维 席位3844",
+      "completed_ts_source": "result.txt",
       "task_id": "oper-030",
       "task_no": 30,
       "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
       "workstream": "operations"
     },
     {
-      "age_sec": 15382,
+      "age_sec": 4,
+      "board_zh": "池优化",
+      "completed_at": "2026-11-30T13:29:05Z",
+      "completed_by": "pool-optimization-seat-1-3898-dfb6d004",
+      "completed_by_zh": "池优化 席位3898",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-095",
+      "task_no": 95,
+      "title": "[inputs: fleet-ops/sweep-20261130-inputs/registry-snapshot.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 686,
+      "board_zh": "运维",
+      "completed_at": "2026-11-30T13:17:43Z",
+      "completed_by": "operations-seat-1-3844-7c05a14e",
+      "completed_by_zh": "运维 席位3844",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-031",
+      "task_no": 31,
+      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 15523,
       "board_zh": "运维",
       "completed_at": "2026-11-30T09:10:27Z",
       "completed_by": null,
@@ -2727,7 +2898,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 56683,
+      "age_sec": 56823,
       "board_zh": "运维",
       "completed_at": "2026-11-29T21:42:06Z",
       "completed_by": null,
@@ -2739,7 +2910,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 61554,
+      "age_sec": 61694,
       "board_zh": "运维",
       "completed_at": "2026-11-29T20:20:55Z",
       "completed_by": null,
@@ -2751,7 +2922,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 71003,
+      "age_sec": 71143,
       "board_zh": "池优化",
       "completed_at": "2026-11-29T17:43:26Z",
       "completed_by": "pool-optimization-seat-1-18382-0aff0b86",
@@ -2763,7 +2934,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 71388,
+      "age_sec": 71528,
       "board_zh": "运维",
       "completed_at": "2026-11-29T17:37:01Z",
       "completed_by": null,
@@ -2782,12 +2953,106 @@
     "total": 58
   },
   "workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "groq/allam-2-7b": 4,
+      "groq/allam-2-7b#strict": 4
+    },
+    "running": [
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3931,
+        "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3932,
+        "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3933,
+        "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+      },
+      {
+        "model": "groq/allam-2-7b#strict",
+        "pid": 3934,
+        "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3963,
+        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3965,
+        "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3966,
+        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+      },
+      {
+        "model": "groq/allam-2-7b",
+        "pid": 3967,
+        "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+      }
+    ],
+    "total": 8
   },
-  "workers_detail": [],
-  "workers_running": [],
+  "workers_detail": [
+    {
+      "count": 4,
+      "model": "groq/allam-2-7b"
+    },
+    {
+      "count": 4,
+      "model": "groq/allam-2-7b#strict"
+    }
+  ],
+  "workers_running": [
+    {
+      "model": "groq/allam-2-7b#strict",
+      "pid": 3931,
+      "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+    },
+    {
+      "model": "groq/allam-2-7b#strict",
+      "pid": 3932,
+      "title": "[judgment]  Unblock pool-053 and finish the retirement move it carries [est:30m]"
+    },
+    {
+      "model": "groq/allam-2-7b#strict",
+      "pid": 3933,
+      "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+    },
+    {
+      "model": "groq/allam-2-7b#strict",
+      "pid": 3934,
+      "title": "# 每周供应商巡查—公告巡查（2026-11-30 轮）"
+    },
+    {
+      "model": "groq/allam-2-7b",
+      "pid": 3963,
+      "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+    },
+    {
+      "model": "groq/allam-2-7b",
+      "pid": 3965,
+      "title": "[code]  Pathological-repetition detector: same-condition claim refusals + illegi"
+    },
+    {
+      "model": "groq/allam-2-7b",
+      "pid": 3966,
+      "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+    },
+    {
+      "model": "groq/allam-2-7b",
+      "pid": 3967,
+      "title": "[code] [boss-accept]  dispatch_timeout follow-through: verify-before-reinforce +"
+    }
+  ],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -2821,9 +3086,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-11-30T13:18:56Z"
+        "tasks_open": 3,
+        "tasks_total": 3,
+        "updated": "2026-11-30T13:29:05Z"
       },
       "tasks": {
         "done": 23,
@@ -2853,9 +3118,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-11-30T13:19:02Z"
+        "tasks_open": 2,
+        "tasks_total": 2,
+        "updated": "2026-11-30T13:29:05Z"
       },
       "tasks": {
         "done": 82,
