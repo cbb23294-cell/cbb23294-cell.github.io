@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-01T19:10:36Z",
+    "activity_generated_at": "2026-12-01T19:13:11Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-01T19:02:09Z",
         "claimed_by": "cloud-script-migration-seat-1-22314-bd9753ea",
         "claimed_by_zh": "云脚本迁移 席位22314",
-        "claimed_for": "8分钟",
+        "claimed_for": "11分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-01T19:02:09Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "8分钟",
-      "elapsed_sec": 507,
+      "elapsed": "11分钟",
+      "elapsed_sec": 663,
       "last_cycle_ended": "2026-12-01T19:02:49Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -32,18 +32,18 @@
       "active_jobs": 0,
       "claimed_count": 3,
       "current_task": {
-        "claimed_at": "2026-12-01T19:10:04Z",
+        "claimed_at": "2026-12-01T19:13:05Z",
         "claimed_by": "cloud-script-migration",
         "claimed_by_zh": "云脚本迁移",
-        "claimed_for": "32秒",
+        "claimed_for": "7秒",
         "task_id": "pool-053",
         "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…"
       },
       "cycle_started_at": "2026-12-01T19:09:14Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "82秒",
-      "elapsed_sec": 82,
-      "last_cycle_ended": "2026-12-01T19:10:33Z",
+      "elapsed": "3分钟",
+      "elapsed_sec": 238,
+      "last_cycle_ended": "2026-12-01T19:12:42Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -65,18 +65,18 @@
       "active_jobs": 0,
       "claimed_count": 4,
       "current_task": {
-        "claimed_at": "2026-12-01T19:10:04Z",
+        "claimed_at": "2026-12-01T19:13:05Z",
         "claimed_by": "float",
         "claimed_by_zh": "机动",
-        "claimed_for": "32秒",
+        "claimed_for": "7秒",
         "task_id": "oper-039",
         "title": "[inputs: llm-workers/claude-seat/jobs/oper-023-verdict-20261201/verdict…"
       },
       "cycle_started_at": "2026-12-01T19:00:06Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "10分钟",
-      "elapsed_sec": 630,
-      "last_cycle_ended": "2026-12-01T19:10:23Z",
+      "elapsed": "13分钟",
+      "elapsed_sec": 786,
+      "last_cycle_ended": "2026-12-01T19:12:44Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -113,11 +113,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 507,
+          "claimed_age_sec": 663,
           "claimed_at": "2026-12-01T19:02:09Z",
           "claimed_by": "cloud-script-migration-seat-1-22314-bd9753ea",
           "claimed_by_zh": "云脚本迁移 席位22314",
-          "claimed_for": "8分钟",
+          "claimed_for": "11分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -138,40 +138,40 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 82,
+          "claimed_age_sec": 238,
           "claimed_at": "2026-12-01T19:09:14Z",
           "claimed_by": "spaces-data",
           "claimed_by_zh": "空间数据",
-          "claimed_for": "82秒",
+          "claimed_for": "3分钟",
           "task_id": "pool-091",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 59,
-          "claimed_at": "2026-12-01T19:09:37Z",
+          "claimed_age_sec": 34,
+          "claimed_at": "2026-12-01T19:12:38Z",
           "claimed_by": "pool-optimization-seat-1-21154-a569fc5a",
           "claimed_by_zh": "池优化 席位21154",
-          "claimed_for": "59秒",
+          "claimed_for": "34秒",
           "task_id": "pool-104",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-095-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 32,
-          "claimed_at": "2026-12-01T19:10:04Z",
+          "claimed_age_sec": 7,
+          "claimed_at": "2026-12-01T19:13:05Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "32秒",
+          "claimed_for": "7秒",
           "task_id": "pool-053",
           "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
           "workstream": "pool-optimization"
         }
       ],
       "done": 91,
-      "escalation_latest": "BLOCKED.md: reason: Required staged audit inputs are unavailable: inputs/routing.log (missing); inputs/state-snapshot.json (missing)…",
+      "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -179,7 +179,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 15,
-      "status_updated": "2026-12-01T19:09:18Z",
+      "status_updated": "2026-12-01T19:12:43Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -201,44 +201,44 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 630,
+          "claimed_age_sec": 786,
           "claimed_at": "2026-12-01T19:00:06Z",
           "claimed_by": "operations-seat-1-18706-15c1ce6c",
           "claimed_by_zh": "运维 席位18706",
-          "claimed_for": "10分钟",
+          "claimed_for": "13分钟",
           "task_id": "oper-038",
           "title": "[inputs: llm-workers/claude-seat/jobs/oper-031-verdict-20261201/verdict…",
           "workstream": "operations"
         },
         {
           "board_zh": "运维",
-          "claimed_age_sec": 484,
+          "claimed_age_sec": 640,
           "claimed_at": "2026-12-01T19:02:32Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "8分钟",
+          "claimed_for": "10分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
         },
         {
           "board_zh": "运维",
-          "claimed_age_sec": 32,
-          "claimed_at": "2026-12-01T19:10:04Z",
+          "claimed_age_sec": 7,
+          "claimed_at": "2026-12-01T19:13:05Z",
           "claimed_by": "float",
           "claimed_by_zh": "机动",
-          "claimed_for": "32秒",
+          "claimed_for": "7秒",
           "task_id": "oper-032",
           "title": "[inputs: fleet-ops/datapack-20261130-video-space.md…",
           "workstream": "operations"
         },
         {
           "board_zh": "运维",
-          "claimed_age_sec": 32,
-          "claimed_at": "2026-12-01T19:10:04Z",
+          "claimed_age_sec": 7,
+          "claimed_at": "2026-12-01T19:13:05Z",
           "claimed_by": "float",
           "claimed_by_zh": "机动",
-          "claimed_for": "32秒",
+          "claimed_for": "7秒",
           "task_id": "oper-039",
           "title": "[inputs: llm-workers/claude-seat/jobs/oper-023-verdict-20261201/verdict…",
           "workstream": "operations"
@@ -275,94 +275,94 @@
   "claimed_now": [
     {
       "board_zh": "运维",
-      "claimed_age_sec": 630,
+      "claimed_age_sec": 786,
       "claimed_at": "2026-12-01T19:00:06Z",
       "claimed_by": "operations-seat-1-18706-15c1ce6c",
       "claimed_by_zh": "运维 席位18706",
-      "claimed_for": "10分钟",
+      "claimed_for": "13分钟",
       "task_id": "oper-038",
       "title": "[inputs: llm-workers/claude-seat/jobs/oper-031-verdict-20261201/verdict…",
       "workstream": "operations"
     },
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 507,
+      "claimed_age_sec": 663,
       "claimed_at": "2026-12-01T19:02:09Z",
       "claimed_by": "cloud-script-migration-seat-1-22314-bd9753ea",
       "claimed_by_zh": "云脚本迁移 席位22314",
-      "claimed_for": "8分钟",
+      "claimed_for": "11分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 484,
+      "claimed_age_sec": 640,
       "claimed_at": "2026-12-01T19:02:32Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "8分钟",
+      "claimed_for": "10分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 82,
+      "claimed_age_sec": 238,
       "claimed_at": "2026-12-01T19:09:14Z",
       "claimed_by": "spaces-data",
       "claimed_by_zh": "空间数据",
-      "claimed_for": "82秒",
+      "claimed_for": "3分钟",
       "task_id": "pool-091",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 59,
-      "claimed_at": "2026-12-01T19:09:37Z",
+      "claimed_age_sec": 34,
+      "claimed_at": "2026-12-01T19:12:38Z",
       "claimed_by": "pool-optimization-seat-1-21154-a569fc5a",
       "claimed_by_zh": "池优化 席位21154",
-      "claimed_for": "59秒",
+      "claimed_for": "34秒",
       "task_id": "pool-104",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-095-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 32,
-      "claimed_at": "2026-12-01T19:10:04Z",
+      "claimed_age_sec": 7,
+      "claimed_at": "2026-12-01T19:13:05Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "32秒",
+      "claimed_for": "7秒",
       "task_id": "pool-053",
       "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 32,
-      "claimed_at": "2026-12-01T19:10:04Z",
+      "claimed_age_sec": 7,
+      "claimed_at": "2026-12-01T19:13:05Z",
       "claimed_by": "float",
       "claimed_by_zh": "机动",
-      "claimed_for": "32秒",
+      "claimed_for": "7秒",
       "task_id": "oper-032",
       "title": "[inputs: fleet-ops/datapack-20261130-video-space.md…",
       "workstream": "operations"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 32,
-      "claimed_at": "2026-12-01T19:10:04Z",
+      "claimed_age_sec": 7,
+      "claimed_at": "2026-12-01T19:13:05Z",
       "claimed_by": "float",
       "claimed_by_zh": "机动",
-      "claimed_for": "32秒",
+      "claimed_for": "7秒",
       "task_id": "oper-039",
       "title": "[inputs: llm-workers/claude-seat/jobs/oper-023-verdict-20261201/verdict…",
       "workstream": "operations"
     }
   ],
-  "content_latest_at": "2026-12-01T19:09:18Z",
+  "content_latest_at": "2026-12-01T19:12:43Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -380,9 +380,9 @@
       "latest": "BLOCKED.md: reason: The task’s mandatory start gate is not met: the 2026-12-03 stability recheck is still in the future, and clou-026…"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 433,
+      "dropped_hash_keys": 434,
       "exists": true,
-      "latest": "BLOCKED.md: reason: Required staged audit inputs are unavailable: inputs/routing.log (missing); inputs/state-snapshot.json (missing)…"
+      "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "security": {
       "dropped_hash_keys": 24,
@@ -395,13 +395,12 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-01T19:10:36Z",
-  "generated_at_utc": "2026-12-01T19:10:36Z",
+  "generated_at": "2026-12-01T19:13:12Z",
+  "generated_at_utc": "2026-12-01T19:13:12Z",
   "live_pi_workers": {
     "by_model": {
       "100milionseek-2/deepseek-v4.1-flash-free": 2,
       "100milionseek/deepseek-v4.1-flash-free": 4,
-      "groq/openai/gpt-oss-120b#strict": 2,
       "token-harbor/deepseek-v4-flash:free": 2
     },
     "running": [
@@ -444,19 +443,9 @@
         "model": "token-harbor/deepseek-v4-flash:free",
         "pid": 23883,
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
-      },
-      {
-        "model": "groq/openai/gpt-oss-120b#strict",
-        "pid": 24201,
-        "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
-      },
-      {
-        "model": "groq/openai/gpt-oss-120b#strict",
-        "pid": 24202,
-        "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
       }
     ],
-    "total": 10
+    "total": 8
   },
   "managers": [
     {
@@ -533,7 +522,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 272
+        "used": 274
       },
       {
         "cap": 1000,
@@ -541,7 +530,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 260
+        "used": 267
       },
       {
         "cap": 1000,
@@ -613,7 +602,7 @@
         "healthy": true,
         "model": "qwen/qwen3.8-27b",
         "provider": "groq",
-        "used": 16
+        "used": 20
       },
       {
         "cap": 1000,
@@ -1277,7 +1266,7 @@
         "healthy": true,
         "model": "qwen-qwen2-5-1-5b-instruct",
         "provider": "packet-ai",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 300,
@@ -1485,7 +1474,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 45
+        "used": 47
       },
       {
         "cap": 200000,
@@ -1493,7 +1482,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 203
+        "used": 204
       },
       {
         "cap": 200000,
@@ -1501,7 +1490,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 40
+        "used": 42
       },
       {
         "cap": 200000,
@@ -1732,7 +1721,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 272
+        "used": 274
       },
       {
         "cap": 1000,
@@ -1740,7 +1729,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 260
+        "used": 267
       },
       {
         "cap": 1000,
@@ -1812,7 +1801,7 @@
         "healthy": true,
         "model": "qwen/qwen3.8-27b",
         "provider": "groq",
-        "used": 16
+        "used": 20
       },
       {
         "cap": 1000,
@@ -2476,7 +2465,7 @@
         "healthy": true,
         "model": "qwen-qwen2-5-1-5b-instruct",
         "provider": "packet-ai",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 300,
@@ -2684,7 +2673,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 45
+        "used": 47
       },
       {
         "cap": 200000,
@@ -2692,7 +2681,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 203
+        "used": 204
       },
       {
         "cap": 200000,
@@ -2700,7 +2689,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 40
+        "used": 42
       },
       {
         "cap": 200000,
@@ -2918,33 +2907,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 2,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-01T19:10:33Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-053",
-      "task_no": 53,
-      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 12,
+      "age_sec": 27,
       "board_zh": "运维",
-      "completed_at": "2026-12-01T19:10:23Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
-      "completed_ts_source": "result.txt",
-      "task_id": "oper-039",
-      "task_no": 39,
-      "title": "[inputs: llm-workers/claude-seat/jobs/oper-023-verdict-20261201/verdict…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 23,
-      "board_zh": "运维",
-      "completed_at": "2026-12-01T19:10:12Z",
+      "completed_at": "2026-12-01T19:12:44Z",
       "completed_by": "float",
       "completed_by_zh": "机动",
       "completed_ts_source": "result.txt",
@@ -2954,9 +2919,33 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 32,
+      "age_sec": 29,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-01T19:12:42Z",
+      "completed_by": "pool-optimization-seat-1-21154-a569fc5a",
+      "completed_by_zh": "池优化 席位21154",
+      "completed_ts_source": "done",
+      "task_id": "pool-104",
+      "task_no": 104,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-095-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 47,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-01T19:12:24Z",
+      "completed_by": "cloud-script-migration",
+      "completed_by_zh": "云脚本迁移",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-053",
+      "task_no": 53,
+      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 49,
       "board_zh": "运维",
-      "completed_at": "2026-12-01T19:10:03Z",
+      "completed_at": "2026-12-01T19:12:22Z",
       "completed_by": "operations-seat-1-18706-15c1ce6c",
       "completed_by_zh": "运维 席位18706",
       "completed_ts_source": "result.txt",
@@ -2966,7 +2955,19 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 40,
+      "age_sec": 90,
+      "board_zh": "运维",
+      "completed_at": "2026-12-01T19:11:41Z",
+      "completed_by": "float",
+      "completed_by_zh": "机动",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-039",
+      "task_no": 39,
+      "title": "[inputs: llm-workers/claude-seat/jobs/oper-023-verdict-20261201/verdict…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 196,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T19:09:55Z",
       "completed_by": "spaces-data",
@@ -2978,19 +2979,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 76,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-01T19:09:19Z",
-      "completed_by": "pool-optimization-seat-1-21154-a569fc5a",
-      "completed_by_zh": "池优化 席位21154",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-104",
-      "task_no": 104,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-095-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 453,
+      "age_sec": 609,
       "board_zh": "运维",
       "completed_at": "2026-12-01T19:03:02Z",
       "completed_by": "security",
@@ -3002,7 +2991,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 466,
+      "age_sec": 622,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-01T19:02:49Z",
       "completed_by": "cloud-script-migration-seat-1-22314-bd9753ea",
@@ -3014,7 +3003,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 4712,
+      "age_sec": 4868,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -3026,7 +3015,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 7103,
+      "age_sec": 7259,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -3048,7 +3037,6 @@
     "by_model": {
       "100milionseek-2/deepseek-v4.1-flash-free": 2,
       "100milionseek/deepseek-v4.1-flash-free": 4,
-      "groq/openai/gpt-oss-120b#strict": 2,
       "token-harbor/deepseek-v4-flash:free": 2
     },
     "running": [
@@ -3091,19 +3079,9 @@
         "model": "token-harbor/deepseek-v4-flash:free",
         "pid": 23883,
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
-      },
-      {
-        "model": "groq/openai/gpt-oss-120b#strict",
-        "pid": 24201,
-        "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
-      },
-      {
-        "model": "groq/openai/gpt-oss-120b#strict",
-        "pid": 24202,
-        "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
       }
     ],
-    "total": 10
+    "total": 8
   },
   "workers_detail": [
     {
@@ -3113,10 +3091,6 @@
     {
       "count": 2,
       "model": "100milionseek-2/deepseek-v4.1-flash-free"
-    },
-    {
-      "count": 2,
-      "model": "groq/openai/gpt-oss-120b#strict"
     },
     {
       "count": 2,
@@ -3163,16 +3137,6 @@
       "model": "token-harbor/deepseek-v4-flash:free",
       "pid": 23883,
       "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
-    },
-    {
-      "model": "groq/openai/gpt-oss-120b#strict",
-      "pid": 24201,
-      "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
-    },
-    {
-      "model": "groq/openai/gpt-oss-120b#strict",
-      "pid": 24202,
-      "title": "[judgment] [boss-accept]  Provider announcement patrol, actually fetched (pool-0"
     }
   ],
   "workstreams": {
@@ -3235,14 +3199,14 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=86ba7d15fb6e"
+        "latest": "- key=3be046b44de7"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
         "tasks_open": 1,
         "tasks_total": 1,
-        "updated": "2026-12-01T19:09:18Z"
+        "updated": "2026-12-01T19:12:43Z"
       },
       "tasks": {
         "done": 91,
@@ -3250,7 +3214,7 @@
         "next_open": [
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json] Pool tuning + slimming pass after the 140-entry expansion (boss filing 2026-11-22, user order) [est:60m] | Data first, no guessed numbers: (1) census all entries from the staged state.json + pool053-census-input.json (a per-entry aggregate of the full proxy log for 2026-11-20..27, extracted by the boss 2026-11-27; the raw log is 33MB, over the staging cap; its lines carry no latency field - report latency as not-recorded, never invented): attempts, success rate, failure classes per entry and per provider; (2) concurrency/pacing retune from measured data - per-provider inflight caps and pacing intervals are currently defaults for the three providers added 2026-11-22 (crowllm, token-harbor, packet-ai) and stale for several old ones; official limits stay untouched (token-harbor 60 RPM account clock), SELF-SET values move only with probe evidence via the pool-054 probe-up mechanism; (3) slimming: entries with zero serves AND a failed true-call probe, failure-collapsed entries, and duplicate-coverage entries get named retirement proposals - zero serves alone is NOT a retirement reason (probe first, per standing rule); (4) any proxy.py config change lands as a patch + proxy_selftest full pass + production-path evidence (live serves on retuned providers) + neighbor regression on the five busiest providers. Metrics: baseline tonight - whole-pool 24h success and per-provider table in the census output; target: no provider below 80% success on >=100 attempts after retune (excluding upstream-wide outages), zero untested SELF-SET concurrency values among the top-10 providers by volume; recheck 2026-11-29 digest. Deliverable: out/pool-058/census-and-tuning.md with the full per-entry table, every changed value with its probe evidence, and the retirement list. (completion claimed by cloud-script-migration 2026-11-22T15:43:57Z - pending boss ~~acceptance~~ VOIDED by boss ruling 2026-11-22) — BOSS REJECTED 2026-11-22: completion claimed 38s after claim on a 60-minute census+retune task; deliverable out/pool-058/census-and-tuning.md DOES NOT EXIST and out/pool-070/ was never created; claim trail shows 3 stalled cycles under operations then an instant cross-line completion. Zero-evidence completion, same pattern as pool-049/pool-056. Reopened - redo for real: census table + probe evidence + selftest + production serves, all on disk before claiming. — BOSS TRANCHE 1 DONE personally 2026-11-22 (user order): census + per-key MAX_INFLIGHT retune landed in production (deliverable out/pool-058/census-and-tuning.md: full per-provider + per-entry tables over the 2026-11-17..22 log window, every cap with its evidence class, selftest 606/606, daemon restarted, busiest-5 production probes 5/5 HTTP 200). Task STAYS OPEN for the remainder the boss did not do: the probe-up campaign for SELF-SET caps in the top-10 by volume, and the post-retune success recheck at the 2026-11-29 digest (post-retune traffic only). — BOSS TRANCHE 2 DONE personally 2026-11-23 (user order): concurrency ladders measured per key and caps set from evidence (zhipu 2->8, google 3->4, sensenova x2 4->8, siliconflow shared key 3+3->4+4, token-harbor 4->8, merkium 4->1 after two independent L2 429 runs; moss + crowllm ladders inconclusive - caps unchanged, re-ladder flagged); openrouter/cohere/north-mini-code:free RETIRED on the provider's own 404 (the earlier alive verdict was a fail-forward illusion - lesson in the deliverable). Selftest 606/606, daemon restarted, post-restart probes 3/3 HTTP 200, /health pool = 161 at verification. Full data: out/pool-058/census-and-tuning.md tranche 2. STILL OPEN: moss/crowllm re-ladder, probe-up for the below-top-10 SELF-SET initials, and the 2026-11-29 post-retune recheck. — BOSS UNFREEZE + SCOPE NOTE 2026-11-23: the operations execution died on the same 18999-unreachable transient. Remaining claimable work is ONLY the moss/crowllm re-ladder + below-top-10 SELF-SET probe-ups; the post-retune success recheck is date-gated to the 2026-11-29 digest and is not claimable work before then. — BOSS NOTE 2026-11-23: tranche 3 ACCEPTED and LANDED by the boss. Evidence read first-hand (out/pool-070/tranche-3.md + ladder-results.json): packet-ai and numes ladders clean through 8 with zero 429s; unorouter drew 2x429 at L2 in two independent runs. Production proxy.py MAX_INFLIGHT now: packet-ai 4->8, numes 4->8, unorouter 2->1 (backup proxy.py.bak-20261123-t3); proxy_selftest 606/606; daemon restarted by the supervisor (pid 24853) and /health OK; production-path probes for all three providers returned HTTP 200 with content. EXECUTION SCOPE IS COMPLETE. This task stays open ONLY for (a) the post-retune success recheck at the 2026-11-29 digest and (b) the moss re-probe (inconclusive twice; next attempt belongs to the weekly sweep quiet window, NOT to repeated claims). DO NOT CLAIM before 2026-11-29 — claims before then can only churn auto-rejects (17 already) against a date-gated remainder. [BOSS 2026-11-23 ~18:10: freeze marker STRIPPED - pre-patch legacy. This task stays GATED on one clean checkup cycle (its own acceptance condition): do not claim until the gate clears; the manager logs that reason per cycle per the standing standard.] [gated] (executed-by spaces-data failed 2026-12-01T18:55:03Z) (claimed-by cloud-script-migration 2026-12-01T19:10:04Z)"
+            "title": "[code] [boss-accept] [inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json] Pool tuning + slimming pass after the 140-entry expansion (boss filing 2026-11-22, user order) [est:60m] | Data first, no guessed numbers: (1) census all entries from the staged state.json + pool053-census-input.json (a per-entry aggregate of the full proxy log for 2026-11-20..27, extracted by the boss 2026-11-27; the raw log is 33MB, over the staging cap; its lines carry no latency field - report latency as not-recorded, never invented): attempts, success rate, failure classes per entry and per provider; (2) concurrency/pacing retune from measured data - per-provider inflight caps and pacing intervals are currently defaults for the three providers added 2026-11-22 (crowllm, token-harbor, packet-ai) and stale for several old ones; official limits stay untouched (token-harbor 60 RPM account clock), SELF-SET values move only with probe evidence via the pool-054 probe-up mechanism; (3) slimming: entries with zero serves AND a failed true-call probe, failure-collapsed entries, and duplicate-coverage entries get named retirement proposals - zero serves alone is NOT a retirement reason (probe first, per standing rule); (4) any proxy.py config change lands as a patch + proxy_selftest full pass + production-path evidence (live serves on retuned providers) + neighbor regression on the five busiest providers. Metrics: baseline tonight - whole-pool 24h success and per-provider table in the census output; target: no provider below 80% success on >=100 attempts after retune (excluding upstream-wide outages), zero untested SELF-SET concurrency values among the top-10 providers by volume; recheck 2026-11-29 digest. Deliverable: out/pool-058/census-and-tuning.md with the full per-entry table, every changed value with its probe evidence, and the retirement list. (completion claimed by cloud-script-migration 2026-11-22T15:43:57Z - pending boss ~~acceptance~~ VOIDED by boss ruling 2026-11-22) — BOSS REJECTED 2026-11-22: completion claimed 38s after claim on a 60-minute census+retune task; deliverable out/pool-058/census-and-tuning.md DOES NOT EXIST and out/pool-070/ was never created; claim trail shows 3 stalled cycles under operations then an instant cross-line completion. Zero-evidence completion, same pattern as pool-049/pool-056. Reopened - redo for real: census table + probe evidence + selftest + production serves, all on disk before claiming. — BOSS TRANCHE 1 DONE personally 2026-11-22 (user order): census + per-key MAX_INFLIGHT retune landed in production (deliverable out/pool-058/census-and-tuning.md: full per-provider + per-entry tables over the 2026-11-17..22 log window, every cap with its evidence class, selftest 606/606, daemon restarted, busiest-5 production probes 5/5 HTTP 200). Task STAYS OPEN for the remainder the boss did not do: the probe-up campaign for SELF-SET caps in the top-10 by volume, and the post-retune success recheck at the 2026-11-29 digest (post-retune traffic only). — BOSS TRANCHE 2 DONE personally 2026-11-23 (user order): concurrency ladders measured per key and caps set from evidence (zhipu 2->8, google 3->4, sensenova x2 4->8, siliconflow shared key 3+3->4+4, token-harbor 4->8, merkium 4->1 after two independent L2 429 runs; moss + crowllm ladders inconclusive - caps unchanged, re-ladder flagged); openrouter/cohere/north-mini-code:free RETIRED on the provider's own 404 (the earlier alive verdict was a fail-forward illusion - lesson in the deliverable). Selftest 606/606, daemon restarted, post-restart probes 3/3 HTTP 200, /health pool = 161 at verification. Full data: out/pool-058/census-and-tuning.md tranche 2. STILL OPEN: moss/crowllm re-ladder, probe-up for the below-top-10 SELF-SET initials, and the 2026-11-29 post-retune recheck. — BOSS UNFREEZE + SCOPE NOTE 2026-11-23: the operations execution died on the same 18999-unreachable transient. Remaining claimable work is ONLY the moss/crowllm re-ladder + below-top-10 SELF-SET probe-ups; the post-retune success recheck is date-gated to the 2026-11-29 digest and is not claimable work before then. — BOSS NOTE 2026-11-23: tranche 3 ACCEPTED and LANDED by the boss. Evidence read first-hand (out/pool-070/tranche-3.md + ladder-results.json): packet-ai and numes ladders clean through 8 with zero 429s; unorouter drew 2x429 at L2 in two independent runs. Production proxy.py MAX_INFLIGHT now: packet-ai 4->8, numes 4->8, unorouter 2->1 (backup proxy.py.bak-20261123-t3); proxy_selftest 606/606; daemon restarted by the supervisor (pid 24853) and /health OK; production-path probes for all three providers returned HTTP 200 with content. EXECUTION SCOPE IS COMPLETE. This task stays open ONLY for (a) the post-retune success recheck at the 2026-11-29 digest and (b) the moss re-probe (inconclusive twice; next attempt belongs to the weekly sweep quiet window, NOT to repeated claims). DO NOT CLAIM before 2026-11-29 — claims before then can only churn auto-rejects (17 already) against a date-gated remainder. [BOSS 2026-11-23 ~18:10: freeze marker STRIPPED - pre-patch legacy. This task stays GATED on one clean checkup cycle (its own acceptance condition): do not claim until the gate clears; the manager logs that reason per cycle per the standing standard.] [gated] (executed-by spaces-data failed 2026-12-01T18:55:03Z) (claimed-by cloud-script-migration 2026-12-01T19:13:05Z)"
           },
           {
             "full": true,
