@@ -1,100 +1,15 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-01T08:02:30Z",
+  "generatedAt": "2026-12-01T09:57:00Z",
   "judged": true,
   "round": "freebie-scan",
-  "deals": [
-    {
-      "title": "Modelflare 注册赠 0.25 美元体验额度",
-      "summary": "注册 Modelflare 可免费获得 0.25 美元模型调用体验额度。",
-      "category": "AI 与 API",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/modelflare-ai.html",
-      "conditions": [
-        "需注册",
-        "限新用户"
-      ],
-      "isHot": false
-    },
-    {
-      "title": "Proxmox VE（PVE）开源免费虚拟化平台",
-      "summary": "免费使用开源虚拟化平台 PVE，在电脑或服务器上运行和管理多个操作系统。",
-      "category": "软件限免",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/pve.html",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "网易叭哥说终身免费 AI 语音输入法",
-      "summary": "可终身免费使用网易叭哥说 AI 语音输入法。",
-      "category": "AI 与 API",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/bageshuo.html",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "Koofr 永久免费 10GB 网盘空间",
-      "summary": "可获得永久免费、不限速的 10GB 网盘空间，支持 WebDAV 和 rclone。",
-      "category": "云与算力",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/p/koofr",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "微软中文输入法免费使用",
-      "summary": "免费使用简洁、无广告的微软中文输入法，支持个人词库迁移。",
-      "category": "软件限免",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/weiruanshurufa.html",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "MDM 免费开源跨平台下载管理器",
-      "summary": "可免费使用开源下载管理器 MDM，支持 BT、磁力链接及跨平台运行。",
-      "category": "软件限免",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/mdm.html",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "MarkText 免费开源 Markdown 编辑器",
-      "summary": "可免费使用开源 Markdown 编辑器 MarkText，提供单屏写作体验。",
-      "category": "软件限免",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/marktext.html",
-      "conditions": [],
-      "isHot": false
-    },
-    {
-      "title": "腾讯 WorkBuddy 免费使用 DeepSeek 模型",
-      "summary": "可在腾讯 WorkBuddy 中免费使用 DeepSeek 模型，辅助办公和编程。",
-      "category": "AI 与 API",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/workbuddy.html",
-      "conditions": [],
-      "isHot": true
-    },
-    {
-      "title": "ArtCraft 免费开源创意工具",
-      "summary": "可免费使用开源创意工具 ArtCraft，涵盖图像处理、视频剪辑等用途。",
-      "category": "软件限免",
-      "sourceKey": "iplaysoft",
-      "url": "https://www.iplaysoft.com/artcraft.html",
-      "conditions": [],
-      "isHot": false
-    }
-  ],
+  "deals": [],
   "sourceResults": [
     {
       "sourceKey": "linuxdo",
       "status": "ok",
       "newCount": 0,
-      "error": "无新增；取数方式：筛查本批9条候选的标题、链接及摘要，并直读其中6条原帖正文核验；未确认符合全部免费条件且当前可领取的条目，存疑不收录。"
+      "error": "搜索索引发现：本轮无符合条目"
     },
     {
       "sourceKey": "v2ex",
@@ -106,7 +21,7 @@
       "sourceKey": "nodeseek",
       "status": "ok",
       "newCount": 0,
-      "error": "抓到但无符合条目"
+      "error": "无新增"
     },
     {
       "sourceKey": "hostloc",
@@ -135,14 +50,14 @@
     {
       "sourceKey": "iplaysoft",
       "status": "ok",
-      "newCount": 9,
-      "error": "已抓到 · 数据未公示；取数方式：仅依据本批提供的17条标题、链接及摘要筛选，未读取正文；收录9条，未公示的原价、截止时间不作推断。"
+      "newCount": 0,
+      "error": "无新增"
     },
     {
       "sourceKey": "github",
       "status": "ok",
       "newCount": 0,
-      "error": "已抓到 · 数据未公示；取数方式：仅依据本批提供的3条仓库标题、链接及摘要筛选；均为汇总清单，摘要未列出具体免费项目及领取条件，不收录为福利条目。"
+      "error": "无新增"
     }
   ],
   "hostlocQueries": [
@@ -151,6 +66,64 @@
     "site:hostloc.com 试用",
     "site:hostloc.com 羊毛",
     "site:hostloc.com 免费领取"
+  ],
+  "dropped": [
+    {
+      "index": 0,
+      "field": "sourceKey",
+      "reason": "value 'epic(Epic 免费游戏)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 1,
+      "field": "sourceKey",
+      "reason": "value 'ghxi(果核剥壳)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 2,
+      "field": "sourceKey",
+      "reason": "value 'ghxi(果核剥壳)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 3,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 4,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 5,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 6,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 7,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 8,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    },
+    {
+      "index": 9,
+      "field": "sourceKey",
+      "reason": "value 'iplaysoft(异次元软件世界)' not in ['linuxdo', 'v2ex', 'nodeseek', 'hostloc', 'epic', 'appinn', 'ghxi', 'iplaysoft', 'github']"
+    }
+  ],
+  "filtered": [
+    {
+      "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方",
+      "reason": "无明确免费信号"
+    }
   ],
   "egress": "vm"
 }
