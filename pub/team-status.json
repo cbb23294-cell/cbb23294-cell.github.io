@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-01T05:33:41Z",
+    "activity_generated_at": "2026-12-01T05:36:12Z",
     "empty_reasons": {
-      "claimed_now": "no open board task carries a live claim record",
+      "claimed_now": null,
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -10,28 +10,42 @@
   "admin_cycles": [
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-12-01T05:29:42Z",
+      "claimed_count": 1,
+      "current_task": {
+        "claimed_at": "2026-12-01T05:35:44Z",
+        "claimed_by": "float",
+        "claimed_by_zh": "机动",
+        "claimed_for": "28秒",
+        "task_id": "clou-026",
+        "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
+      },
+      "cycle_started_at": "2026-12-01T05:35:44Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "28秒",
+      "elapsed_sec": 28,
+      "last_cycle_ended": "2026-12-01T05:35:54Z",
       "name_zh": "云脚本迁移",
-      "state": "idle",
+      "state": "running",
       "workstream": "cloud-script-migration"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-12-01T05:32:09Z",
+      "claimed_count": 4,
+      "current_task": {
+        "claimed_at": "2026-12-01T05:36:03Z",
+        "claimed_by": "operations",
+        "claimed_by_zh": "运维",
+        "claimed_for": "9秒",
+        "task_id": "pool-091",
+        "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…"
+      },
+      "cycle_started_at": "2026-12-01T05:32:23Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "3分钟",
+      "elapsed_sec": 229,
+      "last_cycle_ended": "2026-12-01T05:36:06Z",
       "name_zh": "池优化",
-      "state": "idle",
+      "state": "running",
       "workstream": "pool-optimization"
     },
     {
@@ -89,7 +103,19 @@
   ],
   "boards": [
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "云脚本迁移",
+          "claimed_age_sec": 28,
+          "claimed_at": "2026-12-01T05:35:44Z",
+          "claimed_by": "float",
+          "claimed_by_zh": "机动",
+          "claimed_for": "28秒",
+          "task_id": "clou-026",
+          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
+          "workstream": "cloud-script-migration"
+        }
+      ],
       "done": 25,
       "escalation_latest": "2026-11-27T08:28:29Z ALERT pub_stale trigger=pub kind=collector_dead file=token-perks.json local_state=stale local_age_sec=129734…",
       "name_zh": "云脚本迁移",
@@ -97,12 +123,57 @@
         "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       ],
       "open": 1,
-      "status_updated": "2026-12-01T05:28:06Z",
+      "status_updated": "2026-12-01T05:34:49Z",
       "total": 26,
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 229,
+          "claimed_at": "2026-12-01T05:32:23Z",
+          "claimed_by": "pool-optimization-seat-1-42782-c950cfa3",
+          "claimed_by_zh": "池优化 席位42782",
+          "claimed_for": "3分钟",
+          "task_id": "pool-089",
+          "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 213,
+          "claimed_at": "2026-12-01T05:32:39Z",
+          "claimed_by": "spaces-data",
+          "claimed_by_zh": "空间数据",
+          "claimed_for": "3分钟",
+          "task_id": "pool-053",
+          "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 213,
+          "claimed_at": "2026-12-01T05:32:39Z",
+          "claimed_by": "spaces-data",
+          "claimed_by_zh": "空间数据",
+          "claimed_for": "3分钟",
+          "task_id": "pool-093",
+          "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-01T05:36:03Z",
+          "claimed_by": "operations",
+          "claimed_by_zh": "运维",
+          "claimed_for": "9秒",
+          "task_id": "pool-091",
+          "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+          "workstream": "pool-optimization"
+        }
+      ],
       "done": 85,
       "escalation_latest": "BLOCKED.md: reason: Task 181 remains gated on one clean checkup cycle; the staged 2026-11-20..2026-11-27 aggregate mixes pre/post-retune…",
       "name_zh": "池优化",
@@ -112,7 +183,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 15,
-      "status_updated": "2026-12-01T05:29:22Z",
+      "status_updated": "2026-12-01T05:34:48Z",
       "total": 100,
       "workstream": "pool-optimization"
     },
@@ -126,7 +197,7 @@
         "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md]…"
       ],
       "open": 2,
-      "status_updated": "2026-12-01T05:30:30Z",
+      "status_updated": "2026-12-01T05:34:49Z",
       "total": 18,
       "workstream": "security"
     },
@@ -141,7 +212,7 @@
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…"
       ],
       "open": 12,
-      "status_updated": "2026-12-01T05:28:35Z",
+      "status_updated": "2026-12-01T05:33:59Z",
       "total": 36,
       "workstream": "operations"
     },
@@ -156,13 +227,69 @@
         "[inputs: fleet-ops/datapack-20261130-video-space.md…"
       ],
       "open": 10,
-      "status_updated": "2026-12-01T05:26:20Z",
+      "status_updated": "2026-12-01T05:35:58Z",
       "total": 26,
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [],
-  "content_latest_at": "2026-12-01T05:30:30Z",
+  "claimed_now": [
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 229,
+      "claimed_at": "2026-12-01T05:32:23Z",
+      "claimed_by": "pool-optimization-seat-1-42782-c950cfa3",
+      "claimed_by_zh": "池优化 席位42782",
+      "claimed_for": "3分钟",
+      "task_id": "pool-089",
+      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 213,
+      "claimed_at": "2026-12-01T05:32:39Z",
+      "claimed_by": "spaces-data",
+      "claimed_by_zh": "空间数据",
+      "claimed_for": "3分钟",
+      "task_id": "pool-053",
+      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 213,
+      "claimed_at": "2026-12-01T05:32:39Z",
+      "claimed_by": "spaces-data",
+      "claimed_by_zh": "空间数据",
+      "claimed_for": "3分钟",
+      "task_id": "pool-093",
+      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "云脚本迁移",
+      "claimed_age_sec": 28,
+      "claimed_at": "2026-12-01T05:35:44Z",
+      "claimed_by": "float",
+      "claimed_by_zh": "机动",
+      "claimed_for": "28秒",
+      "task_id": "clou-026",
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
+      "workstream": "cloud-script-migration"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-01T05:36:03Z",
+      "claimed_by": "operations",
+      "claimed_by_zh": "运维",
+      "claimed_for": "9秒",
+      "task_id": "pool-091",
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
+      "workstream": "pool-optimization"
+    }
+  ],
+  "content_latest_at": "2026-12-01T05:35:58Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -195,8 +322,8 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-12-01T05:33:42Z",
-  "generated_at_utc": "2026-12-01T05:33:42Z",
+  "generated_at": "2026-12-01T05:36:13Z",
+  "generated_at_utc": "2026-12-01T05:36:13Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -375,7 +502,7 @@
         "healthy": true,
         "model": "openai/gpt-oss-20b",
         "provider": "groq",
-        "used": 101
+        "used": 108
       },
       {
         "cap": 7000,
@@ -1071,7 +1198,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1079,7 +1206,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1087,7 +1214,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1095,7 +1222,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1103,7 +1230,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1111,7 +1238,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1119,7 +1246,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1127,7 +1254,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -1135,7 +1262,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 200,
@@ -1239,7 +1366,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 371
+        "used": 373
       },
       {
         "cap": 200000,
@@ -1568,7 +1695,7 @@
         "healthy": true,
         "model": "openai/gpt-oss-20b",
         "provider": "groq",
-        "used": 101
+        "used": 108
       },
       {
         "cap": 7000,
@@ -2264,7 +2391,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2272,7 +2399,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2280,7 +2407,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2288,7 +2415,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2296,7 +2423,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2304,7 +2431,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2312,7 +2439,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2320,7 +2447,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 1000,
@@ -2328,7 +2455,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 525
+        "used": 529
       },
       {
         "cap": 200,
@@ -2432,7 +2559,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 371
+        "used": 373
       },
       {
         "cap": 200000,
@@ -2650,123 +2777,123 @@
   },
   "recent_completions": [
     {
-      "age_sec": 91,
+      "age_sec": 6,
       "board_zh": "池优化",
-      "completed_at": "2026-12-01T05:32:09Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_at": "2026-12-01T05:36:06Z",
+      "completed_by": "operations",
+      "completed_by_zh": "运维",
       "completed_ts_source": "result.txt",
-      "task_id": "task-089",
-      "task_no": 89,
-      "title": null,
+      "task_id": "pool-091",
+      "task_no": 91,
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md] Unblock…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 127,
+      "age_sec": 17,
+      "board_zh": "云脚本迁移",
+      "completed_at": "2026-12-01T05:35:54Z",
+      "completed_by": "float",
+      "completed_by_zh": "机动",
+      "completed_ts_source": "result.txt",
+      "task_id": "clou-026",
+      "task_no": 26,
+      "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
+      "workstream": "cloud-script-migration"
+    },
+    {
+      "age_sec": 242,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-01T05:32:09Z",
+      "completed_by": "pool-optimization-seat-1-42782-c950cfa3",
+      "completed_by_zh": "池优化 席位42782",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-089",
+      "task_no": 89,
+      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 278,
       "board_zh": "运维",
       "completed_at": "2026-12-01T05:31:33Z",
       "completed_by": null,
       "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "task-034",
+      "task_id": "oper-034",
       "task_no": 34,
-      "title": null,
+      "title": "[inputs: fleet-ops/leak-census-20261201.md, llm-workers/session_check.py…",
       "workstream": "operations"
     },
     {
-      "age_sec": 239,
-      "board_zh": "云脚本迁移",
-      "completed_at": "2026-12-01T05:29:42Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "task-026",
-      "task_no": 26,
-      "title": null,
-      "workstream": "cloud-script-migration"
-    },
-    {
-      "age_sec": 294,
+      "age_sec": 444,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T05:28:47Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
       "completed_ts_source": "result.txt",
-      "task_id": "task-093",
+      "task_id": "pool-093",
       "task_no": 93,
-      "title": null,
+      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 365,
+      "age_sec": 515,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T05:27:36Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
       "completed_ts_source": "result.txt",
-      "task_id": "task-053",
+      "task_id": "pool-053",
       "task_no": 53,
-      "title": null,
+      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 666,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-01T05:22:35Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "task-091",
-      "task_no": 91,
-      "title": null,
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 30784,
+      "age_sec": 30935,
       "board_zh": "池优化",
       "completed_at": "2026-11-30T21:00:36Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "pool-optimization-seat-1-22951-f82a2deb",
+      "completed_by_zh": "池优化 席位22951",
       "completed_ts_source": "done",
-      "task_id": "task-097",
+      "task_id": "pool-097",
       "task_no": 97,
-      "title": null,
+      "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 33567,
+      "age_sec": 33718,
       "board_zh": "运维",
       "completed_at": "2026-11-30T20:14:14Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
       "completed_ts_source": "result.txt",
-      "task_id": "task-029",
+      "task_id": "oper-029",
       "task_no": 29,
-      "title": null,
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
       "workstream": "operations"
     },
     {
-      "age_sec": 35338,
+      "age_sec": 35488,
       "board_zh": "运维",
       "completed_at": "2026-11-30T19:44:43Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "security",
+      "completed_by_zh": "安全",
       "completed_ts_source": "done",
-      "task_id": "task-030",
+      "task_id": "oper-030",
       "task_no": 30,
-      "title": null,
+      "title": "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
       "workstream": "operations"
     },
     {
-      "age_sec": 35663,
+      "age_sec": 35813,
       "board_zh": "运维",
       "completed_at": "2026-11-30T19:39:18Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "completed_by": "operations-seat-1-4494-9e9291b3",
+      "completed_by_zh": "运维 席位4494",
       "completed_ts_source": "done",
-      "task_id": "task-031",
+      "task_id": "oper-031",
       "task_no": 31,
-      "title": null,
+      "title": "[inputs: fleet-ops/PROBLEM-LEDGER.md, fleet-ops/datapack-20261129-defect…",
       "workstream": "operations"
     }
   ],
@@ -2792,9 +2919,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 1,
-        "tasks_total": 1,
-        "updated": "2026-12-01T05:28:06Z"
+        "tasks_open": 0,
+        "tasks_total": 0,
+        "updated": "2026-12-01T05:34:49Z"
       },
       "tasks": {
         "done": 25,
@@ -2802,7 +2929,7 @@
         "next_open": [
           {
             "full": true,
-            "title": "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md, fleet-ops/PROBLEM-LEDGER.md, llm-workers/run-manager.sh, llm-workers/restart_proxy.sh] rc=124 attribution for all five manager lines + restart-entry audit [est:30m] | Meeting ruling 2026-11-29 (baseline item A8): supervisor-state today shows last_rc=124 for the float, migration, operations, security and spaces manager jobs, but the security line's own log shows a clean 'nothing to do' exit - one rc value is being read as five different realities. Do: (1) per line, correlate supervisor state, manager log and child-process exits for the same run and attribute each 124 (idle-but-slow wrapper, genuine work timeout, wrapper error, stale state) - a guest hypothesis 'process leak, not backlog' is UNVERIFIED, test it, do not quote it; (2) fix only the attributed cause per line, never a blanket timeout raise; (3) audit every proxy restart entry point in the fleet and confirm each goes through restart_proxy.sh with its drain guard (meeting correction to baseline A10: the guard already landed 2026-11-26 - hunt bypasses, do not rebuild it). Deliverable: rc124-attribution.md in this workstream with per-line verdicts and evidence pointers. Metrics: lines with a written attribution - baseline 1 of 5 (security, by its log); target 5 of 5, plus restart entries inventoried with zero unguarded paths. Recheck 2026-12-02. | exists: rc124-attribution.md [BOSS ESCALATION 2026-12-01 - TOP PRIORITY: this is the cloud line's top item, ahead of routine cloud-board progress. Attribution [measured]: boss measurements 2026-12-01 - the supervisor state rc table shows manager-float, manager-migration, manager-ops, manager-pool, manager-security and manager-spaces ALL ending their latest rounds rc=124 (16:35-16:44Z), manager-migration-2 rc=1; the proxy log minute buckets show xingchi sol serves at zero after 16:30Z and ai-cf sol serves at zero after 15:48Z, while boss probes at 16:47-16:49Z returned HTTP 200 from both sol doors (xingchi 20.4s, ai-cf 27.5s, minimal prompts, reasoning=max) - the doors are alive, the callers are dead. Full evidence: the 2026-12-01 escalation entry in the staged problem ledger (declared in segment 1). Mechanism: a fixed cycle budget against unbounded per-cycle board work plus synchronous seat calls to sol at reasoning=max (real-context calls run 2-6 min); tonight's task wave (oper-032/033, the pool-093 rework, oper-034/035, spac-019-026) blew the budget, cycles die mid-call, and the backlog never drains. SCOPE RAISED: the original per-line attribution and restart-entry audit remain as the diagnostic slice, but the deliverable is now the eradication build below, executed as slices of at most 10 min each under a re-filed segment plan (stop and report rather than merging slices). (1) STRUCTURAL: per-cycle work is capped - bounded claims/intake per cycle, the cap derived from measured cycle timings and sol call-latency percentiles, stated in the deliverable with its data (no unmeasured round numbers); and no single model call may block a cycle beyond a bounded sub-budget - long judgment calls dispatch-and-collect across cycles, or an equivalent mechanism the line designs. Success criterion: a cycle ALWAYS exits within budget with rc=0, regardless of backlog size. (2) DETECTION: the emitter is the post-cycle watch layer, not the manager itself - after every cycle it reads each manager job's exit code from supervisor state (success-based liveness: the current watchdog checks only that managers run, not that they succeed; a manager that starts on time and dies on time every cycle counts as FAILED, not alive). Any rc=124 emits a manager.cycle_timeout event into the event stream, wired into the boss-events-watch wake patterns - probe-injection proof required, code reading does not count; two consecutive non-zero cycles on one seat escalate. DEAD-MAN'S SWITCH: a seat with no successful cycle for a bounded window - derived from the cycle period in the supervisor job table, the window and its basis stated in the deliverable - while its board holds open work emits a cycle-silence event of the obligation.leak class that wakes the boss; the reporting chain must not depend on the manager reporting its own death. (3) ACCEPTANCE IS A PRODUCTION-PATH LOAD DRILL (fixture suites do not count): file a synthetic wave of at least 15 tasks across at least 3 boards at once, comparable to tonight's real wave; run the real manager cycles against the real proxy and real models; show every cycle in the drill window exiting rc=0, seat sol serves never sitting at zero while open work exists on their boards, and the backlog draining cycle over cycle. Drill evidence (cycle table + serve buckets) goes in the eradication deliverable: cycle-budget-eradication.md in this workstream, first line exactly: # Cycle-budget eradication. Selftest suites may accompany the drill, never substitute for it. Recheck moved to 2026-12-03.] [BOSS CORRECTION 2026-12-01 (anatomy, measured from run-manager.sh itself ~00:58): the 600s cycle cap in the escalation above is NOT a careless number - it is a deliberate boss fix dated 2026-11-23 for the OPPOSITE failure (marathon cycles of 75+ min that collapsed dispatch throughput; the cap's own comment says so) [user-found]. The supervisor grants each manager job 5400s; the wrapper loops up to 3 cycles of at most 600s and exits on the first non-zero rc, so the supervisor's recorded rc=124 is the first cycle's timeout. The defect is COMPOSITION: inside the 600s cycle, the manager claims work and waits synchronously on queue_runner, whose per-worker timeout is 900s - a cycle that claims real work structurally cannot finish inside its own cap; empty cycles finish in seconds and exit 0, which is why the layer looked healthy on empty boards and collapses exactly when work arrives. AMENDED STRUCTURAL REQUIREMENT: decouple claim/dispatch from execution-waiting (dispatch async, collect results on later cycles) or bound the synchronous wait to a measured sub-budget; the structural layer must NOT be satisfied by merely raising the 600s cap - that resurrects the 2026-11-23 marathon failure the cap was created to kill. AMENDED DRILL REQUIREMENT: on top of the load drill above, a drill cycle that claims work must exit rc=0 with its workers still running to completion under their own supervision.] [BOSS SUPPLEMENT 2026-12-01 - failure-intensity breaker for the detection layer in (2): at least 3 failed (non-zero) cycles within 30 minutes on one seat stops silent recycling - the watch layer emits the escalation event, opens a named stall item on that seat's board, and wakes the boss via the boss-events-watch wake patterns. This complements, and does not replace, the two-consecutive-timeout escalation already specified above.] (claimed-by cloud-script-migration-seat-1-42170-6509f40f 2026-12-01T05:29:06Z)"
+            "title": "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md, fleet-ops/PROBLEM-LEDGER.md, llm-workers/run-manager.sh, llm-workers/restart_proxy.sh] rc=124 attribution for all five manager lines + restart-entry audit [est:30m] | Meeting ruling 2026-11-29 (baseline item A8): supervisor-state today shows last_rc=124 for the float, migration, operations, security and spaces manager jobs, but the security line's own log shows a clean 'nothing to do' exit - one rc value is being read as five different realities. Do: (1) per line, correlate supervisor state, manager log and child-process exits for the same run and attribute each 124 (idle-but-slow wrapper, genuine work timeout, wrapper error, stale state) - a guest hypothesis 'process leak, not backlog' is UNVERIFIED, test it, do not quote it; (2) fix only the attributed cause per line, never a blanket timeout raise; (3) audit every proxy restart entry point in the fleet and confirm each goes through restart_proxy.sh with its drain guard (meeting correction to baseline A10: the guard already landed 2026-11-26 - hunt bypasses, do not rebuild it). Deliverable: rc124-attribution.md in this workstream with per-line verdicts and evidence pointers. Metrics: lines with a written attribution - baseline 1 of 5 (security, by its log); target 5 of 5, plus restart entries inventoried with zero unguarded paths. Recheck 2026-12-02. | exists: rc124-attribution.md [BOSS ESCALATION 2026-12-01 - TOP PRIORITY: this is the cloud line's top item, ahead of routine cloud-board progress. Attribution [measured]: boss measurements 2026-12-01 - the supervisor state rc table shows manager-float, manager-migration, manager-ops, manager-pool, manager-security and manager-spaces ALL ending their latest rounds rc=124 (16:35-16:44Z), manager-migration-2 rc=1; the proxy log minute buckets show xingchi sol serves at zero after 16:30Z and ai-cf sol serves at zero after 15:48Z, while boss probes at 16:47-16:49Z returned HTTP 200 from both sol doors (xingchi 20.4s, ai-cf 27.5s, minimal prompts, reasoning=max) - the doors are alive, the callers are dead. Full evidence: the 2026-12-01 escalation entry in the staged problem ledger (declared in segment 1). Mechanism: a fixed cycle budget against unbounded per-cycle board work plus synchronous seat calls to sol at reasoning=max (real-context calls run 2-6 min); tonight's task wave (oper-032/033, the pool-093 rework, oper-034/035, spac-019-026) blew the budget, cycles die mid-call, and the backlog never drains. SCOPE RAISED: the original per-line attribution and restart-entry audit remain as the diagnostic slice, but the deliverable is now the eradication build below, executed as slices of at most 10 min each under a re-filed segment plan (stop and report rather than merging slices). (1) STRUCTURAL: per-cycle work is capped - bounded claims/intake per cycle, the cap derived from measured cycle timings and sol call-latency percentiles, stated in the deliverable with its data (no unmeasured round numbers); and no single model call may block a cycle beyond a bounded sub-budget - long judgment calls dispatch-and-collect across cycles, or an equivalent mechanism the line designs. Success criterion: a cycle ALWAYS exits within budget with rc=0, regardless of backlog size. (2) DETECTION: the emitter is the post-cycle watch layer, not the manager itself - after every cycle it reads each manager job's exit code from supervisor state (success-based liveness: the current watchdog checks only that managers run, not that they succeed; a manager that starts on time and dies on time every cycle counts as FAILED, not alive). Any rc=124 emits a manager.cycle_timeout event into the event stream, wired into the boss-events-watch wake patterns - probe-injection proof required, code reading does not count; two consecutive non-zero cycles on one seat escalate. DEAD-MAN'S SWITCH: a seat with no successful cycle for a bounded window - derived from the cycle period in the supervisor job table, the window and its basis stated in the deliverable - while its board holds open work emits a cycle-silence event of the obligation.leak class that wakes the boss; the reporting chain must not depend on the manager reporting its own death. (3) ACCEPTANCE IS A PRODUCTION-PATH LOAD DRILL (fixture suites do not count): file a synthetic wave of at least 15 tasks across at least 3 boards at once, comparable to tonight's real wave; run the real manager cycles against the real proxy and real models; show every cycle in the drill window exiting rc=0, seat sol serves never sitting at zero while open work exists on their boards, and the backlog draining cycle over cycle. Drill evidence (cycle table + serve buckets) goes in the eradication deliverable: cycle-budget-eradication.md in this workstream, first line exactly: # Cycle-budget eradication. Selftest suites may accompany the drill, never substitute for it. Recheck moved to 2026-12-03.] [BOSS CORRECTION 2026-12-01 (anatomy, measured from run-manager.sh itself ~00:58): the 600s cycle cap in the escalation above is NOT a careless number - it is a deliberate boss fix dated 2026-11-23 for the OPPOSITE failure (marathon cycles of 75+ min that collapsed dispatch throughput; the cap's own comment says so) [user-found]. The supervisor grants each manager job 5400s; the wrapper loops up to 3 cycles of at most 600s and exits on the first non-zero rc, so the supervisor's recorded rc=124 is the first cycle's timeout. The defect is COMPOSITION: inside the 600s cycle, the manager claims work and waits synchronously on queue_runner, whose per-worker timeout is 900s - a cycle that claims real work structurally cannot finish inside its own cap; empty cycles finish in seconds and exit 0, which is why the layer looked healthy on empty boards and collapses exactly when work arrives. AMENDED STRUCTURAL REQUIREMENT: decouple claim/dispatch from execution-waiting (dispatch async, collect results on later cycles) or bound the synchronous wait to a measured sub-budget; the structural layer must NOT be satisfied by merely raising the 600s cap - that resurrects the 2026-11-23 marathon failure the cap was created to kill. AMENDED DRILL REQUIREMENT: on top of the load drill above, a drill cycle that claims work must exit rc=0 with its workers still running to completion under their own supervision.] [BOSS SUPPLEMENT 2026-12-01 - failure-intensity breaker for the detection layer in (2): at least 3 failed (non-zero) cycles within 30 minutes on one seat stops silent recycling - the watch layer emits the escalation event, opens a named stall item on that seat's board, and wakes the boss via the boss-events-watch wake patterns. This complements, and does not replace, the two-consecutive-timeout escalation already specified above.] (claimed-by float 2026-12-01T05:35:44Z)"
           }
         ],
         "open": 1
@@ -2818,7 +2945,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-01T05:28:35Z"
+        "updated": "2026-12-01T05:33:59Z"
       },
       "tasks": {
         "done": 24,
@@ -2848,9 +2975,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 1,
-        "tasks_total": 1,
-        "updated": "2026-12-01T05:29:22Z"
+        "tasks_open": 0,
+        "tasks_total": 0,
+        "updated": "2026-12-01T05:34:48Z"
       },
       "tasks": {
         "done": 85,
@@ -2882,7 +3009,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-01T05:30:30Z"
+        "updated": "2026-12-01T05:34:49Z"
       },
       "tasks": {
         "done": 16,
@@ -2910,7 +3037,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-01T05:26:20Z"
+        "updated": "2026-12-01T05:35:58Z"
       },
       "tasks": {
         "done": 16,
