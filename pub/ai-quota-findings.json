@@ -1,9 +1,27 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-02T17:30:58Z",
+  "generated_at": "2026-12-02T19:33:21Z",
   "round": "ai-quota-refresh",
   "findings": [
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#28-google-gemini-google-ai-studio",
+      "providerName": "额度变化 · Google Gemini：限速文档新增 `gemini-4-live` 与 `gemini-4-live-translate` 两个模型，它们都在免费层提供 TPM 额度（分别为 65,000 和 20,000），免费可用模",
+      "changeText": "free_models：`Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— **免费层可用**，多数模型官方不公开逐模型限额，调用前以 AI Studio 的 Rate Limit 页为准、`Gemini Decision 1` —— **免费层可用**：200 RPM / 50,000 TPM / 10,000 RPD（Decisions API；不支持 Batch API）、`Gemini 4 Carbon`、`Gemini 4 Argon`、`Gemini 4 Neon`、`Genie 4`、`Gemini 3.1 Pro Preview`、`Gemini Omni Flash` (`gemini-omni-1.2-flash`) 与 Nano Banana 图像系列 —— **无免费层**（Free tier 明确标注 Not available / Not supported） → `Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— **免费层可用**，多数模型官方不公开逐模型限额，调用前以 AI Studio 的 Rate Limit 页为准、`Gemini Decision 1` —— **免费层可用**：200 RPM / 50,000 TPM / 10,000",
+      "changeDate": "Thu, 03 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#33-openrouter-模型统一网关",
+      "providerName": "额度变化 · OpenRouter：限速文档补全了高日限的触发门槛：表格阈值为 $10 credits，官方称实际从阈值下浮 1 credit（9 credits）起即按每日 1,000 次档计算。",
+      "changeText": "free_quota：免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；购满 10 credits 可将免费模型日限从 50 次提升至 1,000 次 → 免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；免费模型 **20 RPM、每日 50 次**，累计购买满 10 credits（表格阈值）后日限升至 1,000 次；官方说明为吸收凑整与充值手续费，实际自阈值下浮 1 credit（即 9 credits）起就按更高日限计 free_models：免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累计购买至少 $10 credits）。失败请求同样计入每日上限。、`openrouter/free` 从符合请求能力要求的可用免费模型中随机选择。需要指定模型时，从当前目录选独立的 `:free` 条目。 → 免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累",
+      "changeDate": "Thu, 03 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#46-morph-labs",
+      "providerName": "额度变化 · Morph Labs：官网首页新增托管开源模型 Amazon Ergo（`morph-ergo`，1.1T MoE / 55B 激活 / 1M 上下文，$1.00 输入、$0.03 缓存、$3.00 输出每 1M）；免费层 2",
+      "changeText": "free_models：托管开源模型（OpenAI 兼容）：`morph-kimik31`（Kimi K3.1 Pro，1M 上下文）、`morph-kimik3-abliterated`（Kimi K3.1 Pro Abliterated，1M，标注 Gated 需申请）、`morph-glm53-744b`（GLM-5.3 744B，1M）、`morph-glm53flash`（GLM-5.3-Flash，1M）、`morph-dsv41flash`、`morph-dsv41flash-1017`、`morph-dsv41flash-abliterated`（DeepSeek V4.1 Flash，1M，其中 Abliterated 标注 Gated 需申请） —— 免费层 **每月 200 次请求**（200 req free every month，按月重置）；另有 Ultra 订阅 **$200/月不限量** Kimi K3.1 与 DeepSeek V4.1 Flash、专用 API：Fast Apply `morph-v3-fast`（$0.80 输入 / $1.20 输出每 1M，262K）、`morph-v3-large`（$0.90 输入 / $1.90 输出每 1M，262K）、WarpGrep `morph-warp-grep-v2`（$0.80/100K，",
+      "changeDate": "Thu, 03 Dec 2026 00:00:00 +0000"
+    },
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#81-kiro-aws-背景-agentic-ide",
       "providerName": "额度变化 · Kiro：Kiro Free 每月 50 credits、可用开源权重模型 + Claude Sonnet 4.5 的规则未变，但官方页面列出的开源权重模型阵容已更新为 Kimi K3、DeepSeek 3.2、MiniMax",
@@ -21,12 +39,6 @@
       "providerName": "额度变化 · 智谱 AI GLM：官方定价页与特惠专区重新公示新用户注册专享「2000万免费Tokens资源包」及「120次图像和视频资源包」。",
       "changeText": "free_quota：新用户资源包**以注册后控制台到账为准**：历史官方页曾写「注册得 2000 万 Tokens」，但**现行定价页与特惠区已不再公示该数额**（2026-11-03 复核，只看到 7 折付费资源包与邀请奖励）；免费模型本身不需要资源包 → 新用户注册专享：赠送 **2000 万免费 Tokens 资源包**与 **120 次图像和视频资源包**（定价页及特惠区已恢复官方公示）；`glm-4.7-flash` 与 `glm-4.6v-flash` 等基础模型本身长期 0 元免费调用，无需消耗资源包 tier_caveats：**版本代差**：0 元只覆盖 4.x 代，最新一代 5.x（GLM-5.3 / GLM-5.3-Flash）全部收费；想要最新模型只能付费（新用户资源包是否到账以控制台为准）、**限速按模型独立设置且数值不公开**：官方速率限制文档未给统一 RPM/TPM 数值，需登录控制台「速率限制」页查看本账户额度；触发限流返回错误码 1302、平台过载返回 1305；可申请提并发（10 个工作日审核）、**旧模型会下线**：GLM-4.5-Flash 已于 2026-01-30 下线（自动路由至 4.7-Flash）；调用方不应把免费 model id 写死，需关注官方下线公告、新用户资源包（历史说法「2000 万 Tokens + 120 次图像/",
       "changeDate": "Tue, 01 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#46-morph-labs",
-      "providerName": "额度变化 · Morph Labs：官方定价页新增语音转文字专用 API：`morph-transcribe` 与 `morph-transcribe-live`（按音频小时折算 45,000 输入 token 计费、输出免费）；免费层每月",
-      "changeText": "free_models：托管开源模型（OpenAI 兼容）：`morph-kimik31`（Kimi K3.1 Pro，1M 上下文）、`morph-kimik3-abliterated`（Kimi K3.1 Pro Abliterated，1M，标注 Gated 需申请）、`morph-glm53-744b`（GLM-5.3 744B，1M）、`morph-glm53flash`（GLM-5.3-Flash，1M）、`morph-dsv41flash` / `morph-dsv41flash-1017` / `morph-dsv41flash-abliterated`（DeepSeek V4.1 Flash，1M，其中 Abliterated 标注 Gated 需申请） —— 免费层 **每月 200 次请求**（200 req free every month，按月重置）；另有 Ultra 订阅 **$200/月不限量** Kimi K3.1 与 DeepSeek V4.1 Flash、专用 API：Fast Apply `morph-v3-fast`（$0.80 输入 / $1.20 输出每 1M，262K）、`morph-v3-large`（$0.90/$1.90 每 1M，262K）、WarpGrep `morph-warp-grep-v2`（$0.80/100K，Pro",
-      "changeDate": "Mon, 30 Nov 2026 00:00:00 +0000"
     },
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#38-cerebras-inference-晶圆级推理",
@@ -101,12 +113,6 @@
       "changeDate": "Sat, 21 Nov 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#28-google-gemini-google-ai-studio",
-      "providerName": "额度变化 · Google Gemini：官方明确 Gemini 4 Neon 与 Genie 4（models/genie-4）不支持免费层（Not available / Not supported）",
-      "changeText": "free_models：`Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— **免费层可用**，按速率限额滚动（RPD 太平洋时间午夜重置）；多数模型官方不公开逐模型数值（具体限额在 AI Studio 内显示），调用前以 AI Studio 的 Rate Limit 页为准、`Gemin… → `Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— **免费层可用**，按速率限额滚动（RPD 太平洋时间午夜重置）；多数模型官方不公开逐模型数值（具体限额在 AI Studio 内显示），调用前以 AI Studio 的 Rate Limit 页为准、`Gemin… tier_caveats：**不是所有模型都有免费层**：Flash 级部分模型 / Gemma 4 / Embedding 系列可用，但官方不再逐一公示；`Gemini 4 Argon`、`Gemini 3.1 Pro Preview`、`Gemini Omni Flash` (`gemini-omni-1.2-flash`)、Nano B… → **不是所有模型都有免费层**：Flash 级部分模型 / Gemma 4 / Embedding 系列可用，但官方不再逐一公示；`Gemini 4 Carbon/Argon/",
-      "changeDate": "Fri, 20 Nov 2026 00:00:00 +0000"
-    },
-    {
       "guid": "https://github.com/rockbenben/free-llm-intel#1-deepseek-深度求索",
       "providerName": "额度变化 · DeepSeek：更新 Search 与 Fetch API 计费规则：模型调用触发的服务端搜索与网页抓取工具本身免收调用费，改为仅按 Token 计费，API 计费单位改为每 1,000 次成功请求 5 元",
       "changeText": "promotions：实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：搜… → 实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：S…",
@@ -131,28 +137,23 @@
       "changeDate": "Tue, 17 Nov 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#25-阶跃星辰-stepfun",
-      "providerName": "额度变化 · 阶跃星辰 StepFun：StepAudio 3 系列限时免费截止时间由北京时间 2026-11-17 11:59:59 顺延至 2026-11-23 11:59:59（12:00:00 起按新价格计费）。",
-      "changeText": "validity：仅适用限免政策的 StepAudio 3 模型限免至北京时间 2026-11-17 11:59:59（12:00:00 起恢复计费）。 → 仅适用限免政策的 StepAudio 3 模型限免至北京时间 2026-11-23 11:59:59（12:00:00 起恢复计费）。 free_models：StepAudio 3 中适用限时免费政策的模型（具体范围以控制台为准；限免至 2026-11-17 11:59:59 北京时间，之后恢复计费） → StepAudio 3 系列中适用限时免费政策的模型 —— 限免至北京时间 2026-11-23 11:59:59，之后恢复计费（具体范围以控制台为准） tier_caveats：仅适用限免政策的模型限免至 2026-11-17 11:59:59；已收费模型继续原价计费，勿将整个系列视为免费、Step 5 Preview 仅缓存命中输入价格：2026-10-14 00:30 前已按量调用该模型的用户保留 0.35 元/百万 tokens；其他用户为 0.70 元，非缓存输入与输出另计费、个人账… → 仅适用限免政策的模型限免至 2026-11-23 11:59:59；已收费模型继续原价计费，勿将整个系列视为免费、Step 5 Preview 仅缓存命中输入价格：2026-10-14 00:30 前已按量调用该模型的用户保留",
-      "changeDate": "Tue, 17 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#47-relace",
-      "providerName": "额度变化 · Relace：官方定价页已改为全部模型按 token 计费（无订阅、无最低消费），不再出现免费套餐（free tier）与 compact/apply/rank/search 免费编程模型，模型阵容换成 DeepSeek V4",
-      "changeText": "free_quota：官方定价页原文：提供在线 Playground 并可**“从免费套餐（free tier）开始在您的应用中测试 Relace 模型”**（Sign Up for Free）；具体免费额度未公开数字，以注册后控制台为准 → 官方定价页原文：**“All models are billed per token, pay as you go, with no subscription or minimum.”** 页面已不再出现免费套餐（free tier）、Playground 免费测试或任何免费额度表述，全部模型按每百万 token 计… free_models：面向编程智能体的推理模型 `relace-compact`、`relace-apply-3`、`relace-rank`、`relace-search`（代码改写/检索/排序）—— **免费套餐（free tier）可用**，具体配额注册后查看 → DeepSeek V4 Pro —— **无免费额度**，按 token 计费：输入 $0.50 / 缓存输入 $0.05 / 输出 $2.00（每百万 token）、DeepSeek V4 Flash —— **无免费额度**，按 token 计费：输入 $0.07 / 缓存输入 $0.014 / 输出 $0.14… validity：以注册后控制台显示为",
-      "changeDate": "Tue, 17 Nov 2026 00:00:00 +0000"
+      "guid": "refresh-2026-12-03-google-gemini",
+      "providerName": "谷歌 Gemini",
+      "changeText": "免费模型清单更新：上次巡检记录未列出 Gemini 4 Hydrogen → 当前官方定价页列出 gemini-4-hydrogen，其 Standard 档免费层的输入、输出（含思考 token）和上下文缓存均标为 Free of charge。前值依据：free-llm-intel 变更日志 2026-12-03 的 free_models 记录（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）；后值依据：Google Gemini 官方定价页（https://ai.google.dev/pricing）。这是相对巡检记录的新增，不据此认定实际上架日期，也不将此前未记录等同于此前无免费层。",
+      "changeDate": "2026-12-03"
     }
   ],
   "findingsCount": 23,
   "no_change": false,
   "warnings": [
-    "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
+    "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
     "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[23] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
-    "fetch: feed[25] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[27] duplicate guid 'https://github.com/rockbenben/free-llm-intel#57-parallel-web' dropped (kept first)",
+    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
+    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[26] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
+    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
     "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -197,7 +198,7 @@
     },
     "changesFeed": {
       "ok": true,
-      "items": 89
+      "items": 92
     }
   },
   "pool": {
