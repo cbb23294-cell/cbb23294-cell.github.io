@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-03T09:49:19Z",
+  "generated_at": "2026-12-03T11:39:21Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -138,12 +138,48 @@
     },
     {
       "guid": "refresh-2026-12-03-google-gemini",
-      "providerName": "谷歌 Gemini",
-      "changeText": "免费模型清单：上次巡检记录未收录 gemini-4-hydrogen → 本次官方定价页已列出 Gemini 4 Hydrogen，Standard 免费层的输入、输出（含思考 tokens）均标注为“Free of charge”。后值依据：Google AI Studio 免费层（https://ai.google.dev/pricing）的 Gemini 4 Hydrogen / Standard 表；前值对照：free-llm-intel 变更日志（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）中 Google Gemini 的 free_models 记录。仅确认相对巡检记录新增，不据此认定此前收费或实际于今日上线。",
+      "providerName": "Google Gemini",
+      "changeText": "新增 `gemini-4-live` (TPM 65,000) 和 `gemini-4-live-translate` (TPM 20,000) 模型在免费层可用，`Gemini 4 Carbon`、`Gemini 4 Argon`、`Gemini 4 Neon`、`Genie 4`、`Gemini 3.1 Pro Preview`、`Gemini Omni Flash` 与 Nano Banana 图像系列仍无免费层（依据：free-llm-intel 变更日志 2026-12-03）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-openrouter",
+      "providerName": "OpenRouter",
+      "changeText": "免费模型日限逻辑更新：累计购买不足 $10 credits 时限为 50 次/日；累计购买达 $10 credits 阈值（官方称实际从 9 credits 起）后提升至 1,000 次/日（依据：free-llm-intel 变更日志 2026-12-03）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-morph-labs",
+      "providerName": "Morph Labs",
+      "changeText": "新增语音转文字 API `morph-transcribe` (输入/小时 45,000 token) 和实时流式 `morph-transcribe-live` (输入/小时 45,000 token)，均按量计费，不影响每月 200 次请求免费额度（依据：free-llm-intel 变更日志 2026-11-30）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-kiro",
+      "providerName": "Kiro",
+      "changeText": "开源权重模型阵容更新：原为 MiniMax M2.1 等，更新为 Kimi K3、DeepSeek 3.2、MiniMax M2.5、GLM-5、Qwen3 Coder Next 等（依据：free-llm-intel 变更日志 2026-12-01）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-parallel-web-api",
+      "providerName": "Parallel Web API",
+      "changeText": "Scale 付费档的 Search/Extract 限速从 1,500 次/分钟提高到 3,000 次/分钟；Build 档的 Search/Extract 限速为 600 次/分钟，Decisions API 600 次/分钟，Task API 2,000 次/分钟（依据：free-llm-intel 变更日志 2026-12-01）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-zhipu-glm",
+      "providerName": "智谱 GLM",
+      "changeText": "新用户注册专享：赠送 2000 万免费 Tokens 资源包与 120 次图像和视频资源包（依据：free-llm-intel 变更日志 2026-12-01）",
+      "changeDate": "2026-12-03"
+    },
+    {
+      "guid": "refresh-2026-12-03-moss",
+      "providerName": "复旦 MOSS",
+      "changeText": "MOSS-Live API 从 12 月 4 日 12:00（北京时间）起开始区分语音/视频计费（依据：free-llm-intel 变更日志 2026-11-28）",
       "changeDate": "2026-12-03"
     }
   ],
-  "findingsCount": 23,
+  "findingsCount": 29,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
