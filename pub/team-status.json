@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T19:06:11Z",
+    "activity_generated_at": "2026-12-03T19:08:36Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T19:03:04Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "3分钟",
+        "claimed_for": "5分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T19:03:04Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "3分钟",
-      "elapsed_sec": 187,
+      "elapsed": "5分钟",
+      "elapsed_sec": 333,
       "last_cycle_ended": "2026-12-03T19:03:18Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -58,18 +58,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T19:05:52Z",
+        "claimed_at": "2026-12-03T19:06:52Z",
         "claimed_by": "operations-seat-1-12097-03bd1402",
         "claimed_by_zh": "运维 席位12097",
-        "claimed_for": "19秒",
+        "claimed_for": "1分钟",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T19:05:52Z",
+      "cycle_started_at": "2026-12-03T19:06:52Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "19秒",
-      "elapsed_sec": 19,
-      "last_cycle_ended": "2026-12-03T19:04:36Z",
+      "elapsed": "1分钟",
+      "elapsed_sec": 105,
+      "last_cycle_ended": "2026-12-03T19:08:35Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -106,11 +106,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 187,
+          "claimed_age_sec": 333,
           "claimed_at": "2026-12-03T19:03:04Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "3分钟",
+          "claimed_for": "5分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -160,11 +160,11 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 19,
-          "claimed_at": "2026-12-03T19:05:52Z",
+          "claimed_age_sec": 105,
+          "claimed_at": "2026-12-03T19:06:52Z",
           "claimed_by": "operations-seat-1-12097-03bd1402",
           "claimed_by_zh": "运维 席位12097",
-          "claimed_for": "19秒",
+          "claimed_for": "1分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
@@ -179,7 +179,7 @@
         "[inputs: llm-workers/manager.py, fleet-ops/datapack-20261129-defect-and…"
       ],
       "open": 12,
-      "status_updated": "2026-12-03T19:02:46Z",
+      "status_updated": "2026-12-03T19:07:46Z",
       "total": 40,
       "workstream": "operations"
     },
@@ -201,28 +201,28 @@
   "claimed_now": [
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 187,
+      "claimed_age_sec": 333,
       "claimed_at": "2026-12-03T19:03:04Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "3分钟",
+      "claimed_for": "5分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 19,
-      "claimed_at": "2026-12-03T19:05:52Z",
+      "claimed_age_sec": 105,
+      "claimed_at": "2026-12-03T19:06:52Z",
       "claimed_by": "operations-seat-1-12097-03bd1402",
       "claimed_by_zh": "运维 席位12097",
-      "claimed_for": "19秒",
+      "claimed_for": "1分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
     }
   ],
-  "content_latest_at": "2026-12-03T19:06:07Z",
+  "content_latest_at": "2026-12-03T19:07:46Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -255,8 +255,8 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T19:06:12Z",
-  "generated_at_utc": "2026-12-03T19:06:12Z",
+  "generated_at": "2026-12-03T19:08:37Z",
+  "generated_at_utc": "2026-12-03T19:08:37Z",
   "live_pi_workers": {
     "by_model": {
       "crowllm/deepseek-v4-flash-0731-thinking:free": 2,
@@ -1060,7 +1060,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 19
+        "used": 20
       },
       {
         "cap": 300,
@@ -1340,7 +1340,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 200000,
@@ -1476,7 +1476,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-V3.2",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1484,7 +1484,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-35B-A3B",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1492,7 +1492,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1500,7 +1500,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1508,7 +1508,7 @@
         "healthy": true,
         "model": "zai-org/GLM-4.5-Air",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1516,7 +1516,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-27B",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1524,7 +1524,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-R1",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1532,7 +1532,7 @@
         "healthy": true,
         "model": "Qwen/Qwen2.5-72B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1540,7 +1540,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-VL-32B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1548,7 +1548,7 @@
         "healthy": true,
         "model": "inclusionAI/Ling-flash-2.0",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1556,7 +1556,7 @@
         "healthy": true,
         "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -1564,7 +1564,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       }
     ],
     "healthy_entries": 152,
@@ -2286,7 +2286,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 19
+        "used": 20
       },
       {
         "cap": 300,
@@ -2566,7 +2566,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 200000,
@@ -2702,7 +2702,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-V3.2",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2710,7 +2710,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-35B-A3B",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2718,7 +2718,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2726,7 +2726,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2734,7 +2734,7 @@
         "healthy": true,
         "model": "zai-org/GLM-4.5-Air",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2742,7 +2742,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-27B",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2750,7 +2750,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-R1",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2758,7 +2758,7 @@
         "healthy": true,
         "model": "Qwen/Qwen2.5-72B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2766,7 +2766,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-VL-32B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2774,7 +2774,7 @@
         "healthy": true,
         "model": "inclusionAI/Ling-flash-2.0",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2782,7 +2782,7 @@
         "healthy": true,
         "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       },
       {
         "cap": 300,
@@ -2790,7 +2790,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 264
+        "used": 270
       }
     ],
     "healthy_entries": 152,
@@ -2800,9 +2800,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 94,
+      "age_sec": 1,
       "board_zh": "运维",
-      "completed_at": "2026-12-03T19:04:36Z",
+      "completed_at": "2026-12-03T19:08:35Z",
       "completed_by": "operations-seat-1-12097-03bd1402",
       "completed_by_zh": "运维 席位12097",
       "completed_ts_source": "result.txt",
@@ -2812,7 +2812,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 172,
+      "age_sec": 318,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T19:03:18Z",
       "completed_by": "security",
@@ -2824,7 +2824,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 11999,
+      "age_sec": 12144,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T15:46:12Z",
       "completed_by": "pool-optimization-seat-1-3040-bb2e61a4",
@@ -2836,7 +2836,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 124391,
+      "age_sec": 124536,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2848,7 +2848,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 132782,
+      "age_sec": 132927,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2860,7 +2860,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 140613,
+      "age_sec": 140758,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2872,7 +2872,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 150371,
+      "age_sec": 150516,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2884,7 +2884,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 165464,
+      "age_sec": 165609,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2896,7 +2896,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 177247,
+      "age_sec": 177392,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2908,7 +2908,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 179638,
+      "age_sec": 179783,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -3022,7 +3022,7 @@
         "tasks_done": 0,
         "tasks_open": 1,
         "tasks_total": 1,
-        "updated": "2026-12-03T19:02:46Z"
+        "updated": "2026-12-03T19:07:46Z"
       },
       "tasks": {
         "done": 28,
