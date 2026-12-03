@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T09:40:47Z",
+    "activity_generated_at": "2026-12-03T09:43:02Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T09:39:14Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "1分钟",
+        "claimed_for": "3分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T09:39:14Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "1分钟",
-      "elapsed_sec": 94,
+      "elapsed": "3分钟",
+      "elapsed_sec": 229,
       "last_cycle_ended": "2026-12-03T09:39:28Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -35,14 +35,14 @@
         "claimed_at": "2026-12-03T09:35:55Z",
         "claimed_by": "operations",
         "claimed_by_zh": "运维",
-        "claimed_for": "4分钟",
+        "claimed_for": "7分钟",
         "task_id": "pool-053",
         "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…"
       },
       "cycle_started_at": "2026-12-03T09:35:55Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "4分钟",
-      "elapsed_sec": 293,
+      "elapsed": "7分钟",
+      "elapsed_sec": 428,
       "last_cycle_ended": "2026-12-03T09:36:29Z",
       "name_zh": "池优化",
       "state": "running",
@@ -65,18 +65,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T09:40:16Z",
+        "claimed_at": "2026-12-03T09:42:17Z",
         "claimed_by": "spaces-data",
         "claimed_by_zh": "空间数据",
-        "claimed_for": "32秒",
+        "claimed_for": "46秒",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T09:40:16Z",
+      "cycle_started_at": "2026-12-03T09:42:17Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "32秒",
-      "elapsed_sec": 32,
-      "last_cycle_ended": "2026-12-03T09:40:25Z",
+      "elapsed": "46秒",
+      "elapsed_sec": 46,
+      "last_cycle_ended": "2026-12-03T09:42:23Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -113,11 +113,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 94,
+          "claimed_age_sec": 229,
           "claimed_at": "2026-12-03T09:39:14Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "1分钟",
+          "claimed_for": "3分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -130,7 +130,7 @@
         "[judgment] [inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       ],
       "open": 1,
-      "status_updated": "2026-12-03T09:36:48Z",
+      "status_updated": "2026-12-03T09:42:23Z",
       "total": 26,
       "workstream": "cloud-script-migration"
     },
@@ -138,11 +138,11 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 293,
+          "claimed_age_sec": 428,
           "claimed_at": "2026-12-03T09:35:55Z",
           "claimed_by": "operations",
           "claimed_by_zh": "运维",
-          "claimed_for": "4分钟",
+          "claimed_for": "7分钟",
           "task_id": "pool-053",
           "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
           "workstream": "pool-optimization"
@@ -157,7 +157,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 14,
-      "status_updated": "2026-12-03T09:36:18Z",
+      "status_updated": "2026-12-03T09:42:01Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -179,18 +179,18 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 32,
-          "claimed_at": "2026-12-03T09:40:16Z",
+          "claimed_age_sec": 46,
+          "claimed_at": "2026-12-03T09:42:17Z",
           "claimed_by": "spaces-data",
           "claimed_by_zh": "空间数据",
-          "claimed_for": "32秒",
+          "claimed_for": "46秒",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
         }
       ],
       "done": 28,
-      "escalation_latest": "BLOCKED.md: reason: 无法开始六面自审：TASKS.md:583 要求先验证 clou-026 落地及 2026-12-03 池与团队稳定性复查通过；当前目录内未取得可核验的通过证据，已有…",
+      "escalation_latest": "BLOCKED.md: reason: Pre-start gate for the six-facet self-audit is unmet as measured at 2026-12-03T09:41Z — clou-026 is still state=open…",
       "name_zh": "运维",
       "next_open": [
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
@@ -220,39 +220,39 @@
   "claimed_now": [
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 293,
+      "claimed_age_sec": 428,
       "claimed_at": "2026-12-03T09:35:55Z",
       "claimed_by": "operations",
       "claimed_by_zh": "运维",
-      "claimed_for": "4分钟",
+      "claimed_for": "7分钟",
       "task_id": "pool-053",
       "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 94,
+      "claimed_age_sec": 229,
       "claimed_at": "2026-12-03T09:39:14Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "1分钟",
+      "claimed_for": "3分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 32,
-      "claimed_at": "2026-12-03T09:40:16Z",
+      "claimed_age_sec": 46,
+      "claimed_at": "2026-12-03T09:42:17Z",
       "claimed_by": "spaces-data",
       "claimed_by_zh": "空间数据",
-      "claimed_for": "32秒",
+      "claimed_for": "46秒",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
     }
   ],
-  "content_latest_at": "2026-12-03T09:39:56Z",
+  "content_latest_at": "2026-12-03T09:42:23Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -265,9 +265,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "operations": {
-      "dropped_hash_keys": 288,
+      "dropped_hash_keys": 289,
       "exists": true,
-      "latest": "BLOCKED.md: reason: 无法开始六面自审：TASKS.md:583 要求先验证 clou-026 落地及 2026-12-03 池与团队稳定性复查通过；当前目录内未取得可核验的通过证据，已有…"
+      "latest": "BLOCKED.md: reason: Pre-start gate for the six-facet self-audit is unmet as measured at 2026-12-03T09:41Z — clou-026 is still state=open…"
     },
     "pool-optimization": {
       "dropped_hash_keys": 534,
@@ -285,25 +285,12 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T09:40:49Z",
-  "generated_at_utc": "2026-12-03T09:40:49Z",
+  "generated_at": "2026-12-03T09:43:03Z",
+  "generated_at_utc": "2026-12-03T09:43:03Z",
   "live_pi_workers": {
-    "by_model": {
-      "numes/deepseek/deepseek-v4.1-flash:free": 2
-    },
-    "running": [
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 23341,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 23342,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 2
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -1167,7 +1154,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1175,7 +1162,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1183,7 +1170,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1191,7 +1178,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1199,7 +1186,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1207,7 +1194,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1215,7 +1202,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1223,7 +1210,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -1231,7 +1218,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 200,
@@ -2409,7 +2396,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2417,7 +2404,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2425,7 +2412,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2433,7 +2420,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2441,7 +2428,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2449,7 +2436,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2457,7 +2444,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2465,7 +2452,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 1000,
@@ -2473,7 +2460,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 185
+        "used": 189
       },
       {
         "cap": 200,
@@ -2851,9 +2838,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 21,
+      "age_sec": 39,
       "board_zh": "运维",
-      "completed_at": "2026-12-03T09:40:25Z",
+      "completed_at": "2026-12-03T09:42:23Z",
       "completed_by": "spaces-data",
       "completed_by_zh": "空间数据",
       "completed_ts_source": "result.txt",
@@ -2863,7 +2850,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 79,
+      "age_sec": 214,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T09:39:28Z",
       "completed_by": "security",
@@ -2875,7 +2862,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 258,
+      "age_sec": 393,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T09:36:29Z",
       "completed_by": "operations",
@@ -2887,7 +2874,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 90467,
+      "age_sec": 90602,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2899,7 +2886,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 98858,
+      "age_sec": 98993,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2911,7 +2898,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 106690,
+      "age_sec": 106825,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2923,7 +2910,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 116448,
+      "age_sec": 116583,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2935,7 +2922,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 131541,
+      "age_sec": 131676,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2947,7 +2934,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 143324,
+      "age_sec": 143459,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2959,7 +2946,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 145715,
+      "age_sec": 145850,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -2978,41 +2965,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "numes/deepseek/deepseek-v4.1-flash:free": 2
-    },
-    "running": [
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 23341,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 23342,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 2
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 2,
-      "model": "numes/deepseek/deepseek-v4.1-flash:free"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "numes/deepseek/deepseek-v4.1-flash:free",
-      "pid": 23341,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "numes/deepseek/deepseek-v4.1-flash:free",
-      "pid": 23342,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -3024,7 +2982,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-03T09:36:48Z"
+        "updated": "2026-12-03T09:42:23Z"
       },
       "tasks": {
         "done": 25,
@@ -3041,7 +2999,7 @@
     "operations": {
       "escalation": {
         "exists": true,
-        "latest": "- key=d65a2544c4f6"
+        "latest": "- key=2097a95aae9d"
       },
       "status": {
         "exists": true,
@@ -3080,7 +3038,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-03T09:36:18Z"
+        "updated": "2026-12-03T09:42:01Z"
       },
       "tasks": {
         "done": 92,
