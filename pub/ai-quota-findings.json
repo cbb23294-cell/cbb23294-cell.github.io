@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-03T19:42:30Z",
+  "generated_at": "2026-12-03T22:02:38Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -9,12 +9,18 @@
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
       "changeDate": "2026-12-04"
+    },
+    {
+      "guid": "refresh-2026-12-04-google-gemini",
+      "providerName": "谷歌 Gemini",
+      "changeText": "免费模型名单新增 Gemini 4 Hydrogen（gemini-4-hydrogen）：上次巡检列表未收录 → 当前官方定价页已列出，Standard 免费层的输入、输出（含思考 tokens）及上下文缓存均标为“Free of charge”。前值依据：free-llm-intel 变更日志 2026-12-03 的巡检后免费模型列表；后值依据：Google AI Studio 免费层定价页（https://ai.google.dev/pricing，Gemini 4 Hydrogen / Standard）。仅确认相对上次巡检记录新增，不据此推断此前收费或实际发布日期。",
+      "changeDate": "2026-12-04"
     }
   ],
-  "findingsCount": 1,
-  "no_change": true,
+  "findingsCount": 2,
+  "no_change": false,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(16384 bytes read, 140641 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(65536 bytes read, 91489 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -29,7 +35,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(16384 bytes read, 140641 more expected)"
+      "error": "IncompleteRead(65536 bytes read, 91489 more expected)"
     }
   },
   "pool": {
