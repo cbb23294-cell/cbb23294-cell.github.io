@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T13:42:15Z",
+    "activity_generated_at": "2026-12-03T13:44:51Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T13:40:13Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "2分钟",
+        "claimed_for": "4分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T13:40:13Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "2分钟",
-      "elapsed_sec": 123,
+      "elapsed": "4分钟",
+      "elapsed_sec": 278,
       "last_cycle_ended": "2026-12-03T13:40:55Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -32,18 +32,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T13:41:45Z",
+        "claimed_at": "2026-12-03T13:44:47Z",
         "claimed_by": "cloud-script-migration",
         "claimed_by_zh": "云脚本迁移",
-        "claimed_for": "31秒",
+        "claimed_for": "4秒",
         "task_id": "pool-053",
         "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…"
       },
-      "cycle_started_at": "2026-12-03T13:41:45Z",
+      "cycle_started_at": "2026-12-03T13:44:47Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "31秒",
-      "elapsed_sec": 31,
-      "last_cycle_ended": "2026-12-03T13:42:15Z",
+      "elapsed": "4秒",
+      "elapsed_sec": 4,
+      "last_cycle_ended": "2026-12-03T13:44:34Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -65,18 +65,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T13:41:48Z",
+        "claimed_at": "2026-12-03T13:42:48Z",
         "claimed_by": "operations-seat-1-61784-01339488",
         "claimed_by_zh": "运维 席位61784",
-        "claimed_for": "28秒",
+        "claimed_for": "2分钟",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T13:41:48Z",
+      "cycle_started_at": "2026-12-03T13:42:48Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "28秒",
-      "elapsed_sec": 28,
-      "last_cycle_ended": "2026-12-03T13:41:38Z",
+      "elapsed": "2分钟",
+      "elapsed_sec": 123,
+      "last_cycle_ended": "2026-12-03T13:43:36Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -113,11 +113,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 123,
+          "claimed_age_sec": 278,
           "claimed_at": "2026-12-03T13:40:13Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "2分钟",
+          "claimed_for": "4分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -138,11 +138,11 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 31,
-          "claimed_at": "2026-12-03T13:41:45Z",
+          "claimed_age_sec": 4,
+          "claimed_at": "2026-12-03T13:44:47Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "31秒",
+          "claimed_for": "4秒",
           "task_id": "pool-053",
           "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
           "workstream": "pool-optimization"
@@ -157,7 +157,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 14,
-      "status_updated": "2026-12-03T13:37:22Z",
+      "status_updated": "2026-12-03T13:43:25Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -179,18 +179,18 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 28,
-          "claimed_at": "2026-12-03T13:41:48Z",
+          "claimed_age_sec": 123,
+          "claimed_at": "2026-12-03T13:42:48Z",
           "claimed_by": "operations-seat-1-61784-01339488",
           "claimed_by_zh": "运维 席位61784",
-          "claimed_for": "28秒",
+          "claimed_for": "2分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
         }
       ],
       "done": 28,
-      "escalation_latest": "BLOCKED.md: reason: TASKS.md:583 明确禁止在 clou-026 落地及 2026-12-03 池与团队稳定性复查通过前启动；当前工作目录内的可用证据不能核验两项前置条件已满足，也未提供六面所需的实时只读探测渠道。四份 inputs/…",
+      "escalation_latest": "blocked-file: out/task-036/BLOCKED.md",
       "name_zh": "运维",
       "next_open": [
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
@@ -198,7 +198,7 @@
         "[inputs: llm-workers/manager.py, fleet-ops/datapack-20261129-defect-and…"
       ],
       "open": 12,
-      "status_updated": "2026-12-03T13:29:57Z",
+      "status_updated": "2026-12-03T13:43:37Z",
       "total": 40,
       "workstream": "operations"
     },
@@ -220,39 +220,39 @@
   "claimed_now": [
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 123,
+      "claimed_age_sec": 278,
       "claimed_at": "2026-12-03T13:40:13Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "2分钟",
+      "claimed_for": "4分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
-      "board_zh": "池优化",
-      "claimed_age_sec": 31,
-      "claimed_at": "2026-12-03T13:41:45Z",
-      "claimed_by": "cloud-script-migration",
-      "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "31秒",
-      "task_id": "pool-053",
-      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
-      "workstream": "pool-optimization"
-    },
-    {
       "board_zh": "运维",
-      "claimed_age_sec": 28,
-      "claimed_at": "2026-12-03T13:41:48Z",
+      "claimed_age_sec": 123,
+      "claimed_at": "2026-12-03T13:42:48Z",
       "claimed_by": "operations-seat-1-61784-01339488",
       "claimed_by_zh": "运维 席位61784",
-      "claimed_for": "28秒",
+      "claimed_for": "2分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 4,
+      "claimed_at": "2026-12-03T13:44:47Z",
+      "claimed_by": "cloud-script-migration",
+      "claimed_by_zh": "云脚本迁移",
+      "claimed_for": "4秒",
+      "task_id": "pool-053",
+      "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
+      "workstream": "pool-optimization"
     }
   ],
-  "content_latest_at": "2026-12-03T13:41:51Z",
+  "content_latest_at": "2026-12-03T13:43:37Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -265,9 +265,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "operations": {
-      "dropped_hash_keys": 294,
+      "dropped_hash_keys": 295,
       "exists": true,
-      "latest": "BLOCKED.md: reason: TASKS.md:583 明确禁止在 clou-026 落地及 2026-12-03 池与团队稳定性复查通过前启动；当前工作目录内的可用证据不能核验两项前置条件已满足，也未提供六面所需的实时只读探测渠道。四份 inputs/…"
+      "latest": "blocked-file: out/task-036/BLOCKED.md"
     },
     "pool-optimization": {
       "dropped_hash_keys": 542,
@@ -285,11 +285,11 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T13:42:16Z",
-  "generated_at_utc": "2026-12-03T13:42:16Z",
+  "generated_at": "2026-12-03T13:44:52Z",
+  "generated_at_utc": "2026-12-03T13:44:52Z",
   "live_pi_workers": {
     "by_model": {
-      "numes/deepseek/deepseek-v4.1-flash:free": 4,
+      "numes/deepseek/deepseek-v4.1-flash:free": 2,
       "token-harbor/deepseek-v4.1-flash:free": 2
     },
     "running": [
@@ -305,16 +305,6 @@
       },
       {
         "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 64056,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 64057,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
         "pid": 70115,
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
       },
@@ -324,7 +314,7 @@
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
       }
     ],
-    "total": 6
+    "total": 4
   },
   "managers": [
     {
@@ -612,7 +602,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -620,7 +610,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -628,7 +618,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -636,7 +626,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -644,7 +634,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -652,7 +642,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -660,7 +650,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -668,7 +658,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -676,7 +666,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -684,7 +674,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 200000,
@@ -700,7 +690,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -708,7 +698,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -716,7 +706,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -724,7 +714,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -732,7 +722,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -740,7 +730,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -748,7 +738,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -756,7 +746,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -764,7 +754,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -772,7 +762,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 200000,
@@ -788,7 +778,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -796,7 +786,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -804,7 +794,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -812,7 +802,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -820,7 +810,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -828,7 +818,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -836,7 +826,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -844,7 +834,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -852,7 +842,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -860,7 +850,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 200000,
@@ -1188,7 +1178,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1196,7 +1186,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1204,7 +1194,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1212,7 +1202,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1220,7 +1210,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1228,7 +1218,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1236,7 +1226,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1244,7 +1234,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -1252,7 +1242,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 200,
@@ -1364,7 +1354,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 316
+        "used": 317
       },
       {
         "cap": 200000,
@@ -1854,7 +1844,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1862,7 +1852,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1870,7 +1860,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1878,7 +1868,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1886,7 +1876,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1894,7 +1884,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1902,7 +1892,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1910,7 +1900,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1918,7 +1908,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 20000,
@@ -1926,7 +1916,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 478
+        "used": 487
       },
       {
         "cap": 200000,
@@ -1942,7 +1932,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1950,7 +1940,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1958,7 +1948,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1966,7 +1956,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1974,7 +1964,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1982,7 +1972,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1990,7 +1980,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -1998,7 +1988,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -2006,7 +1996,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 20000,
@@ -2014,7 +2004,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 438
+        "used": 445
       },
       {
         "cap": 200000,
@@ -2030,7 +2020,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2038,7 +2028,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2046,7 +2036,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2054,7 +2044,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2062,7 +2052,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2070,7 +2060,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2078,7 +2068,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2086,7 +2076,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2094,7 +2084,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 20000,
@@ -2102,7 +2092,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 518
+        "used": 527
       },
       {
         "cap": 200000,
@@ -2430,7 +2420,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2438,7 +2428,7 @@
         "healthy": true,
         "model": "moonshotai/kimi-k3.1-pro:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2446,7 +2436,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2454,7 +2444,7 @@
         "healthy": true,
         "model": "deepseek/deepseek-v4.1-flash:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2462,7 +2452,7 @@
         "healthy": true,
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2470,7 +2460,7 @@
         "healthy": true,
         "model": "dealignai/deepseek-v4.1-flash-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2478,7 +2468,7 @@
         "healthy": true,
         "model": "z-ai/glm-5.3-flash:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2486,7 +2476,7 @@
         "healthy": true,
         "model": "dealignai/glm-5.3-uncensored-fp8:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 1000,
@@ -2494,7 +2484,7 @@
         "healthy": true,
         "model": "uniboshi/kimi-k3-abliterated-v1:free",
         "provider": "numes",
-        "used": 315
+        "used": 328
       },
       {
         "cap": 200,
@@ -2606,7 +2596,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 316
+        "used": 317
       },
       {
         "cap": 200000,
@@ -2872,9 +2862,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 0,
+      "age_sec": 17,
       "board_zh": "池优化",
-      "completed_at": "2026-12-03T13:42:15Z",
+      "completed_at": "2026-12-03T13:44:34Z",
       "completed_by": "cloud-script-migration",
       "completed_by_zh": "云脚本迁移",
       "completed_ts_source": "result.txt",
@@ -2884,9 +2874,9 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 37,
+      "age_sec": 74,
       "board_zh": "运维",
-      "completed_at": "2026-12-03T13:41:38Z",
+      "completed_at": "2026-12-03T13:43:36Z",
       "completed_by": "operations-seat-1-61784-01339488",
       "completed_by_zh": "运维 席位61784",
       "completed_ts_source": "result.txt",
@@ -2896,7 +2886,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 80,
+      "age_sec": 235,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T13:40:55Z",
       "completed_by": "security",
@@ -2908,7 +2898,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 104955,
+      "age_sec": 105111,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2920,7 +2910,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 113346,
+      "age_sec": 113502,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2932,7 +2922,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 121178,
+      "age_sec": 121333,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2944,7 +2934,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 130936,
+      "age_sec": 131091,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2956,7 +2946,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 146028,
+      "age_sec": 146184,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2968,7 +2958,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 157812,
+      "age_sec": 157967,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2980,7 +2970,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 160203,
+      "age_sec": 160358,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -3000,7 +2990,7 @@
   },
   "workers": {
     "by_model": {
-      "numes/deepseek/deepseek-v4.1-flash:free": 4,
+      "numes/deepseek/deepseek-v4.1-flash:free": 2,
       "token-harbor/deepseek-v4.1-flash:free": 2
     },
     "running": [
@@ -3016,16 +3006,6 @@
       },
       {
         "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 64056,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
-        "pid": 64057,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "numes/deepseek/deepseek-v4.1-flash:free",
         "pid": 70115,
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
       },
@@ -3035,11 +3015,11 @@
         "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
       }
     ],
-    "total": 6
+    "total": 4
   },
   "workers_detail": [
     {
-      "count": 4,
+      "count": 2,
       "model": "numes/deepseek/deepseek-v4.1-flash:free"
     },
     {
@@ -3057,16 +3037,6 @@
       "model": "token-harbor/deepseek-v4.1-flash:free",
       "pid": 60107,
       "title": "[code] [boss-accept]  Pool tuning + slimming pass after the 140-entry expansion "
-    },
-    {
-      "model": "numes/deepseek/deepseek-v4.1-flash:free",
-      "pid": 64056,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "numes/deepseek/deepseek-v4.1-flash:free",
-      "pid": 64057,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
     },
     {
       "model": "numes/deepseek/deepseek-v4.1-flash:free",
@@ -3107,14 +3077,14 @@
     "operations": {
       "escalation": {
         "exists": true,
-        "latest": "- key=674c3304ecfc"
+        "latest": "- key=e51273816172"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
         "tasks_open": 1,
         "tasks_total": 1,
-        "updated": "2026-12-03T13:29:57Z"
+        "updated": "2026-12-03T13:43:37Z"
       },
       "tasks": {
         "done": 28,
@@ -3146,7 +3116,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-03T13:37:22Z"
+        "updated": "2026-12-03T13:43:25Z"
       },
       "tasks": {
         "done": 92,
@@ -3154,7 +3124,7 @@
         "next_open": [
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json] Pool tuning + slimming pass after the 140-entry expansion (boss filing 2026-11-22, user order) [est:60m] | Data first, no guessed numbers: (1) census all entries from the staged state.json + pool053-census-input.json (a per-entry aggregate of the full proxy log for 2026-11-20..27, extracted by the boss 2026-11-27; the raw log is 33MB, over the staging cap; its lines carry no latency field - report latency as not-recorded, never invented): attempts, success rate, failure classes per entry and per provider; (2) concurrency/pacing retune from measured data - per-provider inflight caps and pacing intervals are currently defaults for the three providers added 2026-11-22 (crowllm, token-harbor, packet-ai) and stale for several old ones; official limits stay untouched (token-harbor 60 RPM account clock), SELF-SET values move only with probe evidence via the pool-054 probe-up mechanism; (3) slimming: entries with zero serves AND a failed true-call probe, failure-collapsed entries, and duplicate-coverage entries get named retirement proposals - zero serves alone is NOT a retirement reason (probe first, per standing rule); (4) any proxy.py config change lands as a patch + proxy_selftest full pass + production-path evidence (live serves on retuned providers) + neighbor regression on the five busiest providers. Metrics: baseline tonight - whole-pool 24h success and per-provider table in the census output; target: no provider below 80% success on >=100 attempts after retune (excluding upstream-wide outages), zero untested SELF-SET concurrency values among the top-10 providers by volume; recheck 2026-11-29 digest. Deliverable: out/pool-058/census-and-tuning.md with the full per-entry table, every changed value with its probe evidence, and the retirement list. (completion claimed by cloud-script-migration 2026-11-22T15:43:57Z - pending boss ~~acceptance~~ VOIDED by boss ruling 2026-11-22) — BOSS REJECTED 2026-11-22: completion claimed 38s after claim on a 60-minute census+retune task; deliverable out/pool-058/census-and-tuning.md DOES NOT EXIST and out/pool-070/ was never created; claim trail shows 3 stalled cycles under operations then an instant cross-line completion. Zero-evidence completion, same pattern as pool-049/pool-056. Reopened - redo for real: census table + probe evidence + selftest + production serves, all on disk before claiming. — BOSS TRANCHE 1 DONE personally 2026-11-22 (user order): census + per-key MAX_INFLIGHT retune landed in production (deliverable out/pool-058/census-and-tuning.md: full per-provider + per-entry tables over the 2026-11-17..22 log window, every cap with its evidence class, selftest 606/606, daemon restarted, busiest-5 production probes 5/5 HTTP 200). Task STAYS OPEN for the remainder the boss did not do: the probe-up campaign for SELF-SET caps in the top-10 by volume, and the post-retune success recheck at the 2026-11-29 digest (post-retune traffic only). — BOSS TRANCHE 2 DONE personally 2026-11-23 (user order): concurrency ladders measured per key and caps set from evidence (zhipu 2->8, google 3->4, sensenova x2 4->8, siliconflow shared key 3+3->4+4, token-harbor 4->8, merkium 4->1 after two independent L2 429 runs; moss + crowllm ladders inconclusive - caps unchanged, re-ladder flagged); openrouter/cohere/north-mini-code:free RETIRED on the provider's own 404 (the earlier alive verdict was a fail-forward illusion - lesson in the deliverable). Selftest 606/606, daemon restarted, post-restart probes 3/3 HTTP 200, /health pool = 161 at verification. Full data: out/pool-058/census-and-tuning.md tranche 2. STILL OPEN: moss/crowllm re-ladder, probe-up for the below-top-10 SELF-SET initials, and the 2026-11-29 post-retune recheck. — BOSS UNFREEZE + SCOPE NOTE 2026-11-23: the operations execution died on the same 18999-unreachable transient. Remaining claimable work is ONLY the moss/crowllm re-ladder + below-top-10 SELF-SET probe-ups; the post-retune success recheck is date-gated to the 2026-11-29 digest and is not claimable work before then. — BOSS NOTE 2026-11-23: tranche 3 ACCEPTED and LANDED by the boss. Evidence read first-hand (out/pool-070/tranche-3.md + ladder-results.json): packet-ai and numes ladders clean through 8 with zero 429s; unorouter drew 2x429 at L2 in two independent runs. Production proxy.py MAX_INFLIGHT now: packet-ai 4->8, numes 4->8, unorouter 2->1 (backup proxy.py.bak-20261123-t3); proxy_selftest 606/606; daemon restarted by the supervisor (pid 24853) and /health OK; production-path probes for all three providers returned HTTP 200 with content. EXECUTION SCOPE IS COMPLETE. This task stays open ONLY for (a) the post-retune success recheck at the 2026-11-29 digest and (b) the moss re-probe (inconclusive twice; next attempt belongs to the weekly sweep quiet window, NOT to repeated claims). DO NOT CLAIM before 2026-11-29 — claims before then can only churn auto-rejects (17 already) against a date-gated remainder. [BOSS 2026-11-23 ~18:10: freeze marker STRIPPED - pre-patch legacy. This task stays GATED on one clean checkup cycle (its own acceptance condition): do not claim until the gate clears; the manager logs that reason per cycle per the standing standard.] [gated] (executed-by security failed 2026-12-03T13:31:27Z) (claimed-by cloud-script-migration 2026-12-03T13:41:45Z)"
+            "title": "[code] [boss-accept] [inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json] Pool tuning + slimming pass after the 140-entry expansion (boss filing 2026-11-22, user order) [est:60m] | Data first, no guessed numbers: (1) census all entries from the staged state.json + pool053-census-input.json (a per-entry aggregate of the full proxy log for 2026-11-20..27, extracted by the boss 2026-11-27; the raw log is 33MB, over the staging cap; its lines carry no latency field - report latency as not-recorded, never invented): attempts, success rate, failure classes per entry and per provider; (2) concurrency/pacing retune from measured data - per-provider inflight caps and pacing intervals are currently defaults for the three providers added 2026-11-22 (crowllm, token-harbor, packet-ai) and stale for several old ones; official limits stay untouched (token-harbor 60 RPM account clock), SELF-SET values move only with probe evidence via the pool-054 probe-up mechanism; (3) slimming: entries with zero serves AND a failed true-call probe, failure-collapsed entries, and duplicate-coverage entries get named retirement proposals - zero serves alone is NOT a retirement reason (probe first, per standing rule); (4) any proxy.py config change lands as a patch + proxy_selftest full pass + production-path evidence (live serves on retuned providers) + neighbor regression on the five busiest providers. Metrics: baseline tonight - whole-pool 24h success and per-provider table in the census output; target: no provider below 80% success on >=100 attempts after retune (excluding upstream-wide outages), zero untested SELF-SET concurrency values among the top-10 providers by volume; recheck 2026-11-29 digest. Deliverable: out/pool-058/census-and-tuning.md with the full per-entry table, every changed value with its probe evidence, and the retirement list. (completion claimed by cloud-script-migration 2026-11-22T15:43:57Z - pending boss ~~acceptance~~ VOIDED by boss ruling 2026-11-22) — BOSS REJECTED 2026-11-22: completion claimed 38s after claim on a 60-minute census+retune task; deliverable out/pool-058/census-and-tuning.md DOES NOT EXIST and out/pool-070/ was never created; claim trail shows 3 stalled cycles under operations then an instant cross-line completion. Zero-evidence completion, same pattern as pool-049/pool-056. Reopened - redo for real: census table + probe evidence + selftest + production serves, all on disk before claiming. — BOSS TRANCHE 1 DONE personally 2026-11-22 (user order): census + per-key MAX_INFLIGHT retune landed in production (deliverable out/pool-058/census-and-tuning.md: full per-provider + per-entry tables over the 2026-11-17..22 log window, every cap with its evidence class, selftest 606/606, daemon restarted, busiest-5 production probes 5/5 HTTP 200). Task STAYS OPEN for the remainder the boss did not do: the probe-up campaign for SELF-SET caps in the top-10 by volume, and the post-retune success recheck at the 2026-11-29 digest (post-retune traffic only). — BOSS TRANCHE 2 DONE personally 2026-11-23 (user order): concurrency ladders measured per key and caps set from evidence (zhipu 2->8, google 3->4, sensenova x2 4->8, siliconflow shared key 3+3->4+4, token-harbor 4->8, merkium 4->1 after two independent L2 429 runs; moss + crowllm ladders inconclusive - caps unchanged, re-ladder flagged); openrouter/cohere/north-mini-code:free RETIRED on the provider's own 404 (the earlier alive verdict was a fail-forward illusion - lesson in the deliverable). Selftest 606/606, daemon restarted, post-restart probes 3/3 HTTP 200, /health pool = 161 at verification. Full data: out/pool-058/census-and-tuning.md tranche 2. STILL OPEN: moss/crowllm re-ladder, probe-up for the below-top-10 SELF-SET initials, and the 2026-11-29 post-retune recheck. — BOSS UNFREEZE + SCOPE NOTE 2026-11-23: the operations execution died on the same 18999-unreachable transient. Remaining claimable work is ONLY the moss/crowllm re-ladder + below-top-10 SELF-SET probe-ups; the post-retune success recheck is date-gated to the 2026-11-29 digest and is not claimable work before then. — BOSS NOTE 2026-11-23: tranche 3 ACCEPTED and LANDED by the boss. Evidence read first-hand (out/pool-070/tranche-3.md + ladder-results.json): packet-ai and numes ladders clean through 8 with zero 429s; unorouter drew 2x429 at L2 in two independent runs. Production proxy.py MAX_INFLIGHT now: packet-ai 4->8, numes 4->8, unorouter 2->1 (backup proxy.py.bak-20261123-t3); proxy_selftest 606/606; daemon restarted by the supervisor (pid 24853) and /health OK; production-path probes for all three providers returned HTTP 200 with content. EXECUTION SCOPE IS COMPLETE. This task stays open ONLY for (a) the post-retune success recheck at the 2026-11-29 digest and (b) the moss re-probe (inconclusive twice; next attempt belongs to the weekly sweep quiet window, NOT to repeated claims). DO NOT CLAIM before 2026-11-29 — claims before then can only churn auto-rejects (17 already) against a date-gated remainder. [BOSS 2026-11-23 ~18:10: freeze marker STRIPPED - pre-patch legacy. This task stays GATED on one clean checkup cycle (its own acceptance condition): do not claim until the gate clears; the manager logs that reason per cycle per the standing standard.] [gated] (executed-by security failed 2026-12-03T13:31:27Z) (claimed-by cloud-script-migration 2026-12-03T13:44:47Z)"
           },
           {
             "full": true,
