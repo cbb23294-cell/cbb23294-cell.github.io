@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T22:12:54Z",
+    "activity_generated_at": "2026-12-03T22:15:20Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T22:05:11Z",
         "claimed_by": "cloud-script-migration-seat-1-2978-cea7737f",
         "claimed_by_zh": "云脚本迁移 席位2978",
-        "claimed_for": "7分钟",
+        "claimed_for": "10分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T22:05:11Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "7分钟",
-      "elapsed_sec": 463,
+      "elapsed": "10分钟",
+      "elapsed_sec": 609,
       "last_cycle_ended": "2026-12-03T22:05:26Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -58,18 +58,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T22:12:41Z",
+        "claimed_at": "2026-12-03T22:14:41Z",
         "claimed_by": "operations-seat-1-3945-22e9d7e4",
         "claimed_by_zh": "运维 席位3945",
-        "claimed_for": "13秒",
+        "claimed_for": "39秒",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T22:12:41Z",
+      "cycle_started_at": "2026-12-03T22:14:41Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "13秒",
-      "elapsed_sec": 13,
-      "last_cycle_ended": "2026-12-03T22:12:16Z",
+      "elapsed": "39秒",
+      "elapsed_sec": 39,
+      "last_cycle_ended": "2026-12-03T22:15:11Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -106,11 +106,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 463,
+          "claimed_age_sec": 609,
           "claimed_at": "2026-12-03T22:05:11Z",
           "claimed_by": "cloud-script-migration-seat-1-2978-cea7737f",
           "claimed_by_zh": "云脚本迁移 席位2978",
-          "claimed_for": "7分钟",
+          "claimed_for": "10分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -160,11 +160,11 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 13,
-          "claimed_at": "2026-12-03T22:12:41Z",
+          "claimed_age_sec": 39,
+          "claimed_at": "2026-12-03T22:14:41Z",
           "claimed_by": "operations-seat-1-3945-22e9d7e4",
           "claimed_by_zh": "运维 席位3945",
-          "claimed_for": "13秒",
+          "claimed_for": "39秒",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
@@ -201,22 +201,22 @@
   "claimed_now": [
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 463,
+      "claimed_age_sec": 609,
       "claimed_at": "2026-12-03T22:05:11Z",
       "claimed_by": "cloud-script-migration-seat-1-2978-cea7737f",
       "claimed_by_zh": "云脚本迁移 席位2978",
-      "claimed_for": "7分钟",
+      "claimed_for": "10分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 13,
-      "claimed_at": "2026-12-03T22:12:41Z",
+      "claimed_age_sec": 39,
+      "claimed_at": "2026-12-03T22:14:41Z",
       "claimed_by": "operations-seat-1-3945-22e9d7e4",
       "claimed_by_zh": "运维 席位3945",
-      "claimed_for": "13秒",
+      "claimed_for": "39秒",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
@@ -255,8 +255,8 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T22:12:54Z",
-  "generated_at_utc": "2026-12-03T22:12:54Z",
+  "generated_at": "2026-12-03T22:15:21Z",
+  "generated_at_utc": "2026-12-03T22:15:21Z",
   "live_pi_workers": {
     "by_model": {
       "crowllm/deepseek-v4-flash-0731-thinking:free": 2
@@ -1049,7 +1049,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 257
+        "used": 259
       },
       {
         "cap": 300,
@@ -1313,7 +1313,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 37
+        "used": 38
       },
       {
         "cap": 200000,
@@ -1321,7 +1321,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 32
+        "used": 33
       },
       {
         "cap": 200000,
@@ -2275,7 +2275,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 257
+        "used": 259
       },
       {
         "cap": 300,
@@ -2539,7 +2539,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 37
+        "used": 38
       },
       {
         "cap": 200000,
@@ -2547,7 +2547,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 32
+        "used": 33
       },
       {
         "cap": 200000,
@@ -2789,9 +2789,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 37,
+      "age_sec": 8,
       "board_zh": "运维",
-      "completed_at": "2026-12-03T22:12:16Z",
+      "completed_at": "2026-12-03T22:15:11Z",
       "completed_by": "operations-seat-1-3945-22e9d7e4",
       "completed_by_zh": "运维 席位3945",
       "completed_ts_source": "result.txt",
@@ -2801,7 +2801,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 448,
+      "age_sec": 593,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T22:05:26Z",
       "completed_by": "cloud-script-migration-seat-1-2978-cea7737f",
@@ -2813,7 +2813,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 23201,
+      "age_sec": 23347,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T15:46:12Z",
       "completed_by": "pool-optimization-seat-1-3040-bb2e61a4",
@@ -2825,7 +2825,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 135594,
+      "age_sec": 135740,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2837,7 +2837,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 143985,
+      "age_sec": 144131,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2849,7 +2849,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 151816,
+      "age_sec": 151962,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2861,7 +2861,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 161574,
+      "age_sec": 161720,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2873,7 +2873,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 176667,
+      "age_sec": 176813,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2885,7 +2885,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 188450,
+      "age_sec": 188596,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2897,7 +2897,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 190841,
+      "age_sec": 190987,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
