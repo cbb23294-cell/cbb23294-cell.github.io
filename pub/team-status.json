@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T20:10:19Z",
+    "activity_generated_at": "2026-12-03T20:12:34Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T20:09:23Z",
         "claimed_by": "cloud-script-migration-seat-1-7717-07e3cb01",
         "claimed_by_zh": "云脚本迁移 席位7717",
-        "claimed_for": "57秒",
+        "claimed_for": "3分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T20:09:23Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "57秒",
-      "elapsed_sec": 57,
+      "elapsed": "3分钟",
+      "elapsed_sec": 192,
       "last_cycle_ended": "2026-12-03T20:09:40Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -58,18 +58,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T20:09:52Z",
+        "claimed_at": "2026-12-03T20:10:52Z",
         "claimed_by": "pool-optimization",
         "claimed_by_zh": "池优化",
-        "claimed_for": "28秒",
+        "claimed_for": "1分钟",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T20:09:52Z",
+      "cycle_started_at": "2026-12-03T20:10:52Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "28秒",
-      "elapsed_sec": 28,
-      "last_cycle_ended": "2026-12-03T20:10:06Z",
+      "elapsed": "1分钟",
+      "elapsed_sec": 103,
+      "last_cycle_ended": "2026-12-03T20:11:05Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -106,11 +106,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 57,
+          "claimed_age_sec": 192,
           "claimed_at": "2026-12-03T20:09:23Z",
           "claimed_by": "cloud-script-migration-seat-1-7717-07e3cb01",
           "claimed_by_zh": "云脚本迁移 席位7717",
-          "claimed_for": "57秒",
+          "claimed_for": "3分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -160,18 +160,18 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 28,
-          "claimed_at": "2026-12-03T20:09:52Z",
+          "claimed_age_sec": 103,
+          "claimed_at": "2026-12-03T20:10:52Z",
           "claimed_by": "pool-optimization",
           "claimed_by_zh": "池优化",
-          "claimed_for": "28秒",
+          "claimed_for": "1分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
         }
       ],
       "done": 28,
-      "escalation_latest": "BLOCKED.md: reason: 六面自审启动门禁未获证实通过（TASKS.md:583）：当前目录缺少 clou-026 在云板落地的核验证据及 2026-12-03 池与团队稳定性复查通过证据；本地 supervisor-state.json 的 last_run…",
+      "escalation_latest": "BLOCKED.md: reason: BLOCKED — the required pre-start gate is not met: clou-026 landing is not verifiable from this workspace (no landing…",
       "name_zh": "运维",
       "next_open": [
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
@@ -201,22 +201,22 @@
   "claimed_now": [
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 57,
+      "claimed_age_sec": 192,
       "claimed_at": "2026-12-03T20:09:23Z",
       "claimed_by": "cloud-script-migration-seat-1-7717-07e3cb01",
       "claimed_by_zh": "云脚本迁移 席位7717",
-      "claimed_for": "57秒",
+      "claimed_for": "3分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 28,
-      "claimed_at": "2026-12-03T20:09:52Z",
+      "claimed_age_sec": 103,
+      "claimed_at": "2026-12-03T20:10:52Z",
       "claimed_by": "pool-optimization",
       "claimed_by_zh": "池优化",
-      "claimed_for": "28秒",
+      "claimed_for": "1分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
@@ -235,9 +235,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "operations": {
-      "dropped_hash_keys": 303,
+      "dropped_hash_keys": 304,
       "exists": true,
-      "latest": "BLOCKED.md: reason: 六面自审启动门禁未获证实通过（TASKS.md:583）：当前目录缺少 clou-026 在云板落地的核验证据及 2026-12-03 池与团队稳定性复查通过证据；本地 supervisor-state.json 的 last_run…"
+      "latest": "BLOCKED.md: reason: BLOCKED — the required pre-start gate is not met: clou-026 landing is not verifiable from this workspace (no landing…"
     },
     "pool-optimization": {
       "dropped_hash_keys": 546,
@@ -255,36 +255,12 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T20:10:20Z",
-  "generated_at_utc": "2026-12-03T20:10:20Z",
+  "generated_at": "2026-12-03T20:12:35Z",
+  "generated_at_utc": "2026-12-03T20:12:35Z",
   "live_pi_workers": {
-    "by_model": {
-      "crowllm/deepseek-v4-flash-0731-thinking:free": 2,
-      "wusrouter/codex/gpt-5:free": 2
-    },
-    "running": [
-      {
-        "model": "wusrouter/codex/gpt-5:free",
-        "pid": 2159,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "wusrouter/codex/gpt-5:free",
-        "pid": 2160,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 7254,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 7255,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -1060,7 +1036,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 99
+        "used": 101
       },
       {
         "cap": 300,
@@ -1308,7 +1284,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 13
+        "used": 14
       },
       {
         "cap": 200000,
@@ -1324,7 +1300,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 16
+        "used": 17
       },
       {
         "cap": 200000,
@@ -1332,7 +1308,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 200000,
@@ -2286,7 +2262,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash-0731-thinking:free",
         "provider": "crowllm",
-        "used": 99
+        "used": 101
       },
       {
         "cap": 300,
@@ -2534,7 +2510,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 13
+        "used": 14
       },
       {
         "cap": 200000,
@@ -2550,7 +2526,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 16
+        "used": 17
       },
       {
         "cap": 200000,
@@ -2558,7 +2534,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 12
+        "used": 13
       },
       {
         "cap": 200000,
@@ -2800,9 +2776,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 12,
+      "age_sec": 89,
       "board_zh": "运维",
-      "completed_at": "2026-12-03T20:10:06Z",
+      "completed_at": "2026-12-03T20:11:05Z",
       "completed_by": "pool-optimization",
       "completed_by_zh": "池优化",
       "completed_ts_source": "result.txt",
@@ -2812,7 +2788,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 39,
+      "age_sec": 174,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T20:09:40Z",
       "completed_by": "cloud-script-migration-seat-1-7717-07e3cb01",
@@ -2824,7 +2800,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 15847,
+      "age_sec": 15982,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T15:46:12Z",
       "completed_by": "pool-optimization-seat-1-3040-bb2e61a4",
@@ -2836,7 +2812,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 128239,
+      "age_sec": 128374,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2848,7 +2824,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 136630,
+      "age_sec": 136765,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2860,7 +2836,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 144461,
+      "age_sec": 144597,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2872,7 +2848,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 154219,
+      "age_sec": 154355,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2884,7 +2860,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 169312,
+      "age_sec": 169447,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2896,7 +2872,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 181095,
+      "age_sec": 181231,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2908,7 +2884,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 183486,
+      "age_sec": 183622,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -2927,66 +2903,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "crowllm/deepseek-v4-flash-0731-thinking:free": 2,
-      "wusrouter/codex/gpt-5:free": 2
-    },
-    "running": [
-      {
-        "model": "wusrouter/codex/gpt-5:free",
-        "pid": 2159,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "wusrouter/codex/gpt-5:free",
-        "pid": 2160,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 7254,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 7255,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 2,
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free"
-    },
-    {
-      "count": 2,
-      "model": "wusrouter/codex/gpt-5:free"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "wusrouter/codex/gpt-5:free",
-      "pid": 2159,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "wusrouter/codex/gpt-5:free",
-      "pid": 2160,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-      "pid": 7254,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-      "pid": 7255,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -3015,7 +2937,7 @@
     "operations": {
       "escalation": {
         "exists": true,
-        "latest": "- key=96a1a1cf793f"
+        "latest": "- key=5c956480d9cb"
       },
       "status": {
         "exists": true,
