@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T19:38:23Z",
+    "activity_generated_at": "2026-12-03T19:40:37Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T19:37:32Z",
         "claimed_by": "pool-optimization",
         "claimed_by_zh": "池优化",
-        "claimed_for": "52秒",
+        "claimed_for": "3分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T19:37:32Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "52秒",
-      "elapsed_sec": 52,
+      "elapsed": "3分钟",
+      "elapsed_sec": 186,
       "last_cycle_ended": "2026-12-03T19:37:46Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -61,14 +61,14 @@
         "claimed_at": "2026-12-03T19:31:23Z",
         "claimed_by": "spaces-data",
         "claimed_by_zh": "空间数据",
-        "claimed_for": "7分钟",
+        "claimed_for": "9分钟",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
       "cycle_started_at": "2026-12-03T19:31:23Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "7分钟",
-      "elapsed_sec": 421,
+      "elapsed": "9分钟",
+      "elapsed_sec": 555,
       "last_cycle_ended": "2026-12-03T19:24:06Z",
       "name_zh": "运维",
       "state": "running",
@@ -106,11 +106,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 52,
+          "claimed_age_sec": 186,
           "claimed_at": "2026-12-03T19:37:32Z",
           "claimed_by": "pool-optimization",
           "claimed_by_zh": "池优化",
-          "claimed_for": "52秒",
+          "claimed_for": "3分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -138,7 +138,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 14,
-      "status_updated": "2026-12-03T19:37:28Z",
+      "status_updated": "2026-12-03T19:38:31Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -160,11 +160,11 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 421,
+          "claimed_age_sec": 555,
           "claimed_at": "2026-12-03T19:31:23Z",
           "claimed_by": "spaces-data",
           "claimed_by_zh": "空间数据",
-          "claimed_for": "7分钟",
+          "claimed_for": "9分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
@@ -201,28 +201,28 @@
   "claimed_now": [
     {
       "board_zh": "运维",
-      "claimed_age_sec": 421,
+      "claimed_age_sec": 555,
       "claimed_at": "2026-12-03T19:31:23Z",
       "claimed_by": "spaces-data",
       "claimed_by_zh": "空间数据",
-      "claimed_for": "7分钟",
+      "claimed_for": "9分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
     },
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 52,
+      "claimed_age_sec": 186,
       "claimed_at": "2026-12-03T19:37:32Z",
       "claimed_by": "pool-optimization",
       "claimed_by_zh": "池优化",
-      "claimed_for": "52秒",
+      "claimed_for": "3分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     }
   ],
-  "content_latest_at": "2026-12-03T19:38:01Z",
+  "content_latest_at": "2026-12-03T19:38:31Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -255,25 +255,12 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T19:38:24Z",
-  "generated_at_utc": "2026-12-03T19:38:24Z",
+  "generated_at": "2026-12-03T19:40:38Z",
+  "generated_at_utc": "2026-12-03T19:40:38Z",
   "live_pi_workers": {
-    "by_model": {
-      "crowllm/deepseek-v4-flash-0731-thinking:free": 2
-    },
-    "running": [
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 18062,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 18063,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 2
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -553,7 +540,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -561,7 +548,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -569,7 +556,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -577,7 +564,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -585,7 +572,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -593,7 +580,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -601,7 +588,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -609,7 +596,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -617,7 +604,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -625,7 +612,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 200000,
@@ -633,7 +620,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol",
-        "used": 0
+        "used": 1
       },
       {
         "cap": 20000,
@@ -729,7 +716,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -737,7 +724,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -745,7 +732,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -753,7 +740,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -761,7 +748,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -769,7 +756,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -777,7 +764,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -785,7 +772,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -793,7 +780,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -801,7 +788,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 200000,
@@ -809,7 +796,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-3",
-        "used": 0
+        "used": 1
       },
       {
         "cap": 300,
@@ -1321,7 +1308,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 7
+        "used": 8
       },
       {
         "cap": 200000,
@@ -1329,7 +1316,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 200000,
@@ -1779,7 +1766,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1787,7 +1774,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1795,7 +1782,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1803,7 +1790,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1811,7 +1798,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1819,7 +1806,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1827,7 +1814,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1835,7 +1822,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1843,7 +1830,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 20000,
@@ -1851,7 +1838,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 3
+        "used": 4
       },
       {
         "cap": 200000,
@@ -1859,7 +1846,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol",
-        "used": 0
+        "used": 1
       },
       {
         "cap": 20000,
@@ -1955,7 +1942,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -1963,7 +1950,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -1971,7 +1958,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -1979,7 +1966,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -1987,7 +1974,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -1995,7 +1982,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -2003,7 +1990,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -2011,7 +1998,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -2019,7 +2006,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 20000,
@@ -2027,7 +2014,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 4
+        "used": 5
       },
       {
         "cap": 200000,
@@ -2035,7 +2022,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol–free",
         "provider": "ai-cf-sol-3",
-        "used": 0
+        "used": 1
       },
       {
         "cap": 300,
@@ -2547,7 +2534,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 7
+        "used": 8
       },
       {
         "cap": 200000,
@@ -2555,7 +2542,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 200000,
@@ -2789,7 +2776,7 @@
   },
   "recent_completions": [
     {
-      "age_sec": 37,
+      "age_sec": 170,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T19:37:46Z",
       "completed_by": "pool-optimization",
@@ -2801,7 +2788,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 857,
+      "age_sec": 991,
       "board_zh": "运维",
       "completed_at": "2026-12-03T19:24:06Z",
       "completed_by": "spaces-data",
@@ -2813,7 +2800,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 13931,
+      "age_sec": 14065,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T15:46:12Z",
       "completed_by": "pool-optimization-seat-1-3040-bb2e61a4",
@@ -2825,7 +2812,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 126323,
+      "age_sec": 126457,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2837,7 +2824,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 134714,
+      "age_sec": 134848,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2849,7 +2836,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 142546,
+      "age_sec": 142679,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2861,7 +2848,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 152304,
+      "age_sec": 152437,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2873,7 +2860,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 167397,
+      "age_sec": 167530,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2885,7 +2872,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 179180,
+      "age_sec": 179313,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2897,7 +2884,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 181571,
+      "age_sec": 181704,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -2916,41 +2903,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "crowllm/deepseek-v4-flash-0731-thinking:free": 2
-    },
-    "running": [
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 18062,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      },
-      {
-        "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-        "pid": 18063,
-        "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-      }
-    ],
-    "total": 2
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 2,
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-      "pid": 18062,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    },
-    {
-      "model": "crowllm/deepseek-v4-flash-0731-thinking:free",
-      "pid": 18063,
-      "title": "[code] [boss-accept]  全谱自审（六面）：东西、功能、空间、设置、能力、运用 [est:10m]"
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -3018,7 +2976,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-03T19:37:28Z"
+        "updated": "2026-12-03T19:38:31Z"
       },
       "tasks": {
         "done": 92,
