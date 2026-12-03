@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-03T11:01:19Z",
+    "activity_generated_at": "2026-12-03T11:03:59Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -15,14 +15,14 @@
         "claimed_at": "2026-12-03T10:54:20Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "6分钟",
+        "claimed_for": "9分钟",
         "task_id": "clou-026",
         "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…"
       },
       "cycle_started_at": "2026-12-03T10:54:20Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "6分钟",
-      "elapsed_sec": 419,
+      "elapsed": "9分钟",
+      "elapsed_sec": 580,
       "last_cycle_ended": "2026-12-03T10:55:02Z",
       "name_zh": "云脚本迁移",
       "state": "running",
@@ -35,14 +35,14 @@
         "claimed_at": "2026-12-03T10:59:56Z",
         "claimed_by": "pool-optimization-seat-1-12555-166db146",
         "claimed_by_zh": "池优化 席位12555",
-        "claimed_for": "83秒",
+        "claimed_for": "4分钟",
         "task_id": "pool-053",
         "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…"
       },
       "cycle_started_at": "2026-12-03T10:59:56Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "83秒",
-      "elapsed_sec": 83,
+      "elapsed": "4分钟",
+      "elapsed_sec": 244,
       "last_cycle_ended": "2026-12-03T10:46:45Z",
       "name_zh": "池优化",
       "state": "running",
@@ -65,17 +65,17 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-03T11:00:34Z",
+        "claimed_at": "2026-12-03T11:01:34Z",
         "claimed_by": "operations-seat-1-13122-1aefc4c8",
         "claimed_by_zh": "运维 席位13122",
-        "claimed_for": "45秒",
+        "claimed_for": "2分钟",
         "task_id": "oper-036",
         "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…"
       },
-      "cycle_started_at": "2026-12-03T11:00:34Z",
+      "cycle_started_at": "2026-12-03T11:01:34Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "45秒",
-      "elapsed_sec": 45,
+      "elapsed": "2分钟",
+      "elapsed_sec": 146,
       "last_cycle_ended": "2026-12-03T11:00:57Z",
       "name_zh": "运维",
       "state": "running",
@@ -113,11 +113,11 @@
       "claimed_now": [
         {
           "board_zh": "云脚本迁移",
-          "claimed_age_sec": 419,
+          "claimed_age_sec": 580,
           "claimed_at": "2026-12-03T10:54:20Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "6分钟",
+          "claimed_for": "9分钟",
           "task_id": "clou-026",
           "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
           "workstream": "cloud-script-migration"
@@ -138,11 +138,11 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 83,
+          "claimed_age_sec": 244,
           "claimed_at": "2026-12-03T10:59:56Z",
           "claimed_by": "pool-optimization-seat-1-12555-166db146",
           "claimed_by_zh": "池优化 席位12555",
-          "claimed_for": "83秒",
+          "claimed_for": "4分钟",
           "task_id": "pool-053",
           "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
           "workstream": "pool-optimization"
@@ -157,7 +157,7 @@
         "[inputs: llm-workers/manager.py, llm-workers/board_store.py…"
       ],
       "open": 14,
-      "status_updated": "2026-12-03T11:00:01Z",
+      "status_updated": "2026-12-03T11:02:09Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -179,18 +179,18 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 45,
-          "claimed_at": "2026-12-03T11:00:34Z",
+          "claimed_age_sec": 146,
+          "claimed_at": "2026-12-03T11:01:34Z",
           "claimed_by": "operations-seat-1-13122-1aefc4c8",
           "claimed_by_zh": "运维 席位13122",
-          "claimed_for": "45秒",
+          "claimed_for": "2分钟",
           "task_id": "oper-036",
           "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
           "workstream": "operations"
         }
       ],
       "done": 28,
-      "escalation_latest": "BLOCKED.md: reason: TASKS.md:583 禁止在 clou-026 已落地且 2026-12-03 池与团队稳定性复查通过前启动六面自审；当前工作目录内的既有 10:21Z 闸门报告仍记 gate_open=false，四份已读取的 inputs/…",
+      "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "运维",
       "next_open": [
         "[inputs: llm-workers/event_stream.py, fleet-ops/datapack-20261129-defect…",
@@ -198,7 +198,7 @@
         "[inputs: llm-workers/manager.py, fleet-ops/datapack-20261129-defect-and…"
       ],
       "open": 12,
-      "status_updated": "2026-12-03T10:46:51Z",
+      "status_updated": "2026-12-03T11:02:08Z",
       "total": 40,
       "workstream": "operations"
     },
@@ -220,39 +220,39 @@
   "claimed_now": [
     {
       "board_zh": "云脚本迁移",
-      "claimed_age_sec": 419,
+      "claimed_age_sec": 580,
       "claimed_at": "2026-12-03T10:54:20Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "6分钟",
+      "claimed_for": "9分钟",
       "task_id": "clou-026",
       "title": "[inputs: fleet-ops/datapack-20261129-defect-and-upgrade.md…",
       "workstream": "cloud-script-migration"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 83,
+      "claimed_age_sec": 244,
       "claimed_at": "2026-12-03T10:59:56Z",
       "claimed_by": "pool-optimization-seat-1-12555-166db146",
       "claimed_by_zh": "池优化 席位12555",
-      "claimed_for": "83秒",
+      "claimed_for": "4分钟",
       "task_id": "pool-053",
       "title": "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 45,
-      "claimed_at": "2026-12-03T11:00:34Z",
+      "claimed_age_sec": 146,
+      "claimed_at": "2026-12-03T11:01:34Z",
       "claimed_by": "operations-seat-1-13122-1aefc4c8",
       "claimed_by_zh": "运维 席位13122",
-      "claimed_for": "45秒",
+      "claimed_for": "2分钟",
       "task_id": "oper-036",
       "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
       "workstream": "operations"
     }
   ],
-  "content_latest_at": "2026-12-03T11:00:35Z",
+  "content_latest_at": "2026-12-03T11:02:09Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -265,9 +265,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "operations": {
-      "dropped_hash_keys": 291,
+      "dropped_hash_keys": 292,
       "exists": true,
-      "latest": "BLOCKED.md: reason: TASKS.md:583 禁止在 clou-026 已落地且 2026-12-03 池与团队稳定性复查通过前启动六面自审；当前工作目录内的既有 10:21Z 闸门报告仍记 gate_open=false，四份已读取的 inputs/…"
+      "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "pool-optimization": {
       "dropped_hash_keys": 538,
@@ -285,8 +285,8 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-03T11:01:19Z",
-  "generated_at_utc": "2026-12-03T11:01:19Z",
+  "generated_at": "2026-12-03T11:04:01Z",
+  "generated_at_utc": "2026-12-03T11:04:01Z",
   "live_pi_workers": {
     "by_model": {
       "100milionseek-2/deepseek-v4.1-flash-free": 2,
@@ -1378,7 +1378,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 300
+        "used": 301
       },
       {
         "cap": 200000,
@@ -2620,7 +2620,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 300
+        "used": 301
       },
       {
         "cap": 200000,
@@ -2862,7 +2862,7 @@
   },
   "recent_completions": [
     {
-      "age_sec": 21,
+      "age_sec": 182,
       "board_zh": "运维",
       "completed_at": "2026-12-03T11:00:57Z",
       "completed_by": "operations-seat-1-13122-1aefc4c8",
@@ -2874,7 +2874,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 376,
+      "age_sec": 537,
       "board_zh": "云脚本迁移",
       "completed_at": "2026-12-03T10:55:02Z",
       "completed_by": "security",
@@ -2886,7 +2886,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "age_sec": 873,
+      "age_sec": 1034,
       "board_zh": "池优化",
       "completed_at": "2026-12-03T10:46:45Z",
       "completed_by": "pool-optimization-seat-1-12555-166db146",
@@ -2898,7 +2898,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 95299,
+      "age_sec": 95459,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T08:33:00Z",
       "completed_by": "pool-optimization-seat-1-10014-d5e45493",
@@ -2910,7 +2910,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 103690,
+      "age_sec": 103850,
       "board_zh": "运维",
       "completed_at": "2026-12-02T06:13:09Z",
       "completed_by": "spaces-data",
@@ -2922,7 +2922,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 111521,
+      "age_sec": 111682,
       "board_zh": "池优化",
       "completed_at": "2026-12-02T04:02:37Z",
       "completed_by": "pool-optimization-seat-1-5849-ff928a76",
@@ -2934,7 +2934,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 121279,
+      "age_sec": 121440,
       "board_zh": "运维",
       "completed_at": "2026-12-02T01:19:59Z",
       "completed_by": "operations-seat-1-16832-8f42c47a",
@@ -2946,7 +2946,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 136372,
+      "age_sec": 136533,
       "board_zh": "运维",
       "completed_at": "2026-12-01T21:08:26Z",
       "completed_by": "operations-seat-1-17236-4e534622",
@@ -2958,7 +2958,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 148155,
+      "age_sec": 148316,
       "board_zh": "运维",
       "completed_at": "2026-12-01T17:52:03Z",
       "completed_by": "security",
@@ -2970,7 +2970,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 150546,
+      "age_sec": 150707,
       "board_zh": "池优化",
       "completed_at": "2026-12-01T17:12:12Z",
       "completed_by": "pool-optimization-seat-1-24512-127b46f4",
@@ -3077,14 +3077,14 @@
     "operations": {
       "escalation": {
         "exists": true,
-        "latest": "- key=1b3d09517190"
+        "latest": "- key=fc4443c72b1f"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 1,
-        "tasks_total": 1,
-        "updated": "2026-12-03T10:46:51Z"
+        "tasks_open": 0,
+        "tasks_total": 0,
+        "updated": "2026-12-03T11:02:08Z"
       },
       "tasks": {
         "done": 28,
@@ -3114,9 +3114,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 1,
-        "tasks_total": 1,
-        "updated": "2026-12-03T11:00:01Z"
+        "tasks_open": 0,
+        "tasks_total": 0,
+        "updated": "2026-12-03T11:02:09Z"
       },
       "tasks": {
         "done": 92,
