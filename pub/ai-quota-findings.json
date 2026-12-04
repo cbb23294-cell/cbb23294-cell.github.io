@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-04T00:02:29Z",
+  "generated_at": "2026-12-04T02:02:42Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -135,9 +135,15 @@
       "providerName": "额度变化 · Anyscale：Anyscale pricing 页新增 KubeRay 专项 $500 Credits 与 KubeRay Connect 免费试用，并把项目模板额度细化为 $3 / $5 / $5，原有 $100 注册额",
       "changeText": "free_quota：注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；项目模板一键启动另含 **$5** 额度（原文：\"Launch project with $5\"） → 注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动附带额度分别为 … promotions：另有初创企业扶持计划；Committed contracts 提供批量折扣（需商务接触）。 → **KubeRay Connect 免费试用**（原文：\"KubeRay Connect now available with free trial\"），并配套 **$500 Credits for KubeRay**；另有初创企业扶持计划及 Committed contracts 批量折扣（需商务接触）。",
       "changeDate": "Tue, 17 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-04-google-gemini",
+      "providerName": "谷歌 Gemini",
+      "changeText": "免费模型清单新增记录：上一次巡检未收录 gemini-4-hydrogen → 当前官方定价页列出 Gemini 4 Hydrogen（gemini-4-hydrogen），Standard 档输入、输出（含思考 token）及上下文缓存均标注“Free of charge”。此处为相对巡检记录的新增，不代表此前收费或实际于今日发布。当前依据：Google Gemini 官方定价页（https://ai.google.dev/pricing）的 Gemini 4 Hydrogen / Standard 表格；前值对照：free-llm-intel 变更日志（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）2026-12-03 Google Gemini 条目的巡检后免费模型清单。",
+      "changeDate": "2026-12-04"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 23,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
@@ -179,7 +185,6 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Google AI Studio 免费层：HTTP Error 500: Internal Server Error",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
@@ -230,9 +235,8 @@
     {
       "name": "Google AI Studio 免费层",
       "url": "https://ai.google.dev/pricing",
-      "ok": false,
-      "chars": 0,
-      "error": "HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "chars": 12006
     },
     {
       "name": "Groq 限速文档",
