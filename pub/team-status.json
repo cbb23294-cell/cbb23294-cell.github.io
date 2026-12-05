@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-05T09:24:25Z",
+    "activity_generated_at": "2026-12-05T09:27:05Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -25,18 +25,18 @@
       "active_jobs": 0,
       "claimed_count": 6,
       "current_task": {
-        "claimed_at": "2026-12-05T09:24:08Z",
-        "claimed_by": "pool-optimization-seat-1-22813-14b6a108",
-        "claimed_by_zh": "池优化 席位22813",
-        "claimed_for": "17秒",
-        "task_id": "pool-102",
-        "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…"
+        "claimed_at": "2026-12-05T09:26:38Z",
+        "claimed_by": "float",
+        "claimed_by_zh": "机动",
+        "claimed_for": "27秒",
+        "task_id": "pool-090",
+        "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…"
       },
       "cycle_started_at": "2026-12-05T09:17:51Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "6分钟",
-      "elapsed_sec": 394,
-      "last_cycle_ended": "2026-12-05T09:24:21Z",
+      "elapsed": "9分钟",
+      "elapsed_sec": 554,
+      "last_cycle_ended": "2026-12-05T09:27:02Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -110,73 +110,73 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 394,
+          "claimed_age_sec": 554,
           "claimed_at": "2026-12-05T09:17:51Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "6分钟",
+          "claimed_for": "9分钟",
           "task_id": "pool-089",
           "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 115,
+          "claimed_age_sec": 275,
           "claimed_at": "2026-12-05T09:22:30Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "1分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-100",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 49,
-          "claimed_at": "2026-12-05T09:23:36Z",
-          "claimed_by": "float",
-          "claimed_by_zh": "机动",
-          "claimed_for": "49秒",
-          "task_id": "pool-090",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 26,
-          "claimed_at": "2026-12-05T09:23:59Z",
+          "claimed_age_sec": 64,
+          "claimed_at": "2026-12-05T09:26:01Z",
           "claimed_by": "spaces-data",
           "claimed_by_zh": "空间数据",
-          "claimed_for": "26秒",
+          "claimed_for": "64秒",
           "task_id": "pool-098",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 17,
-          "claimed_at": "2026-12-05T09:24:08Z",
+          "claimed_age_sec": 56,
+          "claimed_at": "2026-12-05T09:26:09Z",
           "claimed_by": "pool-optimization-seat-1-22813-14b6a108",
           "claimed_by_zh": "池优化 席位22813",
-          "claimed_for": "17秒",
+          "claimed_for": "56秒",
           "task_id": "pool-101",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 17,
-          "claimed_at": "2026-12-05T09:24:08Z",
+          "claimed_age_sec": 56,
+          "claimed_at": "2026-12-05T09:26:09Z",
           "claimed_by": "pool-optimization-seat-1-22813-14b6a108",
           "claimed_by_zh": "池优化 席位22813",
-          "claimed_for": "17秒",
+          "claimed_for": "56秒",
           "task_id": "pool-102",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 27,
+          "claimed_at": "2026-12-05T09:26:38Z",
+          "claimed_by": "float",
+          "claimed_by_zh": "机动",
+          "claimed_for": "27秒",
+          "task_id": "pool-090",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
           "workstream": "pool-optimization"
         }
       ],
       "done": 93,
-      "escalation_latest": "BLOCKED.md: reason: The required inputs/verdict-brief.md is a pool-085 evidence-form acceptance, not the pool-087 R1-R10/T1-T8…",
+      "escalation_latest": "BLOCKED.md: reason: inputs/verdict-brief.md contains a pool-085 evidence-form verdict, not the authoritative pool-087 R1-R10 ruling; the…",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -209,7 +209,7 @@
       "name_zh": "运维",
       "next_open": [],
       "open": 0,
-      "status_updated": "2026-12-05T09:19:51Z",
+      "status_updated": "2026-12-05T09:25:28Z",
       "total": 40,
       "workstream": "operations"
     },
@@ -231,72 +231,72 @@
   "claimed_now": [
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 394,
+      "claimed_age_sec": 554,
       "claimed_at": "2026-12-05T09:17:51Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "6分钟",
+      "claimed_for": "9分钟",
       "task_id": "pool-089",
       "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 115,
+      "claimed_age_sec": 275,
       "claimed_at": "2026-12-05T09:22:30Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "1分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-100",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 49,
-      "claimed_at": "2026-12-05T09:23:36Z",
-      "claimed_by": "float",
-      "claimed_by_zh": "机动",
-      "claimed_for": "49秒",
-      "task_id": "pool-090",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 26,
-      "claimed_at": "2026-12-05T09:23:59Z",
+      "claimed_age_sec": 64,
+      "claimed_at": "2026-12-05T09:26:01Z",
       "claimed_by": "spaces-data",
       "claimed_by_zh": "空间数据",
-      "claimed_for": "26秒",
+      "claimed_for": "64秒",
       "task_id": "pool-098",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 17,
-      "claimed_at": "2026-12-05T09:24:08Z",
+      "claimed_age_sec": 56,
+      "claimed_at": "2026-12-05T09:26:09Z",
       "claimed_by": "pool-optimization-seat-1-22813-14b6a108",
       "claimed_by_zh": "池优化 席位22813",
-      "claimed_for": "17秒",
+      "claimed_for": "56秒",
       "task_id": "pool-101",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 17,
-      "claimed_at": "2026-12-05T09:24:08Z",
+      "claimed_age_sec": 56,
+      "claimed_at": "2026-12-05T09:26:09Z",
       "claimed_by": "pool-optimization-seat-1-22813-14b6a108",
       "claimed_by_zh": "池优化 席位22813",
-      "claimed_for": "17秒",
+      "claimed_for": "56秒",
       "task_id": "pool-102",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 27,
+      "claimed_at": "2026-12-05T09:26:38Z",
+      "claimed_by": "float",
+      "claimed_by_zh": "机动",
+      "claimed_for": "27秒",
+      "task_id": "pool-090",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
+      "workstream": "pool-optimization"
     }
   ],
-  "content_latest_at": "2026-12-05T09:23:47Z",
+  "content_latest_at": "2026-12-05T09:25:28Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -314,9 +314,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 794,
+      "dropped_hash_keys": 795,
       "exists": true,
-      "latest": "BLOCKED.md: reason: The required inputs/verdict-brief.md is a pool-085 evidence-form acceptance, not the pool-087 R1-R10/T1-T8…"
+      "latest": "BLOCKED.md: reason: inputs/verdict-brief.md contains a pool-085 evidence-form verdict, not the authoritative pool-087 R1-R10 ruling; the…"
     },
     "security": {
       "dropped_hash_keys": 24,
@@ -329,26 +329,15 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-05T09:24:26Z",
-  "generated_at_utc": "2026-12-05T09:24:26Z",
+  "generated_at": "2026-12-05T09:27:05Z",
+  "generated_at_utc": "2026-12-05T09:27:05Z",
   "live_pi_workers": {
     "by_model": {
-      "100milionseek-2/deepseek-v4.1-flash-free": 4,
+      "100milionseek-2/deepseek-v4.1-flash-free": 2,
       "100milionseek/deepseek-v4.1-flash-free": 4,
-      "alilexiwalker/deepseek-v4-pro": 2,
-      "alilexiwalker/deepseek-v4.1-flash": 2
+      "alilexiwalker/deepseek-v4-pro": 2
     },
     "running": [
-      {
-        "model": "100milionseek-2/deepseek-v4.1-flash-free",
-        "pid": 18804,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
-      {
-        "model": "100milionseek-2/deepseek-v4.1-flash-free",
-        "pid": 18805,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
       {
         "model": "100milionseek-2/deepseek-v4.1-flash-free",
         "pid": 21691,
@@ -388,19 +377,9 @@
         "model": "alilexiwalker/deepseek-v4-pro",
         "pid": 24072,
         "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 24397,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 24398,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
       }
     ],
-    "total": 12
+    "total": 8
   },
   "managers": [
     {
@@ -472,7 +451,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 383
+        "used": 387
       },
       {
         "cap": 1000,
@@ -480,7 +459,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 329
+        "used": 339
       },
       {
         "cap": 1000,
@@ -1376,14 +1355,6 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 410
-      },
-      {
-        "cap": 200000,
-        "enabled": true,
-        "healthy": true,
-        "model": "gpt-6.1-sol",
-        "provider": "xingchi-9",
         "used": 412
       },
       {
@@ -1391,8 +1362,16 @@
         "enabled": true,
         "healthy": true,
         "model": "gpt-6.1-sol",
+        "provider": "xingchi-9",
+        "used": 414
+      },
+      {
+        "cap": 200000,
+        "enabled": true,
+        "healthy": true,
+        "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 394
+        "used": 395
       },
       {
         "cap": 200000,
@@ -1400,7 +1379,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 409
+        "used": 410
       },
       {
         "cap": 200000,
@@ -1408,7 +1387,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 398
+        "used": 399
       },
       {
         "cap": 200000,
@@ -1416,7 +1395,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 426
+        "used": 427
       },
       {
         "cap": 200000,
@@ -1424,7 +1403,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 400
+        "used": 401
       },
       {
         "cap": 200000,
@@ -1480,7 +1459,7 @@
         "healthy": true,
         "model": "deepseek-v4-pro",
         "provider": "alilexiwalker",
-        "used": 2317
+        "used": 2322
       },
       {
         "cap": 200000,
@@ -1842,7 +1821,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 383
+        "used": 387
       },
       {
         "cap": 1000,
@@ -1850,7 +1829,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 329
+        "used": 339
       },
       {
         "cap": 1000,
@@ -2746,14 +2725,6 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 410
-      },
-      {
-        "cap": 200000,
-        "enabled": true,
-        "healthy": true,
-        "model": "gpt-6.1-sol",
-        "provider": "xingchi-9",
         "used": 412
       },
       {
@@ -2761,8 +2732,16 @@
         "enabled": true,
         "healthy": true,
         "model": "gpt-6.1-sol",
+        "provider": "xingchi-9",
+        "used": 414
+      },
+      {
+        "cap": 200000,
+        "enabled": true,
+        "healthy": true,
+        "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 394
+        "used": 395
       },
       {
         "cap": 200000,
@@ -2770,7 +2749,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 409
+        "used": 410
       },
       {
         "cap": 200000,
@@ -2778,7 +2757,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 398
+        "used": 399
       },
       {
         "cap": 200000,
@@ -2786,7 +2765,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 426
+        "used": 427
       },
       {
         "cap": 200000,
@@ -2794,7 +2773,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 400
+        "used": 401
       },
       {
         "cap": 200000,
@@ -2850,7 +2829,7 @@
         "healthy": true,
         "model": "deepseek-v4-pro",
         "provider": "alilexiwalker",
-        "used": 2317
+        "used": 2322
       },
       {
         "cap": 200000,
@@ -3204,21 +3183,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 4,
+      "age_sec": 3,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T09:24:21Z",
-      "completed_by": "pool-optimization-seat-1-22813-14b6a108",
-      "completed_by_zh": "池优化 席位22813",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-102",
-      "task_no": 102,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 16,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T09:24:09Z",
+      "completed_at": "2026-12-05T09:27:02Z",
       "completed_by": "pool-optimization-seat-1-22813-14b6a108",
       "completed_by_zh": "池优化 席位22813",
       "completed_ts_source": "result.txt",
@@ -3228,33 +3195,21 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 17,
+      "age_sec": 4,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T09:24:07Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
+      "completed_at": "2026-12-05T09:27:00Z",
+      "completed_by": "pool-optimization-seat-1-22813-14b6a108",
+      "completed_by_zh": "池优化 席位22813",
       "completed_ts_source": "result.txt",
-      "task_id": "pool-100",
-      "task_no": 100,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
+      "task_id": "pool-102",
+      "task_no": 102,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 20,
+      "age_sec": 14,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T09:24:04Z",
-      "completed_by": "spaces-data",
-      "completed_by_zh": "空间数据",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-098",
-      "task_no": 98,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 150,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T09:21:54Z",
+      "completed_at": "2026-12-05T09:26:50Z",
       "completed_by": "float",
       "completed_by_zh": "机动",
       "completed_ts_source": "result.txt",
@@ -3264,7 +3219,31 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 374,
+      "age_sec": 41,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-05T09:26:23Z",
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-098",
+      "task_no": 98,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 98,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-05T09:25:26Z",
+      "completed_by": "cloud-script-migration",
+      "completed_by_zh": "云脚本迁移",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-100",
+      "task_no": 100,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 534,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T09:18:10Z",
       "completed_by": "security",
@@ -3276,7 +3255,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 24101,
+      "age_sec": 24261,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:42:44Z",
       "completed_by": "operations-seat-1-21176-94c4219b",
@@ -3288,7 +3267,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 24162,
+      "age_sec": 24322,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:41:42Z",
       "completed_by": "pool-optimization",
@@ -3300,7 +3279,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 24265,
+      "age_sec": 24425,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:40:00Z",
       "completed_by": "spaces-data",
@@ -3312,7 +3291,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 24526,
+      "age_sec": 24687,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:35:38Z",
       "completed_by": "float",
@@ -3332,22 +3311,11 @@
   },
   "workers": {
     "by_model": {
-      "100milionseek-2/deepseek-v4.1-flash-free": 4,
+      "100milionseek-2/deepseek-v4.1-flash-free": 2,
       "100milionseek/deepseek-v4.1-flash-free": 4,
-      "alilexiwalker/deepseek-v4-pro": 2,
-      "alilexiwalker/deepseek-v4.1-flash": 2
+      "alilexiwalker/deepseek-v4-pro": 2
     },
     "running": [
-      {
-        "model": "100milionseek-2/deepseek-v4.1-flash-free",
-        "pid": 18804,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
-      {
-        "model": "100milionseek-2/deepseek-v4.1-flash-free",
-        "pid": 18805,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
       {
         "model": "100milionseek-2/deepseek-v4.1-flash-free",
         "pid": 21691,
@@ -3387,49 +3355,25 @@
         "model": "alilexiwalker/deepseek-v4-pro",
         "pid": 24072,
         "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 24397,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 24398,
-        "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
       }
     ],
-    "total": 12
+    "total": 8
   },
   "workers_detail": [
-    {
-      "count": 4,
-      "model": "100milionseek-2/deepseek-v4.1-flash-free"
-    },
     {
       "count": 4,
       "model": "100milionseek/deepseek-v4.1-flash-free"
     },
     {
       "count": 2,
-      "model": "alilexiwalker/deepseek-v4-pro"
+      "model": "100milionseek-2/deepseek-v4.1-flash-free"
     },
     {
       "count": 2,
-      "model": "alilexiwalker/deepseek-v4.1-flash"
+      "model": "alilexiwalker/deepseek-v4-pro"
     }
   ],
   "workers_running": [
-    {
-      "model": "100milionseek-2/deepseek-v4.1-flash-free",
-      "pid": 18804,
-      "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-    },
-    {
-      "model": "100milionseek-2/deepseek-v4.1-flash-free",
-      "pid": 18805,
-      "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-    },
     {
       "model": "100milionseek-2/deepseek-v4.1-flash-free",
       "pid": 21691,
@@ -3469,16 +3413,6 @@
       "model": "alilexiwalker/deepseek-v4-pro",
       "pid": 24072,
       "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4.1-flash",
-      "pid": 24397,
-      "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4.1-flash",
-      "pid": 24398,
-      "title": "[code] [boss-accept]  Concentration guard rebuild: compile-clean, ruling-true, w"
     }
   ],
   "workstreams": {
@@ -3511,7 +3445,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-05T09:19:51Z"
+        "updated": "2026-12-05T09:25:28Z"
       },
       "tasks": {
         "done": 40,
@@ -3523,7 +3457,7 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=11371e7da01a"
+        "latest": "- key=c39df87de455"
       },
       "status": {
         "exists": true,
