@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-05T05:37:35Z",
+    "activity_generated_at": "2026-12-05T05:40:09Z",
     "empty_reasons": {
-      "claimed_now": null,
+      "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -23,22 +23,15 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 6,
-      "current_task": {
-        "claimed_at": "2026-12-05T05:36:59Z",
-        "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-        "claimed_by_zh": "池优化 席位41390",
-        "claimed_for": "36秒",
-        "task_id": "pool-102",
-        "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…"
-      },
-      "cycle_started_at": "2026-12-05T05:27:49Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "9分钟",
-      "elapsed_sec": 586,
-      "last_cycle_ended": "2026-12-05T05:37:35Z",
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
+      "last_cycle_ended": "2026-12-05T05:38:46Z",
       "name_zh": "池优化",
-      "state": "running",
+      "state": "idle",
       "workstream": "pool-optimization"
     },
     {
@@ -102,79 +95,12 @@
       "name_zh": "云脚本迁移",
       "next_open": [],
       "open": 0,
-      "status_updated": "2026-12-05T05:32:26Z",
+      "status_updated": "2026-12-05T05:37:50Z",
       "total": 26,
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 586,
-          "claimed_at": "2026-12-05T05:27:49Z",
-          "claimed_by": "security",
-          "claimed_by_zh": "安全",
-          "claimed_for": "9分钟",
-          "task_id": "pool-090",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 268,
-          "claimed_at": "2026-12-05T05:33:07Z",
-          "claimed_by": "float",
-          "claimed_by_zh": "机动",
-          "claimed_for": "4分钟",
-          "task_id": "pool-100",
-          "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 230,
-          "claimed_at": "2026-12-05T05:33:45Z",
-          "claimed_by": "spaces-data",
-          "claimed_by_zh": "空间数据",
-          "claimed_for": "3分钟",
-          "task_id": "pool-098",
-          "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 36,
-          "claimed_at": "2026-12-05T05:36:59Z",
-          "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-          "claimed_by_zh": "池优化 席位41390",
-          "claimed_for": "36秒",
-          "task_id": "pool-089",
-          "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 36,
-          "claimed_at": "2026-12-05T05:36:59Z",
-          "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-          "claimed_by_zh": "池优化 席位41390",
-          "claimed_for": "36秒",
-          "task_id": "pool-101",
-          "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 36,
-          "claimed_at": "2026-12-05T05:36:59Z",
-          "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-          "claimed_by_zh": "池优化 席位41390",
-          "claimed_for": "36秒",
-          "task_id": "pool-102",
-          "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-          "workstream": "pool-optimization"
-        }
-      ],
+      "claimed_now": [],
       "done": 93,
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "池优化",
@@ -184,7 +110,7 @@
         "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…"
       ],
       "open": 13,
-      "status_updated": "2026-12-05T05:35:30Z",
+      "status_updated": "2026-12-05T05:37:40Z",
       "total": 106,
       "workstream": "pool-optimization"
     },
@@ -209,7 +135,7 @@
       "name_zh": "运维",
       "next_open": [],
       "open": 0,
-      "status_updated": "2026-12-05T05:32:30Z",
+      "status_updated": "2026-12-05T05:38:01Z",
       "total": 40,
       "workstream": "operations"
     },
@@ -228,75 +154,8 @@
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 586,
-      "claimed_at": "2026-12-05T05:27:49Z",
-      "claimed_by": "security",
-      "claimed_by_zh": "安全",
-      "claimed_for": "9分钟",
-      "task_id": "pool-090",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 268,
-      "claimed_at": "2026-12-05T05:33:07Z",
-      "claimed_by": "float",
-      "claimed_by_zh": "机动",
-      "claimed_for": "4分钟",
-      "task_id": "pool-100",
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 230,
-      "claimed_at": "2026-12-05T05:33:45Z",
-      "claimed_by": "spaces-data",
-      "claimed_by_zh": "空间数据",
-      "claimed_for": "3分钟",
-      "task_id": "pool-098",
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 36,
-      "claimed_at": "2026-12-05T05:36:59Z",
-      "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "claimed_by_zh": "池优化 席位41390",
-      "claimed_for": "36秒",
-      "task_id": "pool-089",
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 36,
-      "claimed_at": "2026-12-05T05:36:59Z",
-      "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "claimed_by_zh": "池优化 席位41390",
-      "claimed_for": "36秒",
-      "task_id": "pool-101",
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 36,
-      "claimed_at": "2026-12-05T05:36:59Z",
-      "claimed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "claimed_by_zh": "池优化 席位41390",
-      "claimed_for": "36秒",
-      "task_id": "pool-102",
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    }
-  ],
-  "content_latest_at": "2026-12-05T05:35:30Z",
+  "claimed_now": [],
+  "content_latest_at": "2026-12-05T05:38:01Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -314,7 +173,7 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 770,
+      "dropped_hash_keys": 773,
       "exists": true,
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
@@ -329,35 +188,12 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-05T05:37:35Z",
-  "generated_at_utc": "2026-12-05T05:37:35Z",
+  "generated_at": "2026-12-05T05:40:10Z",
+  "generated_at_utc": "2026-12-05T05:40:10Z",
   "live_pi_workers": {
-    "by_model": {
-      "alilexiwalker/deepseek-v4-pro": 4
-    },
-    "running": [
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42243,
-        "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42246,
-        "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42597,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42598,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -637,7 +473,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -645,7 +481,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -653,7 +489,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -661,7 +497,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -669,7 +505,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -677,7 +513,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -685,7 +521,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -693,7 +529,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -701,7 +537,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -709,7 +545,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 200000,
@@ -725,7 +561,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -733,7 +569,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -741,7 +577,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -749,7 +585,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -757,7 +593,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -765,7 +601,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -773,7 +609,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -781,7 +617,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -789,7 +625,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -797,7 +633,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 200000,
@@ -813,7 +649,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -821,7 +657,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -829,7 +665,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -837,7 +673,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -845,7 +681,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -853,7 +689,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -861,7 +697,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -869,7 +705,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -877,7 +713,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -885,7 +721,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 200000,
@@ -1437,7 +1273,7 @@
         "healthy": true,
         "model": "deepseek-v4-pro",
         "provider": "alilexiwalker",
-        "used": 2244
+        "used": 2252
       },
       {
         "cap": 200000,
@@ -2007,7 +1843,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2015,7 +1851,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2023,7 +1859,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2031,7 +1867,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2039,7 +1875,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2047,7 +1883,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2055,7 +1891,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2063,7 +1899,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2071,7 +1907,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 20000,
@@ -2079,7 +1915,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 3034
+        "used": 3037
       },
       {
         "cap": 200000,
@@ -2095,7 +1931,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2103,7 +1939,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2111,7 +1947,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2119,7 +1955,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2127,7 +1963,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2135,7 +1971,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2143,7 +1979,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2151,7 +1987,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2159,7 +1995,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 20000,
@@ -2167,7 +2003,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 3000
+        "used": 3003
       },
       {
         "cap": 200000,
@@ -2183,7 +2019,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2191,7 +2027,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2199,7 +2035,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2207,7 +2043,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2215,7 +2051,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2223,7 +2059,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2231,7 +2067,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2239,7 +2075,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2247,7 +2083,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 20000,
@@ -2255,7 +2091,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 3010
+        "used": 3012
       },
       {
         "cap": 200000,
@@ -2807,7 +2643,7 @@
         "healthy": true,
         "model": "deepseek-v4-pro",
         "provider": "alilexiwalker",
-        "used": 2244
+        "used": 2252
       },
       {
         "cap": 200000,
@@ -3161,123 +2997,123 @@
   },
   "recent_completions": [
     {
-      "age_sec": 0,
+      "age_sec": 82,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T05:37:35Z",
-      "completed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "completed_by_zh": "池优化 席位41390",
+      "completed_at": "2026-12-05T05:38:46Z",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-102",
-      "task_no": 102,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+      "task_id": "task-090",
+      "task_no": 90,
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 1,
+      "age_sec": 151,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T05:37:33Z",
-      "completed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "completed_by_zh": "池优化 席位41390",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-101",
+      "completed_at": "2026-12-05T05:37:38Z",
+      "completed_by": null,
+      "completed_by_zh": null,
+      "completed_ts_source": "done",
+      "task_id": "task-101",
       "task_no": 101,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 4,
+      "age_sec": 153,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-05T05:37:36Z",
+      "completed_by": null,
+      "completed_by_zh": null,
+      "completed_ts_source": "done",
+      "task_id": "task-102",
+      "task_no": 102,
+      "title": null,
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 159,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T05:37:30Z",
-      "completed_by": "pool-optimization-seat-1-41390-1bccf9c6",
-      "completed_by_zh": "池优化 席位41390",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-089",
+      "task_id": "task-089",
       "task_no": 89,
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 228,
+      "age_sec": 383,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T05:33:46Z",
-      "completed_by": "spaces-data",
-      "completed_by_zh": "空间数据",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-098",
+      "task_id": "task-098",
       "task_no": 98,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 260,
+      "age_sec": 415,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T05:33:14Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-100",
+      "task_id": "task-100",
       "task_no": 100,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 572,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T05:28:02Z",
-      "completed_by": "security",
-      "completed_by_zh": "安全",
-      "completed_ts_source": "done",
-      "task_id": "pool-090",
-      "task_no": 90,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 10490,
+      "age_sec": 10645,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:42:44Z",
-      "completed_by": "operations-seat-1-21176-94c4219b",
-      "completed_by_zh": "运维 席位21176",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "oper-036",
+      "task_id": "task-036",
       "task_no": 36,
-      "title": "[inputs: fleet-ops/agent-team-reference-study-20261201.md…",
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 10552,
+      "age_sec": 10706,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:41:42Z",
-      "completed_by": "pool-optimization",
-      "completed_by_zh": "池优化",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "oper-028",
+      "task_id": "task-028",
       "task_no": 28,
-      "title": "[inputs: llm-workers/manager.py, fleet-ops/datapack-20261129-defect-and…",
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 10654,
+      "age_sec": 10809,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:40:00Z",
-      "completed_by": "spaces-data",
-      "completed_by_zh": "空间数据",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "oper-032",
+      "task_id": "task-032",
       "task_no": 32,
-      "title": "[inputs: fleet-ops/datapack-20261130-video-space.md…",
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 10916,
+      "age_sec": 11071,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:35:38Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "oper-038",
+      "task_id": "task-038",
       "task_no": 38,
-      "title": "[inputs: llm-workers/claude-seat/jobs/oper-031-verdict-20261201/verdict…",
+      "title": null,
       "workstream": "operations"
     }
   ],
@@ -3288,61 +3124,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "alilexiwalker/deepseek-v4-pro": 4
-    },
-    "running": [
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42243,
-        "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42246,
-        "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42597,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4-pro",
-        "pid": 42598,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      }
-    ],
-    "total": 4
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 4,
-      "model": "alilexiwalker/deepseek-v4-pro"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "alilexiwalker/deepseek-v4-pro",
-      "pid": 42243,
-      "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4-pro",
-      "pid": 42246,
-      "title": "[code] [boss-accept]  Dead-letter quarantine, landed for real (pool-097 rework) "
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4-pro",
-      "pid": 42597,
-      "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4-pro",
-      "pid": 42598,
-      "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -3354,7 +3141,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-05T05:32:26Z"
+        "updated": "2026-12-05T05:37:50Z"
       },
       "tasks": {
         "done": 26,
@@ -3373,7 +3160,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-05T05:32:30Z"
+        "updated": "2026-12-05T05:38:01Z"
       },
       "tasks": {
         "done": 40,
@@ -3385,14 +3172,14 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=08721ecf1a78"
+        "latest": "- key=38cfb0abdcdd"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
         "tasks_open": 3,
         "tasks_total": 3,
-        "updated": "2026-12-05T05:35:30Z"
+        "updated": "2026-12-05T05:37:40Z"
       },
       "tasks": {
         "done": 93,
