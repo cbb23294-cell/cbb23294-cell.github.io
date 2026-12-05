@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-05T18:12:10Z",
+  "generated_at": "2026-12-05T20:07:10Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -135,9 +135,15 @@
       "providerName": "额度变化 · Qoder：自 2026-11-19 起，每日领取 100 Credits 活动不再向 Free 用户开放，仅限 Pro 试用期及个人付费用户领取；同时明确了 Pro 试用各端发放方式",
       "changeText": "free_quota：**免费层 + 每日赠送**：Free 方案可用**基础模型**（用户消息条数受限）；新用户 **2 周 Pro 试用赠 300 Credits**；**自 2026-09-18 起**个人用户（免费与付费皆可）在 Qoder 桌面端**每日领取 100 Credits**（每天 10:00 开一个领取窗口，需手动领… → **免费层 + 试用期每日赠送**：Free 方案长期可用**基础模型**（受每日与每月消息条数限制，含有限补全/NES 与 BYOK）；新用户 **14 天 Pro 试用赠 300 Credits**；**自 2026-11-19 起，每日领取 100 Credits 仅限处于 Pro 试用期及个人付费订阅用户**… validity：每日 100 Credits 自领取日 30 天内有效（未过期结转后续天，非每日清零）；Pro 试用 2 周；订阅方案的 Credits 仅当前订阅周期有效（周期结束归零） → Pro 试用期 14 天（赠 300 Credits）；试用期内领取的每日 100 Credits 自领取日 30 天内有效（未过期结转后续天，试用到期后已领取的仍可继续使用至 30 天期满）；订阅方案的 Credits 仅当前订阅周期有效 free_models：基础模型 —— Free 方案长期可用，消息条数受限（Free 列还",
       "changeDate": "Fri, 20 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-06-google-gemini",
+      "providerName": "谷歌 Gemini",
+      "changeText": "免费模型新增记录：上次 README 记录 Gemini 3.x Flash 免费层（代表模型 gemini-3.8-flash），未记录 gemini-4-hydrogen → 本次官方定价页已列出 gemini-4-hydrogen，其 Standard 输入和输出（含思考 tokens）均为 Free of charge。现值依据：Google AI Studio 免费层定价页（https://ai.google.dev/pricing）；前值依据：free-llm-intel README（第三方巡检记录，待核实）。这里只确认新增可核实的免费模型记录，不据此认定旧 Flash 模型下架，也不推断实际上线日期或请求限额变化。",
+      "changeDate": "2026-12-06"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 23,
   "no_change": false,
   "warnings": [
     "fetch: feed[2] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
