@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-05T14:15:14Z",
+  "generated_at": "2026-12-05T15:28:10Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -14,9 +14,10 @@
   "findingsCount": 1,
   "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 86398 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(49152 bytes read, 119166 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "verify: 页面抓取失败 商汤日日新 Token Plan：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
@@ -29,7 +30,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(81920 bytes read, 86398 more expected)"
+      "error": "IncompleteRead(49152 bytes read, 119166 more expected)"
     }
   },
   "pool": {
@@ -74,13 +75,14 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": true,
-      "chars": 24
+      "ok": false,
+      "chars": 0,
+      "error": "Remote end closed connection without response"
     }
   ],
   "judged": true,
