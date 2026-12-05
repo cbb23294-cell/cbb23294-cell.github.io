@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-05T03:33:27Z",
+    "activity_generated_at": "2026-12-05T03:35:52Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -25,18 +25,18 @@
       "active_jobs": 0,
       "claimed_count": 6,
       "current_task": {
-        "claimed_at": "2026-12-05T03:33:16Z",
+        "claimed_at": "2026-12-05T03:35:16Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "11秒",
+        "claimed_for": "36秒",
         "task_id": "pool-089",
         "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…"
       },
-      "cycle_started_at": "2026-12-05T03:23:59Z",
+      "cycle_started_at": "2026-12-05T03:31:39Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "9分钟",
-      "elapsed_sec": 568,
-      "last_cycle_ended": "2026-12-05T03:33:22Z",
+      "elapsed": "4分钟",
+      "elapsed_sec": 253,
+      "last_cycle_ended": "2026-12-05T03:35:39Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -110,73 +110,73 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 568,
-          "claimed_at": "2026-12-05T03:23:59Z",
-          "claimed_by": "pool-optimization-seat-1-3404-ed78841b",
-          "claimed_by_zh": "池优化 席位3404",
-          "claimed_for": "9分钟",
-          "task_id": "pool-102",
-          "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 108,
+          "claimed_age_sec": 253,
           "claimed_at": "2026-12-05T03:31:39Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "1分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-098",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 58,
-          "claimed_at": "2026-12-05T03:32:29Z",
+          "claimed_age_sec": 83,
+          "claimed_at": "2026-12-05T03:34:29Z",
           "claimed_by": "operations",
           "claimed_by_zh": "运维",
-          "claimed_for": "58秒",
+          "claimed_for": "83秒",
           "task_id": "pool-090",
           "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 33,
-          "claimed_at": "2026-12-05T03:32:54Z",
+          "claimed_age_sec": 57,
+          "claimed_at": "2026-12-05T03:34:55Z",
           "claimed_by": "pool-optimization-seat-1-8227-118f5623",
           "claimed_by_zh": "池优化 席位8227",
-          "claimed_for": "33秒",
+          "claimed_for": "57秒",
           "task_id": "pool-100",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 33,
-          "claimed_at": "2026-12-05T03:32:54Z",
+          "claimed_age_sec": 57,
+          "claimed_at": "2026-12-05T03:34:55Z",
           "claimed_by": "pool-optimization-seat-1-8227-118f5623",
           "claimed_by_zh": "池优化 席位8227",
-          "claimed_for": "33秒",
+          "claimed_for": "57秒",
           "task_id": "pool-101",
           "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 11,
-          "claimed_at": "2026-12-05T03:33:16Z",
+          "claimed_age_sec": 49,
+          "claimed_at": "2026-12-05T03:35:03Z",
+          "claimed_by": "float",
+          "claimed_by_zh": "机动",
+          "claimed_for": "49秒",
+          "task_id": "pool-102",
+          "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 36,
+          "claimed_at": "2026-12-05T03:35:16Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "11秒",
+          "claimed_for": "36秒",
           "task_id": "pool-089",
           "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
           "workstream": "pool-optimization"
         }
       ],
       "done": 93,
-      "escalation_latest": "BLOCKED.md: reason: Required pool-087 staged inputs are missing or mismatched: inputs/concentration-guard.py is absent…",
+      "escalation_latest": "BLOCKED.md: reason: The staged files are insufficient to land and verify a production change or run the required real-provider trial; the…",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -223,7 +223,7 @@
         "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…"
       ],
       "open": 2,
-      "status_updated": "2026-12-05T03:29:34Z",
+      "status_updated": "2026-12-05T03:35:23Z",
       "total": 28,
       "workstream": "spaces-data"
     }
@@ -231,72 +231,72 @@
   "claimed_now": [
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 568,
-      "claimed_at": "2026-12-05T03:23:59Z",
-      "claimed_by": "pool-optimization-seat-1-3404-ed78841b",
-      "claimed_by_zh": "池优化 席位3404",
-      "claimed_for": "9分钟",
-      "task_id": "pool-102",
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 108,
+      "claimed_age_sec": 253,
       "claimed_at": "2026-12-05T03:31:39Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "1分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-098",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 58,
-      "claimed_at": "2026-12-05T03:32:29Z",
+      "claimed_age_sec": 83,
+      "claimed_at": "2026-12-05T03:34:29Z",
       "claimed_by": "operations",
       "claimed_by_zh": "运维",
-      "claimed_for": "58秒",
+      "claimed_for": "83秒",
       "task_id": "pool-090",
       "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 33,
-      "claimed_at": "2026-12-05T03:32:54Z",
+      "claimed_age_sec": 57,
+      "claimed_at": "2026-12-05T03:34:55Z",
       "claimed_by": "pool-optimization-seat-1-8227-118f5623",
       "claimed_by_zh": "池优化 席位8227",
-      "claimed_for": "33秒",
+      "claimed_for": "57秒",
       "task_id": "pool-100",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 33,
-      "claimed_at": "2026-12-05T03:32:54Z",
+      "claimed_age_sec": 57,
+      "claimed_at": "2026-12-05T03:34:55Z",
       "claimed_by": "pool-optimization-seat-1-8227-118f5623",
       "claimed_by_zh": "池优化 席位8227",
-      "claimed_for": "33秒",
+      "claimed_for": "57秒",
       "task_id": "pool-101",
       "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 11,
-      "claimed_at": "2026-12-05T03:33:16Z",
+      "claimed_age_sec": 49,
+      "claimed_at": "2026-12-05T03:35:03Z",
+      "claimed_by": "float",
+      "claimed_by_zh": "机动",
+      "claimed_for": "49秒",
+      "task_id": "pool-102",
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 36,
+      "claimed_at": "2026-12-05T03:35:16Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "11秒",
+      "claimed_for": "36秒",
       "task_id": "pool-089",
       "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
       "workstream": "pool-optimization"
     }
   ],
-  "content_latest_at": "2026-12-05T03:29:59Z",
+  "content_latest_at": "2026-12-05T03:35:23Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -314,9 +314,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 753,
+      "dropped_hash_keys": 755,
       "exists": true,
-      "latest": "BLOCKED.md: reason: Required pool-087 staged inputs are missing or mismatched: inputs/concentration-guard.py is absent…"
+      "latest": "BLOCKED.md: reason: The staged files are insufficient to land and verify a production change or run the required real-provider trial; the…"
     },
     "security": {
       "dropped_hash_keys": 24,
@@ -329,25 +329,14 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-05T03:33:27Z",
-  "generated_at_utc": "2026-12-05T03:33:27Z",
+  "generated_at": "2026-12-05T03:35:52Z",
+  "generated_at_utc": "2026-12-05T03:35:52Z",
   "live_pi_workers": {
     "by_model": {
-      "alilexiwalker/deepseek-v4.1-flash": 4,
-      "token-harbor/deepseek-v4-flash:free": 2,
+      "alilexiwalker/deepseek-v4.1-flash": 2,
       "token-harbor/deepseek-v4.1-flash:free": 2
     },
     "running": [
-      {
-        "model": "token-harbor/deepseek-v4-flash:free",
-        "pid": 6278,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
-      {
-        "model": "token-harbor/deepseek-v4-flash:free",
-        "pid": 6279,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
       {
         "model": "token-harbor/deepseek-v4.1-flash:free",
         "pid": 7990,
@@ -360,16 +349,6 @@
       },
       {
         "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 8064,
-        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 8065,
-        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
         "pid": 8931,
         "title": "[code] [boss-accept]  pool-085 rework: evidence form only, brief R1-R6 [est:40m]"
       },
@@ -379,7 +358,7 @@
         "title": "[code] [boss-accept]  pool-085 rework: evidence form only, brief R1-R6 [est:40m]"
       }
     ],
-    "total": 8
+    "total": 4
   },
   "managers": [
     {
@@ -1355,7 +1334,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 321
+        "used": 324
       },
       {
         "cap": 200000,
@@ -1363,7 +1342,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 307
+        "used": 309
       },
       {
         "cap": 200000,
@@ -1371,7 +1350,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 299
+        "used": 302
       },
       {
         "cap": 200000,
@@ -1379,7 +1358,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 310
+        "used": 313
       },
       {
         "cap": 200000,
@@ -1387,7 +1366,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 296
+        "used": 299
       },
       {
         "cap": 200000,
@@ -1395,7 +1374,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 327
+        "used": 330
       },
       {
         "cap": 200000,
@@ -1403,7 +1382,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 298
+        "used": 301
       },
       {
         "cap": 200000,
@@ -1467,7 +1446,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash",
         "provider": "alilexiwalker",
-        "used": 2727
+        "used": 2743
       },
       {
         "cap": 200000,
@@ -2725,7 +2704,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 321
+        "used": 324
       },
       {
         "cap": 200000,
@@ -2733,7 +2712,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 307
+        "used": 309
       },
       {
         "cap": 200000,
@@ -2741,7 +2720,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 299
+        "used": 302
       },
       {
         "cap": 200000,
@@ -2749,7 +2728,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 310
+        "used": 313
       },
       {
         "cap": 200000,
@@ -2757,7 +2736,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 296
+        "used": 299
       },
       {
         "cap": 200000,
@@ -2765,7 +2744,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 327
+        "used": 330
       },
       {
         "cap": 200000,
@@ -2773,7 +2752,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 298
+        "used": 301
       },
       {
         "cap": 200000,
@@ -2837,7 +2816,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash",
         "provider": "alilexiwalker",
-        "used": 2727
+        "used": 2743
       },
       {
         "cap": 200000,
@@ -3183,9 +3162,21 @@
   },
   "recent_completions": [
     {
-      "age_sec": 4,
+      "age_sec": 12,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T03:33:22Z",
+      "completed_at": "2026-12-05T03:35:39Z",
+      "completed_by": "float",
+      "completed_by_zh": "机动",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-102",
+      "task_no": 102,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 26,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-05T03:35:26Z",
       "completed_by": "pool-optimization-seat-1-8227-118f5623",
       "completed_by_zh": "池优化 席位8227",
       "completed_ts_source": "result.txt",
@@ -3195,33 +3186,9 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 8,
+      "age_sec": 68,
       "board_zh": "池优化",
-      "completed_at": "2026-12-05T03:33:18Z",
-      "completed_by": "pool-optimization-seat-1-3404-ed78841b",
-      "completed_by_zh": "池优化 席位3404",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-102",
-      "task_no": 102,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 9,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T03:33:17Z",
-      "completed_by": "security",
-      "completed_by_zh": "安全",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-089",
-      "task_no": 89,
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 11,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T03:33:15Z",
+      "completed_at": "2026-12-05T03:34:43Z",
       "completed_by": "operations",
       "completed_by_zh": "运维",
       "completed_ts_source": "result.txt",
@@ -3231,7 +3198,19 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 24,
+      "age_sec": 116,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-05T03:33:55Z",
+      "completed_by": "security",
+      "completed_by_zh": "安全",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-089",
+      "task_no": 89,
+      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 169,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T03:33:02Z",
       "completed_by": "pool-optimization-seat-1-8227-118f5623",
@@ -3243,7 +3222,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 65,
+      "age_sec": 211,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T03:32:21Z",
       "completed_by": "cloud-script-migration",
@@ -3255,7 +3234,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 3042,
+      "age_sec": 3188,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:42:44Z",
       "completed_by": "operations-seat-1-21176-94c4219b",
@@ -3267,7 +3246,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 3104,
+      "age_sec": 3249,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:41:42Z",
       "completed_by": "pool-optimization",
@@ -3279,7 +3258,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 3206,
+      "age_sec": 3352,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:40:00Z",
       "completed_by": "spaces-data",
@@ -3291,7 +3270,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 3468,
+      "age_sec": 3613,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:35:38Z",
       "completed_by": "float",
@@ -3311,21 +3290,10 @@
   },
   "workers": {
     "by_model": {
-      "alilexiwalker/deepseek-v4.1-flash": 4,
-      "token-harbor/deepseek-v4-flash:free": 2,
+      "alilexiwalker/deepseek-v4.1-flash": 2,
       "token-harbor/deepseek-v4.1-flash:free": 2
     },
     "running": [
-      {
-        "model": "token-harbor/deepseek-v4-flash:free",
-        "pid": 6278,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
-      {
-        "model": "token-harbor/deepseek-v4-flash:free",
-        "pid": 6279,
-        "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-      },
       {
         "model": "token-harbor/deepseek-v4.1-flash:free",
         "pid": 7990,
@@ -3338,16 +3306,6 @@
       },
       {
         "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 8064,
-        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
-        "pid": 8065,
-        "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-      },
-      {
-        "model": "alilexiwalker/deepseek-v4.1-flash",
         "pid": 8931,
         "title": "[code] [boss-accept]  pool-085 rework: evidence form only, brief R1-R6 [est:40m]"
       },
@@ -3357,16 +3315,12 @@
         "title": "[code] [boss-accept]  pool-085 rework: evidence form only, brief R1-R6 [est:40m]"
       }
     ],
-    "total": 8
+    "total": 4
   },
   "workers_detail": [
     {
-      "count": 4,
-      "model": "alilexiwalker/deepseek-v4.1-flash"
-    },
-    {
       "count": 2,
-      "model": "token-harbor/deepseek-v4-flash:free"
+      "model": "alilexiwalker/deepseek-v4.1-flash"
     },
     {
       "count": 2,
@@ -3374,16 +3328,6 @@
     }
   ],
   "workers_running": [
-    {
-      "model": "token-harbor/deepseek-v4-flash:free",
-      "pid": 6278,
-      "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-    },
-    {
-      "model": "token-harbor/deepseek-v4-flash:free",
-      "pid": 6279,
-      "title": "[code] [boss-accept]  Worker grouping for the mechanical kind, landed + real tri"
-    },
     {
       "model": "token-harbor/deepseek-v4.1-flash:free",
       "pid": 7990,
@@ -3393,16 +3337,6 @@
       "model": "token-harbor/deepseek-v4.1-flash:free",
       "pid": 7991,
       "title": "[code] [boss-accept]  Dead-key terminal-failure isolation + instant event (eradi"
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4.1-flash",
-      "pid": 8064,
-      "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
-    },
-    {
-      "model": "alilexiwalker/deepseek-v4.1-flash",
-      "pid": 8065,
-      "title": "[code] [boss-accept]  Token usage metering into the daily digest (promised 2026-"
     },
     {
       "model": "alilexiwalker/deepseek-v4.1-flash",
@@ -3457,7 +3391,7 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=340b069373d5"
+        "latest": "- key=5a55bcb07be3"
       },
       "status": {
         "exists": true,
@@ -3480,7 +3414,7 @@
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-upgrade.md, llm-workers/meetings/20261129T121832Z.md, llm-workers/state.json] Dead-key terminal-failure isolation + instant event (eradication layer 2, the half pool-087 does not cover) [est:40m] | Meeting ruling 2026-11-29 (transcript meetings/20261129T121832Z.md; datapack section 6 item 1): the concentration guard in pool-087 only fires on share, so a credential-dead key at low share is never caught - xingchi-7/8 returned 401 USER_INACTIVE from 18:44 CST and kept being served 13 times over 74 minutes until the user found it. LAND in proxy.py + the existing event stream (no new service): (1) a terminal credential failure (401 USER_INACTIVE, 401 INVALID_API_KEY) isolates that credential entity in the SAME request cycle, covering aliases, rotation caches and in-memory config, so no later request can hit it under any name; (2) the isolation emits a boss-waking event at once (existing boss-events-watch path), independent of any sample-size or share threshold; (3) 429 quota exhaustion must NOT trip this (it resets; keep the existing class table), single 524 must NOT trip this. Retirement: delete any alias or rotation-snapshot path that can bypass a control.json disable. Neighbor regression: proxy_selftest full pass; live drill with a stubbed dead credential shows zero post-isolation hits and the event in the stream. Metrics: post-confirmation hits on a dead credential - baseline 13 (xingchi-7 x7 + xingchi-8 x6 after first 401, 2026-11-29, counted in the proxy log); target 0. Anomaly-to-event latency - baseline 74 min (user-reported); target <=2 min per the standing wake rule. Recheck 2026-11-30 and 2026-12-03. | selftest:# Dead-key isolation drill [BOSS NOTE 2026-12-01: this task is the blocking second link of the silent-death eradication chain (the event/isolation half) - pool-093's rework does not subsume it; the chain closes only when both links land.] [BOSS AMENDMENT 2026-12-01 (input-gate un-refusal): the gate refused this task at 16:54Z because the full proxy log (~101 MB) is referenced but can never be staged (5 MB per-file cap). The token is removed from the metrics line above and the evidence basis changes - scope unchanged (dead-key isolation + instant event): at claim time, first produce a bounded extract of the proxy log into this task's out/ dir (only the providers, models and time windows this task names) and work from that extract, plus state.json (declared in segment 1) and a pool-health snapshot saved into out/ at claim time. Every log-derived baseline and drill count is read from the extract, never from the unstaged full log.] (completion claimed by pool-optimization-seat-1-15200-bf3b9fe8 2026-12-01T16:43:20Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. NOT ACCEPTED. Every drill artifact in out/pool-089 is dated 2026-11-23, six days BEFORE this task was filed (2026-11-29 meeting ruling); evidence that predates the filing cannot evidence the rework. Per the standing note on this line the item is merged into the pool-093 landing window and is disposed there, not accepted here. Task returns to OPEN. (executed-by operations failed 2026-12-05T02:57:39Z) (claimed-by security 2026-12-05T03:33:16Z)"
+            "title": "[code] [boss-accept] [inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-upgrade.md, llm-workers/meetings/20261129T121832Z.md, llm-workers/state.json] Dead-key terminal-failure isolation + instant event (eradication layer 2, the half pool-087 does not cover) [est:40m] | Meeting ruling 2026-11-29 (transcript meetings/20261129T121832Z.md; datapack section 6 item 1): the concentration guard in pool-087 only fires on share, so a credential-dead key at low share is never caught - xingchi-7/8 returned 401 USER_INACTIVE from 18:44 CST and kept being served 13 times over 74 minutes until the user found it. LAND in proxy.py + the existing event stream (no new service): (1) a terminal credential failure (401 USER_INACTIVE, 401 INVALID_API_KEY) isolates that credential entity in the SAME request cycle, covering aliases, rotation caches and in-memory config, so no later request can hit it under any name; (2) the isolation emits a boss-waking event at once (existing boss-events-watch path), independent of any sample-size or share threshold; (3) 429 quota exhaustion must NOT trip this (it resets; keep the existing class table), single 524 must NOT trip this. Retirement: delete any alias or rotation-snapshot path that can bypass a control.json disable. Neighbor regression: proxy_selftest full pass; live drill with a stubbed dead credential shows zero post-isolation hits and the event in the stream. Metrics: post-confirmation hits on a dead credential - baseline 13 (xingchi-7 x7 + xingchi-8 x6 after first 401, 2026-11-29, counted in the proxy log); target 0. Anomaly-to-event latency - baseline 74 min (user-reported); target <=2 min per the standing wake rule. Recheck 2026-11-30 and 2026-12-03. | selftest:# Dead-key isolation drill [BOSS NOTE 2026-12-01: this task is the blocking second link of the silent-death eradication chain (the event/isolation half) - pool-093's rework does not subsume it; the chain closes only when both links land.] [BOSS AMENDMENT 2026-12-01 (input-gate un-refusal): the gate refused this task at 16:54Z because the full proxy log (~101 MB) is referenced but can never be staged (5 MB per-file cap). The token is removed from the metrics line above and the evidence basis changes - scope unchanged (dead-key isolation + instant event): at claim time, first produce a bounded extract of the proxy log into this task's out/ dir (only the providers, models and time windows this task names) and work from that extract, plus state.json (declared in segment 1) and a pool-health snapshot saved into out/ at claim time. Every log-derived baseline and drill count is read from the extract, never from the unstaged full log.] (completion claimed by pool-optimization-seat-1-15200-bf3b9fe8 2026-12-01T16:43:20Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. NOT ACCEPTED. Every drill artifact in out/pool-089 is dated 2026-11-23, six days BEFORE this task was filed (2026-11-29 meeting ruling); evidence that predates the filing cannot evidence the rework. Per the standing note on this line the item is merged into the pool-093 landing window and is disposed there, not accepted here. Task returns to OPEN. (executed-by operations failed 2026-12-05T02:57:39Z) (claimed-by security 2026-12-05T03:35:16Z)"
           }
         ],
         "open": 13
@@ -3524,7 +3458,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-05T03:29:34Z"
+        "updated": "2026-12-05T03:35:23Z"
       },
       "tasks": {
         "done": 26,
