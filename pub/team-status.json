@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-06T20:22:45Z",
+    "activity_generated_at": "2026-12-06T20:25:15Z",
     "empty_reasons": {
       "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
@@ -97,7 +97,7 @@
         "[inputs: llm-workers/fleet_supervisor.py, llm-workers/supervisor-jobs.js…"
       ],
       "open": 1,
-      "status_updated": "2026-12-06T20:18:21Z",
+      "status_updated": "2026-12-06T20:23:56Z",
       "total": 27,
       "workstream": "cloud-script-migration"
     },
@@ -112,7 +112,7 @@
         "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…"
       ],
       "open": 19,
-      "status_updated": "2026-12-06T20:18:01Z",
+      "status_updated": "2026-12-06T20:23:51Z",
       "total": 113,
       "workstream": "pool-optimization"
     },
@@ -127,7 +127,7 @@
         "[judgment] [inputs: fleet-ops/ruling-20261206-stall-reporting.md…"
       ],
       "open": 4,
-      "status_updated": "2026-12-06T20:18:06Z",
+      "status_updated": "2026-12-06T20:23:17Z",
       "total": 22,
       "workstream": "security"
     },
@@ -142,7 +142,7 @@
         "[inputs: llm-workers/tasks/operations/event_consumer.py…"
       ],
       "open": 5,
-      "status_updated": "2026-12-06T20:17:56Z",
+      "status_updated": "2026-12-06T20:23:17Z",
       "total": 45,
       "workstream": "operations"
     },
@@ -153,16 +153,17 @@
       "name_zh": "空间数据",
       "next_open": [
         "[inputs: llm-workers/claude-seat/jobs/spac-017-verdict-20261201/verdict…",
-        "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…"
+        "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…",
+        "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       ],
-      "open": 2,
-      "status_updated": "2026-12-06T20:18:15Z",
-      "total": 28,
+      "open": 3,
+      "status_updated": "2026-12-06T20:23:41Z",
+      "total": 29,
       "workstream": "spaces-data"
     }
   ],
   "claimed_now": [],
-  "content_latest_at": "2026-12-06T20:18:21Z",
+  "content_latest_at": "2026-12-06T20:23:56Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -195,8 +196,8 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-06T20:22:45Z",
-  "generated_at_utc": "2026-12-06T20:22:45Z",
+  "generated_at": "2026-12-06T20:25:15Z",
+  "generated_at_utc": "2026-12-06T20:25:15Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -480,7 +481,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -488,7 +489,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -496,7 +497,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -504,7 +505,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -512,7 +513,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -520,7 +521,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -528,7 +529,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -536,7 +537,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -544,7 +545,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -552,7 +553,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 200000,
@@ -568,7 +569,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -576,7 +577,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -584,7 +585,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -592,7 +593,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -600,7 +601,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -608,7 +609,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -616,7 +617,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -624,7 +625,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -632,7 +633,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -640,7 +641,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 200000,
@@ -656,7 +657,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -664,7 +665,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -672,7 +673,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -680,7 +681,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -688,7 +689,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -696,7 +697,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -704,7 +705,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -712,7 +713,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -720,7 +721,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -728,7 +729,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 200000,
@@ -1200,7 +1201,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 431
+        "used": 435
       },
       {
         "cap": 200000,
@@ -1208,7 +1209,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 13
+        "used": 14
       },
       {
         "cap": 200000,
@@ -1216,7 +1217,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 9
+        "used": 10
       },
       {
         "cap": 200000,
@@ -1224,7 +1225,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 200000,
@@ -1368,7 +1369,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "alilexiwalker",
-        "used": 24
+        "used": 27
       },
       {
         "cap": 200000,
@@ -1384,7 +1385,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "alilexiwalker",
-        "used": 62
+        "used": 63
       },
       {
         "cap": 200000,
@@ -1882,7 +1883,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1890,7 +1891,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1898,7 +1899,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1906,7 +1907,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1914,7 +1915,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1922,7 +1923,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1930,7 +1931,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1938,7 +1939,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1946,7 +1947,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 20000,
@@ -1954,7 +1955,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 263
+        "used": 282
       },
       {
         "cap": 200000,
@@ -1970,7 +1971,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -1978,7 +1979,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -1986,7 +1987,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -1994,7 +1995,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2002,7 +2003,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2010,7 +2011,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2018,7 +2019,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2026,7 +2027,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2034,7 +2035,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 20000,
@@ -2042,7 +2043,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 260
+        "used": 284
       },
       {
         "cap": 200000,
@@ -2058,7 +2059,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2066,7 +2067,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2074,7 +2075,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2082,7 +2083,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2090,7 +2091,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2098,7 +2099,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2106,7 +2107,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2114,7 +2115,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2122,7 +2123,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 20000,
@@ -2130,7 +2131,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 279
+        "used": 297
       },
       {
         "cap": 200000,
@@ -2602,7 +2603,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 431
+        "used": 435
       },
       {
         "cap": 200000,
@@ -2610,7 +2611,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 13
+        "used": 14
       },
       {
         "cap": 200000,
@@ -2618,7 +2619,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 9
+        "used": 10
       },
       {
         "cap": 200000,
@@ -2626,7 +2627,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 11
+        "used": 12
       },
       {
         "cap": 200000,
@@ -2770,7 +2771,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "alilexiwalker",
-        "used": 24
+        "used": 27
       },
       {
         "cap": 200000,
@@ -2786,7 +2787,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "alilexiwalker",
-        "used": 62
+        "used": 63
       },
       {
         "cap": 200000,
@@ -3068,7 +3069,7 @@
   },
   "recent_completions": [
     {
-      "age_sec": 46850,
+      "age_sec": 47000,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T07:21:54Z",
       "completed_by": null,
@@ -3080,7 +3081,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 47986,
+      "age_sec": 48136,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T07:02:59Z",
       "completed_by": null,
@@ -3092,7 +3093,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 48650,
+      "age_sec": 48800,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T06:51:55Z",
       "completed_by": null,
@@ -3104,7 +3105,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 106131,
+      "age_sec": 106281,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:53:53Z",
       "completed_by": null,
@@ -3116,7 +3117,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 107168,
+      "age_sec": 107318,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:36:37Z",
       "completed_by": null,
@@ -3128,7 +3129,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 107169,
+      "age_sec": 107319,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:36:36Z",
       "completed_by": null,
@@ -3140,7 +3141,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 107574,
+      "age_sec": 107724,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:29:50Z",
       "completed_by": null,
@@ -3152,7 +3153,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 107924,
+      "age_sec": 108074,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:24:01Z",
       "completed_by": null,
@@ -3164,7 +3165,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 107971,
+      "age_sec": 108121,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:23:13Z",
       "completed_by": null,
@@ -3176,7 +3177,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 150001,
+      "age_sec": 150151,
       "board_zh": "运维",
       "completed_at": "2026-12-05T02:42:44Z",
       "completed_by": "operations-seat-1-21176-94c4219b",
@@ -3212,7 +3213,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T20:18:21Z"
+        "updated": "2026-12-06T20:23:56Z"
       },
       "tasks": {
         "done": 26,
@@ -3236,7 +3237,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T20:17:56Z"
+        "updated": "2026-12-06T20:23:17Z"
       },
       "tasks": {
         "done": 40,
@@ -3268,7 +3269,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T20:18:01Z"
+        "updated": "2026-12-06T20:23:51Z"
       },
       "tasks": {
         "done": 94,
@@ -3300,7 +3301,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T20:18:06Z"
+        "updated": "2026-12-06T20:23:17Z"
       },
       "tasks": {
         "done": 18,
@@ -3332,7 +3333,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T20:18:15Z"
+        "updated": "2026-12-06T20:23:41Z"
       },
       "tasks": {
         "done": 26,
@@ -3345,9 +3346,13 @@
           {
             "full": true,
             "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict-brief.md, fleet-ops/datapack-20261129-defect-and-upgrade.md] Face freshness probes wired into the real digest (spac-018 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED spac-018: sound logic, zero wiring - the probe runs nowhere, reads no real payload, and its digest contract is assumed; N was cut 16 to 11 by excluding faces (sync-outbox among them); two replay anchors were invented. Note spac-017 was also rejected the same day (rework spac-027): coordinate so the catalogue carries ONE flag, not two. Rework conditions: (a) wire the probe into the real oper-009 cycle: name the call site, ship a collector that reads each face's real published payload and its source timestamp field, and show one real production digest excerpt listing all N faces evaluated; the probe must never overwrite fields the digest loop owns (cycle included); (b) stage the real oper-009 digest and the spac-017 probe; prove the digest shape matches; drop the duplicate catalogue flag or reuse spac-017's; (c) get the pool-state and manual-switch cadences confirmed by their owners, or label those flags provisional in the digest; use real freeze times where they exist and say so where they do not; (d) give sync-outbox a staleness check (e.g. a cap on pending age) or obtain an explicit boss waiver recorded in the deliverable - N returns to covering every enumerated face or the exclusions are individually waived; (e) replace the three vacuous selftest checks (provisional-string tautology, digest_id-only preservation, inventory field-name check) with checks that can fail on a stub, and stage the evidence/ folder and an uncorrupted run log; flags must not accumulate unboundedly (dedupe or expire per face). Retirement: unwired probe scripts and self-proposed cadences as freshness detection. Metrics: faces with a live freshness flag in the real digest - baseline 1 of 16 enumerated (the catalogue, via spac-017's probe); target every enumerated face evaluated each cycle. Recheck 2026-12-06. | selftest:# Face freshness wired (completion claimed by spaces-data-seat-1-11027-c2f96bd5 2026-12-01T14:20:29Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. No face-freshness call site exists in the real oper-009 digest path (zero wiring, the spac-018 disease repeated); out/spac-028 holds plan.json only. Task returns to OPEN. — BOSS RULING NOTE 2026-12-06 (eradication ruling class 2): this task is the PILOT for the wiring-proof settlement standard (pool-113). Execute per the spaces line's own response-round design: three-color inventory (production-called / selftest-only / zero-reference) from entry sources, zero-reference items get a named production call point or a retirement deadline, replay on shadow board + isolated stream only, results folded into the oper-009 digest. Metric: unwired items on this board - baseline measured by the line on filing day; target 0; recheck 2026-12-11."
+          },
+          {
+            "full": true,
+            "title": "[code] [boss-accept] Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds degraded on pool 502 [est:30m] (plan: out/spac-029/plan.json, boss-approved at filing) | Boss filing 2026-12-06 from the pub.stale alarm (event 2026-12-06T20:20:00Z): both public legs of pub/vps-deals.json sit at generatedAt 2026-12-06T14:19:33Z (18 deals, content identical, last good intact). Two measured faults, evidence in supervisor-logs/deal-scan.log and migrate-glue/wp2/judge-vm.log: (1) deal_publish.py's GitHub PUT failed HTTP 409 (file at b449dbb..., publisher expected 511543d...) and the round was declared 'publish failed' with no SHA re-read/retry; (2) deal_judge's pool calls fail HTTP 502 'all pool entries failed; last upstream 404' (HTML 404 page), batches 1-4 of 6 failed, so rounds judge degraded/empty - the producer guard correctly refused to publish the empty 18:19 round over the last good (that guard is a feature, keep it). Slices per the filed plan: S1 SHA re-read + one retry on 409 in deal_publish.py; S2 identify the judge's env-named model and the 404ing pool entries, restore a working judge path; S3 one full end-to-end round, both legs' generatedAt advanced and identical, guard negative control intact. Zero-token pipeline: no model calls outside the existing judge path. | selftest:# Deal pipeline publish repair"
           }
         ],
-        "open": 2
+        "open": 3
       }
     }
   }
