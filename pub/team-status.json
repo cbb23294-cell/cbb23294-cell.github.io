@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-06T21:39:15Z",
+    "activity_generated_at": "2026-12-06T21:41:50Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -64,18 +64,18 @@
       "active_jobs": 0,
       "claimed_count": 1,
       "current_task": {
-        "claimed_at": "2026-12-06T21:28:32Z",
-        "claimed_by": "spaces-data-seat-1-15124-ffb1d95a",
-        "claimed_by_zh": "空间数据 席位15124",
-        "claimed_for": "10分钟",
+        "claimed_at": "2026-12-06T21:39:28Z",
+        "claimed_by": "spaces-data-seat-1-17073-b2388ee9",
+        "claimed_by_zh": "空间数据 席位17073",
+        "claimed_for": "2分钟",
         "task_id": "spac-029",
         "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       },
-      "cycle_started_at": "2026-12-06T21:28:32Z",
+      "cycle_started_at": "2026-12-06T21:39:28Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "10分钟",
-      "elapsed_sec": 643,
-      "last_cycle_ended": "2026-12-06T21:28:43Z",
+      "elapsed": "2分钟",
+      "elapsed_sec": 143,
+      "last_cycle_ended": "2026-12-06T21:39:54Z",
       "name_zh": "空间数据",
       "state": "running",
       "workstream": "spaces-data"
@@ -104,7 +104,7 @@
         "[inputs: llm-workers/fleet_supervisor.py, llm-workers/supervisor-jobs.js…"
       ],
       "open": 1,
-      "status_updated": "2026-12-06T21:35:01Z",
+      "status_updated": "2026-12-06T21:40:16Z",
       "total": 27,
       "workstream": "cloud-script-migration"
     },
@@ -134,7 +134,7 @@
         "[judgment] [inputs: fleet-ops/ruling-20261206-stall-reporting.md…"
       ],
       "open": 4,
-      "status_updated": "2026-12-06T21:35:51Z",
+      "status_updated": "2026-12-06T21:41:16Z",
       "total": 22,
       "workstream": "security"
     },
@@ -149,7 +149,7 @@
         "[inputs: llm-workers/tasks/operations/event_consumer.py…"
       ],
       "open": 5,
-      "status_updated": "2026-12-06T21:34:16Z",
+      "status_updated": "2026-12-06T21:39:27Z",
       "total": 45,
       "workstream": "operations"
     },
@@ -157,11 +157,11 @@
       "claimed_now": [
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 643,
-          "claimed_at": "2026-12-06T21:28:32Z",
-          "claimed_by": "spaces-data-seat-1-15124-ffb1d95a",
-          "claimed_by_zh": "空间数据 席位15124",
-          "claimed_for": "10分钟",
+          "claimed_age_sec": 143,
+          "claimed_at": "2026-12-06T21:39:28Z",
+          "claimed_by": "spaces-data-seat-1-17073-b2388ee9",
+          "claimed_by_zh": "空间数据 席位17073",
+          "claimed_for": "2分钟",
           "task_id": "spac-029",
           "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
           "workstream": "spaces-data"
@@ -176,7 +176,7 @@
         "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       ],
       "open": 3,
-      "status_updated": "2026-12-06T21:34:01Z",
+      "status_updated": "2026-12-06T21:39:54Z",
       "total": 29,
       "workstream": "spaces-data"
     }
@@ -184,17 +184,17 @@
   "claimed_now": [
     {
       "board_zh": "空间数据",
-      "claimed_age_sec": 643,
-      "claimed_at": "2026-12-06T21:28:32Z",
-      "claimed_by": "spaces-data-seat-1-15124-ffb1d95a",
-      "claimed_by_zh": "空间数据 席位15124",
-      "claimed_for": "10分钟",
+      "claimed_age_sec": 143,
+      "claimed_at": "2026-12-06T21:39:28Z",
+      "claimed_by": "spaces-data-seat-1-17073-b2388ee9",
+      "claimed_by_zh": "空间数据 席位17073",
+      "claimed_for": "2分钟",
       "task_id": "spac-029",
       "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
       "workstream": "spaces-data"
     }
   ],
-  "content_latest_at": "2026-12-06T21:36:06Z",
+  "content_latest_at": "2026-12-06T21:41:16Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -227,8 +227,8 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     }
   },
-  "generated_at": "2026-12-06T21:39:16Z",
-  "generated_at_utc": "2026-12-06T21:39:16Z",
+  "generated_at": "2026-12-06T21:41:51Z",
+  "generated_at_utc": "2026-12-06T21:41:51Z",
   "live_pi_workers": {
     "by_model": {},
     "running": [],
@@ -1232,7 +1232,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 567
+        "used": 574
       },
       {
         "cap": 200000,
@@ -1240,7 +1240,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 18
+        "used": 19
       },
       {
         "cap": 200000,
@@ -1416,7 +1416,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "alilexiwalker",
-        "used": 81
+        "used": 82
       },
       {
         "cap": 200000,
@@ -1600,7 +1600,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-V3.2",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1608,7 +1608,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-35B-A3B",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1616,7 +1616,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1624,7 +1624,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1632,7 +1632,7 @@
         "healthy": true,
         "model": "zai-org/GLM-4.5-Air",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1640,7 +1640,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-27B",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1648,7 +1648,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-R1",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1656,7 +1656,7 @@
         "healthy": true,
         "model": "Qwen/Qwen2.5-72B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1664,7 +1664,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-VL-32B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1672,7 +1672,7 @@
         "healthy": true,
         "model": "inclusionAI/Ling-flash-2.0",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1680,7 +1680,7 @@
         "healthy": true,
         "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -1688,7 +1688,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       }
     ],
     "healthy_entries": 174,
@@ -2634,7 +2634,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 567
+        "used": 574
       },
       {
         "cap": 200000,
@@ -2642,7 +2642,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 18
+        "used": 19
       },
       {
         "cap": 200000,
@@ -2818,7 +2818,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "alilexiwalker",
-        "used": 81
+        "used": 82
       },
       {
         "cap": 200000,
@@ -3002,7 +3002,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-V3.2",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3010,7 +3010,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-35B-A3B",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3018,7 +3018,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3026,7 +3026,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3034,7 +3034,7 @@
         "healthy": true,
         "model": "zai-org/GLM-4.5-Air",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3042,7 +3042,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3.5-27B",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3050,7 +3050,7 @@
         "healthy": true,
         "model": "deepseek-ai/DeepSeek-R1",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3058,7 +3058,7 @@
         "healthy": true,
         "model": "Qwen/Qwen2.5-72B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3066,7 +3066,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-VL-32B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3074,7 +3074,7 @@
         "healthy": true,
         "model": "inclusionAI/Ling-flash-2.0",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3082,7 +3082,7 @@
         "healthy": true,
         "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       },
       {
         "cap": 300,
@@ -3090,7 +3090,7 @@
         "healthy": true,
         "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
         "provider": "siliconflow-voucher-2",
-        "used": 27
+        "used": 34
       }
     ],
     "healthy_entries": 174,
@@ -3100,11 +3100,11 @@
   },
   "recent_completions": [
     {
-      "age_sec": 632,
+      "age_sec": 116,
       "board_zh": "空间数据",
-      "completed_at": "2026-12-06T21:28:43Z",
-      "completed_by": "spaces-data-seat-1-15124-ffb1d95a",
-      "completed_by_zh": "空间数据 席位15124",
+      "completed_at": "2026-12-06T21:39:54Z",
+      "completed_by": "spaces-data-seat-1-17073-b2388ee9",
+      "completed_by_zh": "空间数据 席位17073",
       "completed_ts_source": "done",
       "task_id": "spac-029",
       "task_no": 29,
@@ -3112,7 +3112,7 @@
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 51440,
+      "age_sec": 51596,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T07:21:54Z",
       "completed_by": null,
@@ -3124,7 +3124,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 52576,
+      "age_sec": 52731,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T07:02:59Z",
       "completed_by": null,
@@ -3136,7 +3136,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 53240,
+      "age_sec": 53395,
       "board_zh": "池优化",
       "completed_at": "2026-12-06T06:51:55Z",
       "completed_by": null,
@@ -3148,7 +3148,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 110721,
+      "age_sec": 110877,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:53:53Z",
       "completed_by": null,
@@ -3160,7 +3160,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 111758,
+      "age_sec": 111913,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:36:37Z",
       "completed_by": null,
@@ -3172,7 +3172,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 111759,
+      "age_sec": 111914,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:36:36Z",
       "completed_by": null,
@@ -3184,7 +3184,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 112164,
+      "age_sec": 112320,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:29:50Z",
       "completed_by": null,
@@ -3196,7 +3196,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 112514,
+      "age_sec": 112669,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:24:01Z",
       "completed_by": null,
@@ -3208,7 +3208,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 112561,
+      "age_sec": 112717,
       "board_zh": "池优化",
       "completed_at": "2026-12-05T14:23:13Z",
       "completed_by": null,
@@ -3244,7 +3244,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T21:35:01Z"
+        "updated": "2026-12-06T21:40:16Z"
       },
       "tasks": {
         "done": 26,
@@ -3268,7 +3268,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T21:34:16Z"
+        "updated": "2026-12-06T21:39:27Z"
       },
       "tasks": {
         "done": 40,
@@ -3332,7 +3332,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-06T21:35:51Z"
+        "updated": "2026-12-06T21:41:16Z"
       },
       "tasks": {
         "done": 18,
@@ -3362,9 +3362,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-06T21:34:01Z"
+        "tasks_open": 1,
+        "tasks_total": 1,
+        "updated": "2026-12-06T21:39:54Z"
       },
       "tasks": {
         "done": 26,
@@ -3380,7 +3380,7 @@
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds degraded on pool 502 [est:30m] (plan: out/spac-029/plan.json, boss-approved at filing) | Boss filing 2026-12-06 from the pub.stale alarm (event 2026-12-06T20:20:00Z): both public legs of pub/vps-deals.json sit at generatedAt 2026-12-06T14:19:33Z (18 deals, content identical, last good intact). Two measured faults, evidence in supervisor-logs/deal-scan.log and migrate-glue/wp2/judge-vm.log: (1) deal_publish.py's GitHub PUT failed HTTP 409 (file at b449dbb..., publisher expected 511543d...) and the round was declared 'publish failed' with no SHA re-read/retry; (2) deal_judge's pool calls fail HTTP 502 'all pool entries failed; last upstream 404' (HTML 404 page), batches 1-4 of 6 failed, so rounds judge degraded/empty - the producer guard correctly refused to publish the empty 18:19 round over the last good (that guard is a feature, keep it). Slices per the filed plan: S1 SHA re-read + one retry on 409 in deal_publish.py; S2 identify the judge's env-named model and the 404ing pool entries, restore a working judge path; S3 one full end-to-end round, both legs' generatedAt advanced and identical, guard negative control intact. Zero-token pipeline: no model calls outside the existing judge path. | selftest:# Deal pipeline publish repair (executed-by cloud-script-migration failed 2026-12-06T21:07:18Z) (claimed-by spaces-data-seat-1-15124-ffb1d95a 2026-12-06T21:28:32Z)"
+            "title": "[code] [boss-accept] Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds degraded on pool 502 [est:30m] (plan: out/spac-029/plan.json, boss-approved at filing) | Boss filing 2026-12-06 from the pub.stale alarm (event 2026-12-06T20:20:00Z): both public legs of pub/vps-deals.json sit at generatedAt 2026-12-06T14:19:33Z (18 deals, content identical, last good intact). Two measured faults, evidence in supervisor-logs/deal-scan.log and migrate-glue/wp2/judge-vm.log: (1) deal_publish.py's GitHub PUT failed HTTP 409 (file at b449dbb..., publisher expected 511543d...) and the round was declared 'publish failed' with no SHA re-read/retry; (2) deal_judge's pool calls fail HTTP 502 'all pool entries failed; last upstream 404' (HTML 404 page), batches 1-4 of 6 failed, so rounds judge degraded/empty - the producer guard correctly refused to publish the empty 18:19 round over the last good (that guard is a feature, keep it). Slices per the filed plan: S1 SHA re-read + one retry on 409 in deal_publish.py; S2 identify the judge's env-named model and the 404ing pool entries, restore a working judge path; S3 one full end-to-end round, both legs' generatedAt advanced and identical, guard negative control intact. Zero-token pipeline: no model calls outside the existing judge path. | selftest:# Deal pipeline publish repair (executed-by cloud-script-migration failed 2026-12-06T21:07:18Z) (claimed-by spaces-data-seat-1-17073-b2388ee9 2026-12-06T21:39:28Z)"
           }
         ],
         "open": 3
