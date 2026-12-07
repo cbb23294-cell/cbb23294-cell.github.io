@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-07T05:36:41Z",
+  "generated_at": "2026-12-07T07:33:42Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -135,9 +135,51 @@
       "providerName": "额度变化 · DeepSeek：更新 Search 与 Fetch API 计费规则：模型调用触发的服务端搜索与网页抓取工具本身免收调用费，改为仅按 Token 计费，API 计费单位改为每 1,000 次成功请求 5 元",
       "changeText": "promotions：实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：搜… → 实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：S…",
       "changeDate": "Fri, 20 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-07-zhipu-glm",
+      "providerName": "智谱 GLM",
+      "changeText": "免费额度 20 次/天 → 10 次/天",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-zed",
+      "providerName": "Zed",
+      "changeText": "Personal 免费档不再含 2,000 次编辑预测",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-cohere",
+      "providerName": "Cohere",
+      "changeText": "新增 Audio Transcriptions、Embed (Images)、Parse 等接口限速",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-nebius",
+      "providerName": "Nebius",
+      "changeText": "更新 Promo Code 激活规则：≥$25 优惠码激活账单无需绑卡",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "MOSS-Live-1.0 实时交互模型已按语音通话和视频通话分档计费",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-anthropic",
+      "providerName": "Anthropic Claude",
+      "changeText": "网页免费版额度受每 5 小时与每周双重限制",
+      "changeDate": "2026-12-07"
+    },
+    {
+      "guid": "refresh-2026-12-07-aliyun-qwen",
+      "providerName": "通义千问 Qwen",
+      "changeText": "官方移除文本类累计超 7000 万 Token 描述，新增模型额度下架机制说明",
+      "changeDate": "2026-10-30"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 29,
   "no_change": false,
   "warnings": [
     "fetch: feed[4] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
@@ -196,8 +238,9 @@
     }
   },
   "pool": {
-    "ok": false,
-    "reason": "judge pool exhausted: /chat/completions (call 2): HTTP Error 502: Bad Gateway | /v1/chat/completions (call 2): HTTP Error 502: Bad Gateway | /chat/completions (call 3): HTTP Error 502: Bad Gateway | /v1/chat/completions (call 3): HTTP Error 502: Bad Gateway"
+    "ok": true,
+    "path": "/chat/completions",
+    "attempt": 1
   },
   "pages": [
     {
@@ -245,7 +288,7 @@
       "chars": 24
     }
   ],
-  "judged": false,
+  "judged": true,
   "maxAgeSec": 259200,
   "cronIntervalSec": 86400
 }
