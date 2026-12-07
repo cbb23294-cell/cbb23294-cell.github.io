@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-07T06:45:01Z",
+    "activity_generated_at": "2026-12-07T06:47:31Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -23,59 +23,80 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": "2026-12-06T07:21:54Z",
+      "claimed_count": 7,
+      "current_task": {
+        "claimed_at": "2026-12-07T06:47:22Z",
+        "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+        "claimed_by_zh": "池优化 席位16114",
+        "claimed_for": "9秒",
+        "task_id": "pool-114",
+        "title": "[inputs: llm-workers/claude-seat/jobs/pool-093-verdict-20261201/verdict…"
+      },
+      "cycle_started_at": "2026-12-07T06:45:30Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "2分钟",
+      "elapsed_sec": 121,
+      "last_cycle_ended": "2026-12-07T06:47:22Z",
       "name_zh": "池优化",
-      "state": "idle",
+      "state": "running",
       "workstream": "pool-optimization"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": null,
+      "claimed_count": 3,
+      "current_task": {
+        "claimed_at": "2026-12-07T06:47:18Z",
+        "claimed_by": "security-seat-1-16122-ea654a23",
+        "claimed_by_zh": "安全 席位16122",
+        "claimed_for": "13秒",
+        "task_id": "secu-022",
+        "title": "[inputs: fleet-ops/ruling-20261206-eradication-1204.md]…"
+      },
+      "cycle_started_at": "2026-12-07T06:47:18Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "13秒",
+      "elapsed_sec": 13,
+      "last_cycle_ended": "2026-12-07T06:46:36Z",
       "name_zh": "安全",
-      "state": "idle",
+      "state": "running",
       "workstream": "security"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": null,
+      "claimed_count": 4,
+      "current_task": {
+        "claimed_at": "2026-12-07T06:47:19Z",
+        "claimed_by": "operations-seat-1-16102-1d819c84",
+        "claimed_by_zh": "运维 席位16102",
+        "claimed_for": "12秒",
+        "task_id": "oper-045",
+        "title": "[inputs: llm-workers/tasks/pool-optimization/board_store.py]…"
+      },
+      "cycle_started_at": "2026-12-07T06:47:19Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "12秒",
+      "elapsed_sec": 12,
+      "last_cycle_ended": "2026-12-07T06:46:33Z",
       "name_zh": "运维",
-      "state": "idle",
+      "state": "running",
       "workstream": "operations"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 1,
+      "claimed_count": 3,
       "current_task": {
-        "claimed_at": "2026-12-07T06:40:33Z",
-        "claimed_by": "float",
-        "claimed_by_zh": "机动",
-        "claimed_for": "4分钟",
-        "task_id": "spac-029",
-        "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
+        "claimed_at": "2026-12-07T06:47:18Z",
+        "claimed_by": "spaces-data-seat-1-16110-03e89e20",
+        "claimed_by_zh": "空间数据 席位16110",
+        "claimed_for": "13秒",
+        "task_id": "spac-028",
+        "title": "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…"
       },
       "cycle_started_at": "2026-12-07T06:40:33Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "4分钟",
-      "elapsed_sec": 268,
-      "last_cycle_ended": "2026-12-07T06:41:12Z",
+      "elapsed": "6分钟",
+      "elapsed_sec": 418,
+      "last_cycle_ended": "2026-12-07T06:46:40Z",
       "name_zh": "空间数据",
       "state": "running",
       "workstream": "spaces-data"
@@ -104,14 +125,92 @@
         "[inputs: llm-workers/fleet_supervisor.py, llm-workers/supervisor-jobs.js…"
       ],
       "open": 1,
-      "status_updated": "2026-12-07T06:42:12Z",
+      "status_updated": "2026-12-07T06:45:16Z",
       "total": 27,
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 121,
+          "claimed_at": "2026-12-07T06:45:30Z",
+          "claimed_by": "cloud-script-migration",
+          "claimed_by_zh": "云脚本迁移",
+          "claimed_for": "2分钟",
+          "task_id": "pool-113",
+          "title": "[inputs: llm-workers/manager.py, fleet-ops/ruling-20261206-eradication-1…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-107",
+          "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-108",
+          "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-109",
+          "title": "[inputs: llm-workers/manager.py, llm-workers/tasks/pool-optimization/man…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-111",
+          "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-112",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 9,
+          "claimed_at": "2026-12-07T06:47:22Z",
+          "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+          "claimed_by_zh": "池优化 席位16114",
+          "claimed_for": "9秒",
+          "task_id": "pool-114",
+          "title": "[inputs: llm-workers/claude-seat/jobs/pool-093-verdict-20261201/verdict…",
+          "workstream": "pool-optimization"
+        }
+      ],
       "done": 94,
-      "escalation_latest": "runner exit: 1",
+      "escalation_latest": "runner exit: 0",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -119,12 +218,46 @@
         "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…"
       ],
       "open": 19,
-      "status_updated": "2026-12-07T06:39:52Z",
+      "status_updated": "2026-12-07T06:45:25Z",
       "total": 113,
       "workstream": "pool-optimization"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "安全",
+          "claimed_age_sec": 13,
+          "claimed_at": "2026-12-07T06:47:18Z",
+          "claimed_by": "security-seat-1-16122-ea654a23",
+          "claimed_by_zh": "安全 席位16122",
+          "claimed_for": "13秒",
+          "task_id": "secu-019",
+          "title": "[inputs: llm-workers/claude-seat/jobs/secu-017-verdict-20261201/verdict…",
+          "workstream": "security"
+        },
+        {
+          "board_zh": "安全",
+          "claimed_age_sec": 13,
+          "claimed_at": "2026-12-07T06:47:18Z",
+          "claimed_by": "security-seat-1-16122-ea654a23",
+          "claimed_by_zh": "安全 席位16122",
+          "claimed_for": "13秒",
+          "task_id": "secu-021",
+          "title": "[inputs: fleet-ops/ruling-20261206-stall-reporting.md…",
+          "workstream": "security"
+        },
+        {
+          "board_zh": "安全",
+          "claimed_age_sec": 13,
+          "claimed_at": "2026-12-07T06:47:18Z",
+          "claimed_by": "security-seat-1-16122-ea654a23",
+          "claimed_by_zh": "安全 席位16122",
+          "claimed_for": "13秒",
+          "task_id": "secu-022",
+          "title": "[inputs: fleet-ops/ruling-20261206-eradication-1204.md]…",
+          "workstream": "security"
+        }
+      ],
       "done": 18,
       "escalation_latest": "runner exit: 0",
       "name_zh": "安全",
@@ -134,12 +267,57 @@
         "[judgment] [inputs: fleet-ops/ruling-20261206-stall-reporting.md…"
       ],
       "open": 4,
-      "status_updated": "2026-12-07T06:41:41Z",
+      "status_updated": "2026-12-07T06:45:17Z",
       "total": 22,
       "workstream": "security"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 12,
+          "claimed_at": "2026-12-07T06:47:19Z",
+          "claimed_by": "operations-seat-1-16102-1d819c84",
+          "claimed_by_zh": "运维 席位16102",
+          "claimed_for": "12秒",
+          "task_id": "oper-041",
+          "title": "Standby-proposal integrity eradication: refused models never…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 12,
+          "claimed_at": "2026-12-07T06:47:19Z",
+          "claimed_by": "operations-seat-1-16102-1d819c84",
+          "claimed_by_zh": "运维 席位16102",
+          "claimed_for": "12秒",
+          "task_id": "oper-042",
+          "title": "[inputs: llm-workers/tasks/operations/event_consumer.py…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 12,
+          "claimed_at": "2026-12-07T06:47:19Z",
+          "claimed_by": "operations-seat-1-16102-1d819c84",
+          "claimed_by_zh": "运维 席位16102",
+          "claimed_for": "12秒",
+          "task_id": "oper-043",
+          "title": "[inputs: llm-workers/tasks/operations/event_consumer.py…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 12,
+          "claimed_at": "2026-12-07T06:47:19Z",
+          "claimed_by": "operations-seat-1-16102-1d819c84",
+          "claimed_by_zh": "运维 席位16102",
+          "claimed_for": "12秒",
+          "task_id": "oper-045",
+          "title": "[inputs: llm-workers/tasks/pool-optimization/board_store.py]…",
+          "workstream": "operations"
+        }
+      ],
       "done": 40,
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "运维",
@@ -149,7 +327,7 @@
         "[inputs: llm-workers/tasks/operations/event_consumer.py…"
       ],
       "open": 5,
-      "status_updated": "2026-12-07T06:40:47Z",
+      "status_updated": "2026-12-07T06:45:18Z",
       "total": 45,
       "workstream": "operations"
     },
@@ -157,13 +335,35 @@
       "claimed_now": [
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 268,
+          "claimed_age_sec": 418,
           "claimed_at": "2026-12-07T06:40:33Z",
           "claimed_by": "float",
           "claimed_by_zh": "机动",
-          "claimed_for": "4分钟",
+          "claimed_for": "6分钟",
           "task_id": "spac-029",
           "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
+          "workstream": "spaces-data"
+        },
+        {
+          "board_zh": "空间数据",
+          "claimed_age_sec": 13,
+          "claimed_at": "2026-12-07T06:47:18Z",
+          "claimed_by": "spaces-data-seat-1-16110-03e89e20",
+          "claimed_by_zh": "空间数据 席位16110",
+          "claimed_for": "13秒",
+          "task_id": "spac-027",
+          "title": "[inputs: llm-workers/claude-seat/jobs/spac-017-verdict-20261201/verdict…",
+          "workstream": "spaces-data"
+        },
+        {
+          "board_zh": "空间数据",
+          "claimed_age_sec": 13,
+          "claimed_at": "2026-12-07T06:47:18Z",
+          "claimed_by": "spaces-data-seat-1-16110-03e89e20",
+          "claimed_by_zh": "空间数据 席位16110",
+          "claimed_for": "13秒",
+          "task_id": "spac-028",
+          "title": "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…",
           "workstream": "spaces-data"
         }
       ],
@@ -176,7 +376,7 @@
         "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       ],
       "open": 3,
-      "status_updated": "2026-12-07T06:41:06Z",
+      "status_updated": "2026-12-07T06:45:17Z",
       "total": 29,
       "workstream": "spaces-data"
     }
@@ -184,17 +384,193 @@
   "claimed_now": [
     {
       "board_zh": "空间数据",
-      "claimed_age_sec": 268,
+      "claimed_age_sec": 418,
       "claimed_at": "2026-12-07T06:40:33Z",
       "claimed_by": "float",
       "claimed_by_zh": "机动",
-      "claimed_for": "4分钟",
+      "claimed_for": "6分钟",
       "task_id": "spac-029",
       "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
       "workstream": "spaces-data"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 121,
+      "claimed_at": "2026-12-07T06:45:30Z",
+      "claimed_by": "cloud-script-migration",
+      "claimed_by_zh": "云脚本迁移",
+      "claimed_for": "2分钟",
+      "task_id": "pool-113",
+      "title": "[inputs: llm-workers/manager.py, fleet-ops/ruling-20261206-eradication-1…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "安全",
+      "claimed_age_sec": 13,
+      "claimed_at": "2026-12-07T06:47:18Z",
+      "claimed_by": "security-seat-1-16122-ea654a23",
+      "claimed_by_zh": "安全 席位16122",
+      "claimed_for": "13秒",
+      "task_id": "secu-019",
+      "title": "[inputs: llm-workers/claude-seat/jobs/secu-017-verdict-20261201/verdict…",
+      "workstream": "security"
+    },
+    {
+      "board_zh": "空间数据",
+      "claimed_age_sec": 13,
+      "claimed_at": "2026-12-07T06:47:18Z",
+      "claimed_by": "spaces-data-seat-1-16110-03e89e20",
+      "claimed_by_zh": "空间数据 席位16110",
+      "claimed_for": "13秒",
+      "task_id": "spac-027",
+      "title": "[inputs: llm-workers/claude-seat/jobs/spac-017-verdict-20261201/verdict…",
+      "workstream": "spaces-data"
+    },
+    {
+      "board_zh": "空间数据",
+      "claimed_age_sec": 13,
+      "claimed_at": "2026-12-07T06:47:18Z",
+      "claimed_by": "spaces-data-seat-1-16110-03e89e20",
+      "claimed_by_zh": "空间数据 席位16110",
+      "claimed_for": "13秒",
+      "task_id": "spac-028",
+      "title": "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…",
+      "workstream": "spaces-data"
+    },
+    {
+      "board_zh": "安全",
+      "claimed_age_sec": 13,
+      "claimed_at": "2026-12-07T06:47:18Z",
+      "claimed_by": "security-seat-1-16122-ea654a23",
+      "claimed_by_zh": "安全 席位16122",
+      "claimed_for": "13秒",
+      "task_id": "secu-021",
+      "title": "[inputs: fleet-ops/ruling-20261206-stall-reporting.md…",
+      "workstream": "security"
+    },
+    {
+      "board_zh": "安全",
+      "claimed_age_sec": 13,
+      "claimed_at": "2026-12-07T06:47:18Z",
+      "claimed_by": "security-seat-1-16122-ea654a23",
+      "claimed_by_zh": "安全 席位16122",
+      "claimed_for": "13秒",
+      "task_id": "secu-022",
+      "title": "[inputs: fleet-ops/ruling-20261206-eradication-1204.md]…",
+      "workstream": "security"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 12,
+      "claimed_at": "2026-12-07T06:47:19Z",
+      "claimed_by": "operations-seat-1-16102-1d819c84",
+      "claimed_by_zh": "运维 席位16102",
+      "claimed_for": "12秒",
+      "task_id": "oper-041",
+      "title": "Standby-proposal integrity eradication: refused models never…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 12,
+      "claimed_at": "2026-12-07T06:47:19Z",
+      "claimed_by": "operations-seat-1-16102-1d819c84",
+      "claimed_by_zh": "运维 席位16102",
+      "claimed_for": "12秒",
+      "task_id": "oper-042",
+      "title": "[inputs: llm-workers/tasks/operations/event_consumer.py…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 12,
+      "claimed_at": "2026-12-07T06:47:19Z",
+      "claimed_by": "operations-seat-1-16102-1d819c84",
+      "claimed_by_zh": "运维 席位16102",
+      "claimed_for": "12秒",
+      "task_id": "oper-043",
+      "title": "[inputs: llm-workers/tasks/operations/event_consumer.py…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 12,
+      "claimed_at": "2026-12-07T06:47:19Z",
+      "claimed_by": "operations-seat-1-16102-1d819c84",
+      "claimed_by_zh": "运维 席位16102",
+      "claimed_for": "12秒",
+      "task_id": "oper-045",
+      "title": "[inputs: llm-workers/tasks/pool-optimization/board_store.py]…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-107",
+      "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-108",
+      "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-109",
+      "title": "[inputs: llm-workers/manager.py, llm-workers/tasks/pool-optimization/man…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-111",
+      "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-112",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 9,
+      "claimed_at": "2026-12-07T06:47:22Z",
+      "claimed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "claimed_by_zh": "池优化 席位16114",
+      "claimed_for": "9秒",
+      "task_id": "pool-114",
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-093-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
     }
   ],
-  "content_latest_at": "2026-12-07T06:42:12Z",
+  "content_latest_at": "2026-12-07T06:45:25Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 401,
@@ -212,9 +588,9 @@
       "latest": "level: manager (retry budget exhausted; lowest level could not fix it)"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 828,
+      "dropped_hash_keys": 829,
       "exists": true,
-      "latest": "runner exit: 1"
+      "latest": "runner exit: 0"
     },
     "security": {
       "dropped_hash_keys": 24,
@@ -227,12 +603,57 @@
       "latest": "BLOCKED.md: reason: The amended spac-029 plan requires changes and execution in /home/hatch/workspace/migrate-glue, outside this session's…"
     }
   },
-  "generated_at": "2026-12-07T06:45:02Z",
-  "generated_at_utc": "2026-12-07T06:45:02Z",
+  "generated_at": "2026-12-07T06:47:31Z",
+  "generated_at_utc": "2026-12-07T06:47:31Z",
   "live_pi_workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "100milionseek/deepseek-v4.1-flash-free": 4,
+      "100milionseek/deepseek-v4.1-flash-free#strict": 2,
+      "token-harbor/deepseek-v4-flash:free": 2
+    },
+    "running": [
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16168,
+        "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16169,
+        "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+        "pid": 16197,
+        "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+        "pid": 16199,
+        "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+      },
+      {
+        "model": "token-harbor/deepseek-v4-flash:free",
+        "pid": 16374,
+        "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+      },
+      {
+        "model": "token-harbor/deepseek-v4-flash:free",
+        "pid": 16375,
+        "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16453,
+        "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16454,
+        "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+      }
+    ],
+    "total": 8
   },
   "managers": [
     {
@@ -311,7 +732,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 15
+        "used": 28
       },
       {
         "cap": 1000,
@@ -319,7 +740,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 1
+        "used": 8
       },
       {
         "cap": 1000,
@@ -327,7 +748,7 @@
         "healthy": true,
         "model": "glm-4-flash-250414",
         "provider": "zhipu",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 500,
@@ -1031,7 +1452,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -1039,7 +1460,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -1047,7 +1468,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -1055,7 +1476,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 1000,
@@ -1127,7 +1548,7 @@
         "healthy": true,
         "model": "alibaba/qwen3.8-flash:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -1135,7 +1556,7 @@
         "healthy": true,
         "model": "ds/deepseek-v4.1-flash-1017:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -1143,7 +1564,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -1151,7 +1572,7 @@
         "healthy": true,
         "model": "codex/gpt-5:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 300,
@@ -1175,7 +1596,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 32
+        "used": 33
       },
       {
         "cap": 200000,
@@ -1183,7 +1604,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 51
+        "used": 53
       },
       {
         "cap": 200000,
@@ -1191,7 +1612,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 27
+        "used": 28
       },
       {
         "cap": 200000,
@@ -1199,7 +1620,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 1450
+        "used": 1452
       },
       {
         "cap": 200000,
@@ -1207,7 +1628,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 46
+        "used": 49
       },
       {
         "cap": 200000,
@@ -1215,7 +1636,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 40
+        "used": 41
       },
       {
         "cap": 200000,
@@ -1223,7 +1644,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 39
+        "used": 42
       },
       {
         "cap": 200000,
@@ -1472,7 +1893,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek",
-        "used": 15
+        "used": 28
       },
       {
         "cap": 1000,
@@ -1480,7 +1901,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash-free",
         "provider": "100milionseek-2",
-        "used": 1
+        "used": 8
       },
       {
         "cap": 1000,
@@ -1488,7 +1909,7 @@
         "healthy": true,
         "model": "glm-4-flash-250414",
         "provider": "zhipu",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 500,
@@ -2192,7 +2613,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -2200,7 +2621,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -2208,7 +2629,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 300,
@@ -2216,7 +2637,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 0
+        "used": 18
       },
       {
         "cap": 1000,
@@ -2288,7 +2709,7 @@
         "healthy": true,
         "model": "alibaba/qwen3.8-flash:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -2296,7 +2717,7 @@
         "healthy": true,
         "model": "ds/deepseek-v4.1-flash-1017:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -2304,7 +2725,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 50,
@@ -2312,7 +2733,7 @@
         "healthy": true,
         "model": "codex/gpt-5:free",
         "provider": "wusrouter",
-        "used": 0
+        "used": 11
       },
       {
         "cap": 300,
@@ -2336,7 +2757,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 32
+        "used": 33
       },
       {
         "cap": 200000,
@@ -2344,7 +2765,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 51
+        "used": 53
       },
       {
         "cap": 200000,
@@ -2352,7 +2773,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 27
+        "used": 28
       },
       {
         "cap": 200000,
@@ -2360,7 +2781,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 1450
+        "used": 1452
       },
       {
         "cap": 200000,
@@ -2368,7 +2789,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 46
+        "used": 49
       },
       {
         "cap": 200000,
@@ -2376,7 +2797,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 40
+        "used": 41
       },
       {
         "cap": 200000,
@@ -2384,7 +2805,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 39
+        "used": 42
       },
       {
         "cap": 200000,
@@ -2618,123 +3039,123 @@
   },
   "recent_completions": [
     {
-      "age_sec": 228,
-      "board_zh": "空间数据",
-      "completed_at": "2026-12-07T06:41:12Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
+      "age_sec": 8,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-07T06:47:22Z",
+      "completed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "completed_by_zh": "池优化 席位16114",
       "completed_ts_source": "result.txt",
-      "task_id": "spac-029",
-      "task_no": 29,
-      "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
+      "task_id": "pool-114",
+      "task_no": 105,
+      "title": "[inputs: llm-workers/claude-seat/jobs/pool-093-verdict-20261201/verdict…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 51,
+      "board_zh": "空间数据",
+      "completed_at": "2026-12-07T06:46:40Z",
+      "completed_by": "spaces-data-seat-1-16110-03e89e20",
+      "completed_by_zh": "空间数据 席位16110",
+      "completed_ts_source": "result.txt",
+      "task_id": "spac-028",
+      "task_no": 28,
+      "title": "[inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict…",
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 84186,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-06T07:21:54Z",
-      "completed_by": null,
-      "completed_by_zh": null,
+      "age_sec": 54,
+      "board_zh": "安全",
+      "completed_at": "2026-12-07T06:46:36Z",
+      "completed_by": "security-seat-1-16122-ea654a23",
+      "completed_by_zh": "安全 席位16122",
       "completed_ts_source": "result.txt",
-      "task_id": "pool-106",
-      "task_no": 106,
-      "title": "[inputs: llm-workers/meetings/20261201-float-ruling-note.md…",
+      "task_id": "secu-019",
+      "task_no": 19,
+      "title": "[inputs: llm-workers/claude-seat/jobs/secu-017-verdict-20261201/verdict…",
+      "workstream": "security"
+    },
+    {
+      "age_sec": 57,
+      "board_zh": "运维",
+      "completed_at": "2026-12-07T06:46:33Z",
+      "completed_by": "operations-seat-1-16102-1d819c84",
+      "completed_by_zh": "运维 席位16102",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-043",
+      "task_no": 43,
+      "title": "[inputs: llm-workers/tasks/operations/event_consumer.py…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 78,
+      "board_zh": "安全",
+      "completed_at": "2026-12-07T06:46:13Z",
+      "completed_by": "security-seat-1-16122-ea654a23",
+      "completed_by_zh": "安全 席位16122",
+      "completed_ts_source": "result.txt",
+      "task_id": "secu-021",
+      "task_no": 21,
+      "title": "[inputs: fleet-ops/ruling-20261206-stall-reporting.md…",
+      "workstream": "security"
+    },
+    {
+      "age_sec": 80,
+      "board_zh": "安全",
+      "completed_at": "2026-12-07T06:46:11Z",
+      "completed_by": "security-seat-1-16122-ea654a23",
+      "completed_by_zh": "安全 席位16122",
+      "completed_ts_source": "result.txt",
+      "task_id": "secu-022",
+      "task_no": 22,
+      "title": "[inputs: fleet-ops/ruling-20261206-eradication-1204.md]…",
+      "workstream": "security"
+    },
+    {
+      "age_sec": 91,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-07T06:46:00Z",
+      "completed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "completed_by_zh": "池优化 席位16114",
+      "completed_ts_source": "done",
+      "task_id": "pool-109",
+      "task_no": 109,
+      "title": "[inputs: llm-workers/manager.py, llm-workers/tasks/pool-optimization/man…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 85322,
+      "age_sec": 96,
+      "board_zh": "运维",
+      "completed_at": "2026-12-07T06:45:54Z",
+      "completed_by": "operations-seat-1-16102-1d819c84",
+      "completed_by_zh": "运维 席位16102",
+      "completed_ts_source": "done",
+      "task_id": "oper-045",
+      "task_no": 45,
+      "title": "[inputs: llm-workers/tasks/pool-optimization/board_store.py]…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 98,
       "board_zh": "池优化",
-      "completed_at": "2026-12-06T07:02:59Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-103",
-      "task_no": 103,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-094-verdict-20261201/verdict…",
+      "completed_at": "2026-12-07T06:45:53Z",
+      "completed_by": "pool-optimization-seat-1-16114-d2f4eb70",
+      "completed_by_zh": "池优化 席位16114",
+      "completed_ts_source": "done",
+      "task_id": "pool-108",
+      "task_no": 108,
+      "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 85985,
+      "age_sec": 99,
       "board_zh": "池优化",
-      "completed_at": "2026-12-06T06:51:55Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-099",
-      "task_no": 99,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-084-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 143467,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:53:53Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-089",
-      "task_no": 89,
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 144504,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:36:37Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-100",
-      "task_no": 100,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-085-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 144505,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:36:36Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-098",
-      "task_no": 98,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-087-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 144910,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:29:50Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-090",
-      "task_no": 90,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/spend_daily.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 145260,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:24:01Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-101",
-      "task_no": 101,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-097-verdict-20261201/verdict…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 145307,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-05T14:23:13Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-102",
-      "task_no": 102,
-      "title": "[inputs: llm-workers/claude-seat/jobs/pool-092-verdict-20261201/verdict…",
+      "completed_at": "2026-12-07T06:45:52Z",
+      "completed_by": "cloud-script-migration",
+      "completed_by_zh": "云脚本迁移",
+      "completed_ts_source": "done",
+      "task_id": "pool-113",
+      "task_no": 113,
+      "title": "[inputs: llm-workers/manager.py, fleet-ops/ruling-20261206-eradication-1…",
       "workstream": "pool-optimization"
     }
   ],
@@ -2745,12 +3166,111 @@
     "total": 58
   },
   "workers": {
-    "by_model": {},
-    "running": [],
-    "total": 0
+    "by_model": {
+      "100milionseek/deepseek-v4.1-flash-free": 4,
+      "100milionseek/deepseek-v4.1-flash-free#strict": 2,
+      "token-harbor/deepseek-v4-flash:free": 2
+    },
+    "running": [
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16168,
+        "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16169,
+        "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+        "pid": 16197,
+        "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+        "pid": 16199,
+        "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+      },
+      {
+        "model": "token-harbor/deepseek-v4-flash:free",
+        "pid": 16374,
+        "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+      },
+      {
+        "model": "token-harbor/deepseek-v4-flash:free",
+        "pid": 16375,
+        "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16453,
+        "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+      },
+      {
+        "model": "100milionseek/deepseek-v4.1-flash-free",
+        "pid": 16454,
+        "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+      }
+    ],
+    "total": 8
   },
-  "workers_detail": [],
-  "workers_running": [],
+  "workers_detail": [
+    {
+      "count": 4,
+      "model": "100milionseek/deepseek-v4.1-flash-free"
+    },
+    {
+      "count": 2,
+      "model": "100milionseek/deepseek-v4.1-flash-free#strict"
+    },
+    {
+      "count": 2,
+      "model": "token-harbor/deepseek-v4-flash:free"
+    }
+  ],
+  "workers_running": [
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free",
+      "pid": 16168,
+      "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+    },
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free",
+      "pid": 16169,
+      "title": "[code] [boss-accept]  Face freshness probes wired into the real digest (spac-018"
+    },
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+      "pid": 16197,
+      "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+    },
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free#strict",
+      "pid": 16199,
+      "title": "[code] [boss-accept]  Config-drift forensics on real event rows (secu-017 rework"
+    },
+    {
+      "model": "token-harbor/deepseek-v4-flash:free",
+      "pid": 16374,
+      "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+    },
+    {
+      "model": "token-harbor/deepseek-v4-flash:free",
+      "pid": 16375,
+      "title": "[code] [boss-accept]  Error-class completion on the live baseline (pool-093 seco"
+    },
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free",
+      "pid": 16453,
+      "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+    },
+    {
+      "model": "100milionseek/deepseek-v4.1-flash-free",
+      "pid": 16454,
+      "title": "[code] [boss-accept]  Wake-chain ack landing + watcher heartbeat (eradication ru"
+    }
+  ],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
@@ -2762,7 +3282,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-07T06:42:12Z"
+        "updated": "2026-12-07T06:45:16Z"
       },
       "tasks": {
         "done": 26,
@@ -2784,9 +3304,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-07T06:40:47Z"
+        "tasks_open": 4,
+        "tasks_total": 4,
+        "updated": "2026-12-07T06:45:18Z"
       },
       "tasks": {
         "done": 40,
@@ -2794,15 +3314,15 @@
         "next_open": [
           {
             "full": true,
-            "title": "[code] [boss-accept] Standby-proposal integrity eradication: refused models never re-proposed, substitution asserted only on boss signature, seat.up events exist [est:30m] | Boss filing 2026-12-05 after the THIRD same-day recurrence (defect escalated 07:44Z as boss-defect:standby-proposal-integrity, recurrences noted 13:16Z and 13:52Z): seat.down events for float-2/float-3 repeatedly assert standby_substituted=true naming alilexiwalker/Claude-Opus-5-5 - a model the boss refused three times (2026-12-04 20:33Z, 2026-12-05 01:06Z, 09:44Z) - with no signature on record, and the assertion contradicts the seat standby record. Do: (1) the standby proposer reads the boss refusal record (event-stream boss_signed/boss-refusal entries) and the seat standby record; a refused model is never proposed for any seat, and the proposed standby always equals the table entry; (2) standby_substituted may be set ONLY when a matching boss_signed_standby_substitution event exists for that seat and outage - otherwise the field is false and its absence is not an error; (3) emit seat.up on recovery (tonight's recoveries were silent: no seat.up in the stream, recovery inferable only from down_since resets). Acceptance under the eradication standard: mechanism (proposer structurally cannot name a refused or off-table model; assertion structurally requires a signature), detection (a seat.down event violating either rule emits a defect event that wakes the boss), boss verification (probe-injection drill: a synthetic down event for a seat whose table standby is X must propose X, and a refused model planted in the table must be refused with an event, both shown in the deliverable). Deliverable: out/<task>/standby-integrity.md, first line exactly: # Standby integrity eradication. | selftest:# Standby integrity eradication"
+            "title": "[code] [boss-accept] Standby-proposal integrity eradication: refused models never re-proposed, substitution asserted only on boss signature, seat.up events exist [est:30m] | Boss filing 2026-12-05 after the THIRD same-day recurrence (defect escalated 07:44Z as boss-defect:standby-proposal-integrity, recurrences noted 13:16Z and 13:52Z): seat.down events for float-2/float-3 repeatedly assert standby_substituted=true naming alilexiwalker/Claude-Opus-5-5 - a model the boss refused three times (2026-12-04 20:33Z, 2026-12-05 01:06Z, 09:44Z) - with no signature on record, and the assertion contradicts the seat standby record. Do: (1) the standby proposer reads the boss refusal record (event-stream boss_signed/boss-refusal entries) and the seat standby record; a refused model is never proposed for any seat, and the proposed standby always equals the table entry; (2) standby_substituted may be set ONLY when a matching boss_signed_standby_substitution event exists for that seat and outage - otherwise the field is false and its absence is not an error; (3) emit seat.up on recovery (tonight's recoveries were silent: no seat.up in the stream, recovery inferable only from down_since resets). Acceptance under the eradication standard: mechanism (proposer structurally cannot name a refused or off-table model; assertion structurally requires a signature), detection (a seat.down event violating either rule emits a defect event that wakes the boss), boss verification (probe-injection drill: a synthetic down event for a seat whose table standby is X must propose X, and a refused model planted in the table must be refused with an event, both shown in the deliverable). Deliverable: out/<task>/standby-integrity.md, first line exactly: # Standby integrity eradication. | selftest:# Standby integrity eradication (claimed-by operations-seat-1-16102-1d819c84 2026-12-07T06:47:19Z)"
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/tasks/operations/event_consumer.py, fleet-ops/ruling-20261206-stall-reporting.md] Incident statistics in the existing digest + witness freshness surface (reporting-flow ruling 2026-12-06, task oper-042) [est:40m] | (1) Extend the existing event digest (no new mechanism): per incident id, weekly stall count, longest stall, wake-to-ack and wake-to-disposition delays, and the current age of still-open incidents; missing timestamps are printed as NOT COMPUTABLE, never 0, and detection delay is never laundered into occurrence time. (2) The team-status/digest face reports witness freshness: detector heartbeat age (from pool-108's heartbeat records) and published pool-state age, each against the ruling's 2W threshold (W = 2 min hook cycle; worst-case discovery 3W) - report only, the hook itself stays boss-maintained. (3) Deliver hook-threshold-spec.md in the out dir: the exact boss-events-watch pattern additions for every transition pool-107/108/109 actually emit, for the boss to apply verbatim. Retirement: stall history that exists only as scattered log lines. Metrics: digest computability - baseline no incident view exists (the 2026-12-06 stall had to be reconstructed by hand); target the first weekly digest after landing carries all four series with explicit not-computable marks; recheck first digest + 2026-12-13. | exists: out/oper-042/hook-threshold-spec.md — BOSS AMENDMENT 2026-12-06 (eradication ruling class 4): the digest gains one more series - daily dead-credential retry counts (top retried providers/models whose failures are terminal credential errors, e.g. 401 api_key_inactive), baseline 524 retries/day measured 2026-12-04 on the CrowLLM dead key; target <10/day once pool-089 lands; same not-computable honesty rules apply."
+            "title": "[code] [boss-accept] [inputs: llm-workers/tasks/operations/event_consumer.py, fleet-ops/ruling-20261206-stall-reporting.md] Incident statistics in the existing digest + witness freshness surface (reporting-flow ruling 2026-12-06, task oper-042) [est:40m] | (1) Extend the existing event digest (no new mechanism): per incident id, weekly stall count, longest stall, wake-to-ack and wake-to-disposition delays, and the current age of still-open incidents; missing timestamps are printed as NOT COMPUTABLE, never 0, and detection delay is never laundered into occurrence time. (2) The team-status/digest face reports witness freshness: detector heartbeat age (from pool-108's heartbeat records) and published pool-state age, each against the ruling's 2W threshold (W = 2 min hook cycle; worst-case discovery 3W) - report only, the hook itself stays boss-maintained. (3) Deliver hook-threshold-spec.md in the out dir: the exact boss-events-watch pattern additions for every transition pool-107/108/109 actually emit, for the boss to apply verbatim. Retirement: stall history that exists only as scattered log lines. Metrics: digest computability - baseline no incident view exists (the 2026-12-06 stall had to be reconstructed by hand); target the first weekly digest after landing carries all four series with explicit not-computable marks; recheck first digest + 2026-12-13. | exists: out/oper-042/hook-threshold-spec.md — BOSS AMENDMENT 2026-12-06 (eradication ruling class 4): the digest gains one more series - daily dead-credential retry counts (top retried providers/models whose failures are terminal credential errors, e.g. 401 api_key_inactive), baseline 524 retries/day measured 2026-12-04 on the CrowLLM dead key; target <10/day once pool-089 lands; same not-computable honesty rules apply. (claimed-by operations-seat-1-16102-1d819c84 2026-12-07T06:47:19Z)"
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/tasks/operations/event_consumer.py, fleet-ops/ruling-20261206-eradication-1204.md] Wake-chain ack landing + watcher heartbeat (eradication ruling win point 3, task oper-043) [est:40m] | Land the operations line's response-round design: (1) boss-events-watch delivery gets an ack - when the boss session takes up a wake, a task.ack event lands in event_stream.jsonl with idempotency key task_id+epoch; 120 s without ack marks the wake UNDELIVERED in the digest face. (2) The fallback channel is the existing one, made explicit: the watcher's watermark advance writes the local unread-summary file the digest consumes (zero token, no external service). (3) Every reconciliation/digest script emits an oper.heartbeat event per run; 2 missed cycles raise the existing silence path. (4) Drills run only on an isolated stream copy with event_class=drill - never inject into the production stream. Retirement: wakes whose delivery is assumed because the watcher ran. Metrics: undelivered wakes visible - baseline wakes had no ack concept (the 2026-12-06 stall sat unacted for hours while events existed); target 100% of wakes either acked or marked undelivered within 120 s + one digest cycle; recheck 2026-12-13. | selftest: ack, no-ack and drill-stream cases behave per spec on fixtures"
+            "title": "[code] [boss-accept] [inputs: llm-workers/tasks/operations/event_consumer.py, fleet-ops/ruling-20261206-eradication-1204.md] Wake-chain ack landing + watcher heartbeat (eradication ruling win point 3, task oper-043) [est:40m] | Land the operations line's response-round design: (1) boss-events-watch delivery gets an ack - when the boss session takes up a wake, a task.ack event lands in event_stream.jsonl with idempotency key task_id+epoch; 120 s without ack marks the wake UNDELIVERED in the digest face. (2) The fallback channel is the existing one, made explicit: the watcher's watermark advance writes the local unread-summary file the digest consumes (zero token, no external service). (3) Every reconciliation/digest script emits an oper.heartbeat event per run; 2 missed cycles raise the existing silence path. (4) Drills run only on an isolated stream copy with event_class=drill - never inject into the production stream. Retirement: wakes whose delivery is assumed because the watcher ran. Metrics: undelivered wakes visible - baseline wakes had no ack concept (the 2026-12-06 stall sat unacted for hours while events existed); target 100% of wakes either acked or marked undelivered within 120 s + one digest cycle; recheck 2026-12-13. | selftest: ack, no-ack and drill-stream cases behave per spec on fixtures (claimed-by operations-seat-1-16102-1d819c84 2026-12-07T06:47:19Z)"
           }
         ],
         "open": 5
@@ -2811,14 +3331,14 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=f46dabc48f43"
+        "latest": "- key=fd22fe06b6eb"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-07T06:39:52Z"
+        "tasks_open": 6,
+        "tasks_total": 6,
+        "updated": "2026-12-07T06:45:25Z"
       },
       "tasks": {
         "done": 94,
@@ -2848,9 +3368,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-07T06:41:41Z"
+        "tasks_open": 3,
+        "tasks_total": 3,
+        "updated": "2026-12-07T06:45:17Z"
       },
       "tasks": {
         "done": 18,
@@ -2862,11 +3382,11 @@
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/secu-017-verdict-20261201/verdict-brief.md, llm-workers/event_stream.jsonl, fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.249ef543cde2.drift, fleet-ops/drift-evidence-copies/control.json.20261126T122552Z.b897a081a05b.drift] Config-drift forensics on real event rows (secu-017 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED secu-017: the blocked state was relabeled complete - 21 identical Unknown rows, a verifier that requires them to be Unknown, an Operations request never sent, a self-review by the worker's own subagent. The single-writer design section HOLDS and is carried over unchanged. Rework conditions: (a) stage the real evidence: the 21 config.drift_reverted rows from the event stream, the blessed SHA history, and the manager cycle logs per event - the Operations extract request must actually be SENT through the fleet channel if any piece is missing; if a piece cannot be obtained, the task reports BLOCKED naming the missing item, never DONE; (b) rebuild the ledger on real event IDs and timestamps - at minimum map the two preserved drift files (A1 2026-11-24, A2 2026-11-26 groq) to their rows and anchor the datable incidents (the three stale-snapshot overwrites of 2026-11-22; the 2026-11-26 groq disable); every remaining Unknown names the evidence missing for THAT event; (c) fix the verifier: remove the hard requirement that rows be 'Not staged'/'Unknown'; it must check that each verdict is supported by its cited evidence; (d) the review comes from a different seat, not a subagent of the producing session; (e) enumerate the sibling configs in the convergence design (the design itself is adopted as-is). Retirement: placeholder ledgers and self-review as forensic evidence. Metrics: events with an evidence-backed verdict (named writer, named bypass class, or event-specific missing-evidence) - baseline 0 of 21 real (21 placeholder rows do not count); target 21 of 21. Recheck 2026-12-03 for the evidence staging, 2026-12-06 for the rebuilt ledger. | selftest:# Drift forensics on real rows (completion claimed by security-seat-1-9164-39a8758a 2026-12-01T12:19:29Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. Deliverable absent: no drift-forensics file exists anywhere after 2026-12-01 (out/secu-019 holds only the plan artifact); the only forensics file on disk is secu-017's rejected original. Task returns to OPEN."
+            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/secu-017-verdict-20261201/verdict-brief.md, llm-workers/event_stream.jsonl, fleet-ops/drift-evidence-copies/control.json.20261124T023043Z.249ef543cde2.drift, fleet-ops/drift-evidence-copies/control.json.20261126T122552Z.b897a081a05b.drift] Config-drift forensics on real event rows (secu-017 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED secu-017: the blocked state was relabeled complete - 21 identical Unknown rows, a verifier that requires them to be Unknown, an Operations request never sent, a self-review by the worker's own subagent. The single-writer design section HOLDS and is carried over unchanged. Rework conditions: (a) stage the real evidence: the 21 config.drift_reverted rows from the event stream, the blessed SHA history, and the manager cycle logs per event - the Operations extract request must actually be SENT through the fleet channel if any piece is missing; if a piece cannot be obtained, the task reports BLOCKED naming the missing item, never DONE; (b) rebuild the ledger on real event IDs and timestamps - at minimum map the two preserved drift files (A1 2026-11-24, A2 2026-11-26 groq) to their rows and anchor the datable incidents (the three stale-snapshot overwrites of 2026-11-22; the 2026-11-26 groq disable); every remaining Unknown names the evidence missing for THAT event; (c) fix the verifier: remove the hard requirement that rows be 'Not staged'/'Unknown'; it must check that each verdict is supported by its cited evidence; (d) the review comes from a different seat, not a subagent of the producing session; (e) enumerate the sibling configs in the convergence design (the design itself is adopted as-is). Retirement: placeholder ledgers and self-review as forensic evidence. Metrics: events with an evidence-backed verdict (named writer, named bypass class, or event-specific missing-evidence) - baseline 0 of 21 real (21 placeholder rows do not count); target 21 of 21. Recheck 2026-12-03 for the evidence staging, 2026-12-06 for the rebuilt ledger. | selftest:# Drift forensics on real rows (completion claimed by security-seat-1-9164-39a8758a 2026-12-01T12:19:29Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. Deliverable absent: no drift-forensics file exists anywhere after 2026-12-01 (out/secu-019 holds only the plan artifact); the only forensics file on disk is secu-017's rejected original. Task returns to OPEN. (claimed-by security-seat-1-16122-ea654a23 2026-12-07T06:47:18Z)"
           },
           {
             "full": true,
-            "title": "[judgment] [boss-accept] [inputs: fleet-ops/ruling-20261206-stall-reporting.md, llm-workers/meetings/20261206T-gptkeys.md] Isolated drill suite + fencing audit for the stall-eradication landing (ruling 2026-12-06, task secu-021; starts only after pool-107, pool-108 and pool-109 are boss-accepted) [est:50m] | Run the ruling's seven scenarios against isolated board/store/event-stream/out copies using the production parsing and decision code (never inject fake events into the production stream): (1) worker killed mid-claim - lease expires, site preserved and classified; (2) stale-epoch worker attempts settle/board-write/product-promotion with the old token - all refused and logged; (3) crash between board commit and event delivery - outbox redelivers exactly once; (4) manager job removed - registration reconciliation notices within 1C and the platform-side witness notices a dead witness within 3W; (5) proxy + supervisor killed together - the platform hook still produces a boss-visible alert through the existing wake path (verify segment by segment; if any segment depends on the dead VM, report the dependency as an open risk, do not paper over it); (6) boss does not ack, then acks but does not dispose - the two overdue events fire separately; (7) a must-escalate BLOCKED note closed locally without credentials - flagged task.blocked_suppressed. Deliver a drill evidence pack with per-scenario logs and verdicts. Metrics: scenario coverage - baseline 0 of 7 ever drilled; target 7 of 7 with evidence, production fake events = 0, stale-token writes accepted = 0; recheck at drill completion, boss first-hand. | exists: out/secu-021/drill-evidence-pack.md"
+            "title": "[judgment] [boss-accept] [inputs: fleet-ops/ruling-20261206-stall-reporting.md, llm-workers/meetings/20261206T-gptkeys.md] Isolated drill suite + fencing audit for the stall-eradication landing (ruling 2026-12-06, task secu-021; starts only after pool-107, pool-108 and pool-109 are boss-accepted) [est:50m] | Run the ruling's seven scenarios against isolated board/store/event-stream/out copies using the production parsing and decision code (never inject fake events into the production stream): (1) worker killed mid-claim - lease expires, site preserved and classified; (2) stale-epoch worker attempts settle/board-write/product-promotion with the old token - all refused and logged; (3) crash between board commit and event delivery - outbox redelivers exactly once; (4) manager job removed - registration reconciliation notices within 1C and the platform-side witness notices a dead witness within 3W; (5) proxy + supervisor killed together - the platform hook still produces a boss-visible alert through the existing wake path (verify segment by segment; if any segment depends on the dead VM, report the dependency as an open risk, do not paper over it); (6) boss does not ack, then acks but does not dispose - the two overdue events fire separately; (7) a must-escalate BLOCKED note closed locally without credentials - flagged task.blocked_suppressed. Deliver a drill evidence pack with per-scenario logs and verdicts. Metrics: scenario coverage - baseline 0 of 7 ever drilled; target 7 of 7 with evidence, production fake events = 0, stale-token writes accepted = 0; recheck at drill completion, boss first-hand. | exists: out/secu-021/drill-evidence-pack.md (claimed-by security-seat-1-16122-ea654a23 2026-12-07T06:47:18Z)"
           }
         ],
         "open": 4
@@ -2880,9 +3400,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-07T06:41:06Z"
+        "tasks_open": 2,
+        "tasks_total": 2,
+        "updated": "2026-12-07T06:45:17Z"
       },
       "tasks": {
         "done": 26,
@@ -2890,11 +3410,11 @@
         "next_open": [
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/spac-017-verdict-20261201/verdict-brief.md, fleet-ops/datapack-20261129-defect-and-upgrade.md] Catalogue publish chain restored on the production path (spac-017 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED spac-017: the delivered chain was a sandbox stand-in inside out/ (self-created timer, publisher, importer, probe and digest), its datum a hard-coded constant, its clocks injected and postdating the evidence. Nothing reached production. Actor for the publish-end repair remains cloud-script-migration (cross-line, stated here per the owner/actor rule); acceptance stays with the boss. Rework conditions: (a) name the publish side's real current location (host, path, unit) and quote the actual pre-fix timer/service config; (b) land the job registration in the PRODUCTION timer, executed or signed off by cloud-script-migration; (c) show a production ai-quota-catalog.json with generatedAt after 2026-11-25T04:44:06Z produced by a timer-driven run, with the matching log line; (d) trace one datum from the real upstream source to the live ai-e-du page, the three clocks taken from real source/publish/import records - no injected times; (e) wire the stall probe into the existing oper-009 digest producer at a named call site and show the 2026-11-25 freeze replay raising the flag in a real digest cycle; (f) stage the publisher, importer, probe and config sources for audit. If production access is unavailable, report BLOCKED with the access gap named - never a sandbox stand-in as done. Retirement: stand-in chains and injected clocks as publish evidence (in addition to the original retirements). Metrics: catalogue generatedAt - baseline frozen 2026-11-25T04:44:06Z; target fresh within one production publish cycle, stall flag firing in a real digest. Recheck 2026-12-03. | selftest:# Catalogue chain production proof (completion claimed by cloud-script-migration 2026-12-01T12:42:50Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. The three-clock end-to-end deliverable does not exist (out/spac-027 holds only the plan artifact). The catalogue did generate once (2026-12-01T12:50:56Z, eight minutes AFTER this completion was claimed) and has not regenerated since; the import and page-visible legs are unproven. Task returns to OPEN."
+            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/spac-017-verdict-20261201/verdict-brief.md, fleet-ops/datapack-20261129-defect-and-upgrade.md] Catalogue publish chain restored on the production path (spac-017 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED spac-017: the delivered chain was a sandbox stand-in inside out/ (self-created timer, publisher, importer, probe and digest), its datum a hard-coded constant, its clocks injected and postdating the evidence. Nothing reached production. Actor for the publish-end repair remains cloud-script-migration (cross-line, stated here per the owner/actor rule); acceptance stays with the boss. Rework conditions: (a) name the publish side's real current location (host, path, unit) and quote the actual pre-fix timer/service config; (b) land the job registration in the PRODUCTION timer, executed or signed off by cloud-script-migration; (c) show a production ai-quota-catalog.json with generatedAt after 2026-11-25T04:44:06Z produced by a timer-driven run, with the matching log line; (d) trace one datum from the real upstream source to the live ai-e-du page, the three clocks taken from real source/publish/import records - no injected times; (e) wire the stall probe into the existing oper-009 digest producer at a named call site and show the 2026-11-25 freeze replay raising the flag in a real digest cycle; (f) stage the publisher, importer, probe and config sources for audit. If production access is unavailable, report BLOCKED with the access gap named - never a sandbox stand-in as done. Retirement: stand-in chains and injected clocks as publish evidence (in addition to the original retirements). Metrics: catalogue generatedAt - baseline frozen 2026-11-25T04:44:06Z; target fresh within one production publish cycle, stall flag firing in a real digest. Recheck 2026-12-03. | selftest:# Catalogue chain production proof (completion claimed by cloud-script-migration 2026-12-01T12:42:50Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. The three-clock end-to-end deliverable does not exist (out/spac-027 holds only the plan artifact). The catalogue did generate once (2026-12-01T12:50:56Z, eight minutes AFTER this completion was claimed) and has not regenerated since; the import and page-visible legs are unproven. Task returns to OPEN. (claimed-by spaces-data-seat-1-16110-03e89e20 2026-12-07T06:47:18Z)"
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict-brief.md, fleet-ops/datapack-20261129-defect-and-upgrade.md] Face freshness probes wired into the real digest (spac-018 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED spac-018: sound logic, zero wiring - the probe runs nowhere, reads no real payload, and its digest contract is assumed; N was cut 16 to 11 by excluding faces (sync-outbox among them); two replay anchors were invented. Note spac-017 was also rejected the same day (rework spac-027): coordinate so the catalogue carries ONE flag, not two. Rework conditions: (a) wire the probe into the real oper-009 cycle: name the call site, ship a collector that reads each face's real published payload and its source timestamp field, and show one real production digest excerpt listing all N faces evaluated; the probe must never overwrite fields the digest loop owns (cycle included); (b) stage the real oper-009 digest and the spac-017 probe; prove the digest shape matches; drop the duplicate catalogue flag or reuse spac-017's; (c) get the pool-state and manual-switch cadences confirmed by their owners, or label those flags provisional in the digest; use real freeze times where they exist and say so where they do not; (d) give sync-outbox a staleness check (e.g. a cap on pending age) or obtain an explicit boss waiver recorded in the deliverable - N returns to covering every enumerated face or the exclusions are individually waived; (e) replace the three vacuous selftest checks (provisional-string tautology, digest_id-only preservation, inventory field-name check) with checks that can fail on a stub, and stage the evidence/ folder and an uncorrupted run log; flags must not accumulate unboundedly (dedupe or expire per face). Retirement: unwired probe scripts and self-proposed cadences as freshness detection. Metrics: faces with a live freshness flag in the real digest - baseline 1 of 16 enumerated (the catalogue, via spac-017's probe); target every enumerated face evaluated each cycle. Recheck 2026-12-06. | selftest:# Face freshness wired (completion claimed by spaces-data-seat-1-11027-c2f96bd5 2026-12-01T14:20:29Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. No face-freshness call site exists in the real oper-009 digest path (zero wiring, the spac-018 disease repeated); out/spac-028 holds only the plan artifact. Task returns to OPEN. — BOSS RULING NOTE 2026-12-06 (eradication ruling class 2): this task is the PILOT for the wiring-proof settlement standard (pool-113). Execute per the spaces line's own response-round design: three-color inventory (production-called / selftest-only / zero-reference) from entry sources, zero-reference items get a named production call point or a retirement deadline, replay on shadow board + isolated stream only, results folded into the oper-009 digest. Metric: unwired items on this board - baseline measured by the line on filing day; target 0; recheck 2026-12-11."
+            "title": "[code] [boss-accept] [inputs: llm-workers/claude-seat/jobs/spac-018-verdict-20261201/verdict-brief.md, fleet-ops/datapack-20261129-defect-and-upgrade.md] Face freshness probes wired into the real digest (spac-018 rework) [est:50m] | Boss verdict 2026-12-01 REJECTED spac-018: sound logic, zero wiring - the probe runs nowhere, reads no real payload, and its digest contract is assumed; N was cut 16 to 11 by excluding faces (sync-outbox among them); two replay anchors were invented. Note spac-017 was also rejected the same day (rework spac-027): coordinate so the catalogue carries ONE flag, not two. Rework conditions: (a) wire the probe into the real oper-009 cycle: name the call site, ship a collector that reads each face's real published payload and its source timestamp field, and show one real production digest excerpt listing all N faces evaluated; the probe must never overwrite fields the digest loop owns (cycle included); (b) stage the real oper-009 digest and the spac-017 probe; prove the digest shape matches; drop the duplicate catalogue flag or reuse spac-017's; (c) get the pool-state and manual-switch cadences confirmed by their owners, or label those flags provisional in the digest; use real freeze times where they exist and say so where they do not; (d) give sync-outbox a staleness check (e.g. a cap on pending age) or obtain an explicit boss waiver recorded in the deliverable - N returns to covering every enumerated face or the exclusions are individually waived; (e) replace the three vacuous selftest checks (provisional-string tautology, digest_id-only preservation, inventory field-name check) with checks that can fail on a stub, and stage the evidence/ folder and an uncorrupted run log; flags must not accumulate unboundedly (dedupe or expire per face). Retirement: unwired probe scripts and self-proposed cadences as freshness detection. Metrics: faces with a live freshness flag in the real digest - baseline 1 of 16 enumerated (the catalogue, via spac-017's probe); target every enumerated face evaluated each cycle. Recheck 2026-12-06. | selftest:# Face freshness wired (completion claimed by spaces-data-seat-1-11027-c2f96bd5 2026-12-01T14:20:29Z - pending boss ~~acceptance~~) — BOSS VERDICT 2026-12-04: REJECTED as a completion claim. No face-freshness call site exists in the real oper-009 digest path (zero wiring, the spac-018 disease repeated); out/spac-028 holds only the plan artifact. Task returns to OPEN. — BOSS RULING NOTE 2026-12-06 (eradication ruling class 2): this task is the PILOT for the wiring-proof settlement standard (pool-113). Execute per the spaces line's own response-round design: three-color inventory (production-called / selftest-only / zero-reference) from entry sources, zero-reference items get a named production call point or a retirement deadline, replay on shadow board + isolated stream only, results folded into the oper-009 digest. Metric: unwired items on this board - baseline measured by the line on filing day; target 0; recheck 2026-12-11. (claimed-by spaces-data-seat-1-16110-03e89e20 2026-12-07T06:47:18Z)"
           },
           {
             "full": true,
