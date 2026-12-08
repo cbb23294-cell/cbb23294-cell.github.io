@@ -1,8 +1,8 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-08T06:15:42Z",
+    "activity_generated_at": "2026-12-08T06:16:23Z",
     "empty_reasons": {
-      "claimed_now": null,
+      "claimed_now": "no open board task carries a live claim record",
       "recent_completions": null,
       "workers_running": "no jobs/*.json without a .done/.closed marker"
     }
@@ -23,22 +23,15 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 6,
-      "current_task": {
-        "claimed_at": "2026-12-08T06:15:40Z",
-        "claimed_by": "float",
-        "claimed_by_zh": "机动",
-        "claimed_for": "3秒",
-        "task_id": "pool-129",
-        "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json] Wire Apifuli…"
-      },
-      "cycle_started_at": "2026-12-08T06:08:12Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "7分钟",
-      "elapsed_sec": 451,
-      "last_cycle_ended": "2026-12-08T06:15:37Z",
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
+      "last_cycle_ended": "2026-12-08T06:15:44Z",
       "name_zh": "池优化",
-      "state": "running",
+      "state": "idle",
       "workstream": "pool-optimization"
     },
     {
@@ -56,42 +49,28 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 1,
-      "current_task": {
-        "claimed_at": "2026-12-08T06:13:32Z",
-        "claimed_by": "spaces-data",
-        "claimed_by_zh": "空间数据",
-        "claimed_for": "2分钟",
-        "task_id": "oper-050",
-        "title": "[inputs: fleet-ops/ruling-20261208-ai-learning-system.md…"
-      },
-      "cycle_started_at": "2026-12-08T06:13:32Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "2分钟",
-      "elapsed_sec": 131,
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
       "last_cycle_ended": "2026-12-08T06:14:27Z",
       "name_zh": "运维",
-      "state": "running",
+      "state": "idle",
       "workstream": "operations"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 1,
-      "current_task": {
-        "claimed_at": "2026-12-08T06:13:40Z",
-        "claimed_by": "cloud-script-migration",
-        "claimed_by_zh": "云脚本迁移",
-        "claimed_for": "2分钟",
-        "task_id": "spac-029",
-        "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
-      },
-      "cycle_started_at": "2026-12-08T06:13:40Z",
-      "cycle_started_source": "oldest open claim",
-      "elapsed": "2分钟",
-      "elapsed_sec": 123,
+      "claimed_count": 0,
+      "current_task": null,
+      "cycle_started_at": null,
+      "cycle_started_source": null,
+      "elapsed": null,
+      "elapsed_sec": null,
       "last_cycle_ended": "2026-12-08T06:13:43Z",
       "name_zh": "空间数据",
-      "state": "running",
+      "state": "idle",
       "workstream": "spaces-data"
     },
     {
@@ -123,74 +102,7 @@
       "workstream": "cloud-script-migration"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 451,
-          "claimed_at": "2026-12-08T06:08:12Z",
-          "claimed_by": "cloud-script-migration",
-          "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "7分钟",
-          "task_id": "pool-108",
-          "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 451,
-          "claimed_at": "2026-12-08T06:08:12Z",
-          "claimed_by": "cloud-script-migration",
-          "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "7分钟",
-          "task_id": "pool-112",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 398,
-          "claimed_at": "2026-12-08T06:09:05Z",
-          "claimed_by": "operations",
-          "claimed_by_zh": "运维",
-          "claimed_for": "6分钟",
-          "task_id": "pool-114",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 32,
-          "claimed_at": "2026-12-08T06:15:11Z",
-          "claimed_by": "pool-optimization-seat-1-40639-242e4227",
-          "claimed_by_zh": "池优化 席位40639",
-          "claimed_for": "32秒",
-          "task_id": "pool-123",
-          "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 31,
-          "claimed_at": "2026-12-08T06:15:12Z",
-          "claimed_by": "security",
-          "claimed_by_zh": "安全",
-          "claimed_for": "31秒",
-          "task_id": "pool-116",
-          "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 3,
-          "claimed_at": "2026-12-08T06:15:40Z",
-          "claimed_by": "float",
-          "claimed_by_zh": "机动",
-          "claimed_for": "3秒",
-          "task_id": "pool-129",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json] Wire Apifuli…",
-          "workstream": "pool-optimization"
-        }
-      ],
+      "claimed_now": [],
       "done": 101,
       "escalation_latest": "BLOCKED.md: reason: pool-112 class 6 requires an Alilexiwalker Sol fallback, but the absolute staged proxy explicitly retires Alilexiwalker…",
       "name_zh": "池优化",
@@ -220,19 +132,7 @@
       "workstream": "security"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "运维",
-          "claimed_age_sec": 131,
-          "claimed_at": "2026-12-08T06:13:32Z",
-          "claimed_by": "spaces-data",
-          "claimed_by_zh": "空间数据",
-          "claimed_for": "2分钟",
-          "task_id": "oper-050",
-          "title": "[inputs: fleet-ops/ruling-20261208-ai-learning-system.md…",
-          "workstream": "operations"
-        }
-      ],
+      "claimed_now": [],
       "done": 46,
       "escalation_latest": "level: manager (retry budget exhausted; lowest level could not fix it)",
       "name_zh": "运维",
@@ -247,19 +147,7 @@
       "workstream": "operations"
     },
     {
-      "claimed_now": [
-        {
-          "board_zh": "空间数据",
-          "claimed_age_sec": 123,
-          "claimed_at": "2026-12-08T06:13:40Z",
-          "claimed_by": "cloud-script-migration",
-          "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "2分钟",
-          "task_id": "spac-029",
-          "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
-          "workstream": "spaces-data"
-        }
-      ],
+      "claimed_now": [],
       "done": 26,
       "escalation_latest": "BLOCKED.md: reason: The approved plan requires real production edits, publication, and judge-runtime verification, but…",
       "name_zh": "空间数据",
@@ -274,96 +162,7 @@
       "workstream": "spaces-data"
     }
   ],
-  "claimed_now": [
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 451,
-      "claimed_at": "2026-12-08T06:08:12Z",
-      "claimed_by": "cloud-script-migration",
-      "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "7分钟",
-      "task_id": "pool-108",
-      "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 451,
-      "claimed_at": "2026-12-08T06:08:12Z",
-      "claimed_by": "cloud-script-migration",
-      "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "7分钟",
-      "task_id": "pool-112",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 398,
-      "claimed_at": "2026-12-08T06:09:05Z",
-      "claimed_by": "operations",
-      "claimed_by_zh": "运维",
-      "claimed_for": "6分钟",
-      "task_id": "pool-114",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "运维",
-      "claimed_age_sec": 131,
-      "claimed_at": "2026-12-08T06:13:32Z",
-      "claimed_by": "spaces-data",
-      "claimed_by_zh": "空间数据",
-      "claimed_for": "2分钟",
-      "task_id": "oper-050",
-      "title": "[inputs: fleet-ops/ruling-20261208-ai-learning-system.md…",
-      "workstream": "operations"
-    },
-    {
-      "board_zh": "空间数据",
-      "claimed_age_sec": 123,
-      "claimed_at": "2026-12-08T06:13:40Z",
-      "claimed_by": "cloud-script-migration",
-      "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "2分钟",
-      "task_id": "spac-029",
-      "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
-      "workstream": "spaces-data"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 32,
-      "claimed_at": "2026-12-08T06:15:11Z",
-      "claimed_by": "pool-optimization-seat-1-40639-242e4227",
-      "claimed_by_zh": "池优化 席位40639",
-      "claimed_for": "32秒",
-      "task_id": "pool-123",
-      "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 31,
-      "claimed_at": "2026-12-08T06:15:12Z",
-      "claimed_by": "security",
-      "claimed_by_zh": "安全",
-      "claimed_for": "31秒",
-      "task_id": "pool-116",
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 3,
-      "claimed_at": "2026-12-08T06:15:40Z",
-      "claimed_by": "float",
-      "claimed_by_zh": "机动",
-      "claimed_for": "3秒",
-      "task_id": "pool-129",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json] Wire Apifuli…",
-      "workstream": "pool-optimization"
-    }
-  ],
+  "claimed_now": [],
   "content_latest_at": "2026-12-08T06:14:43Z",
   "escalations_human": {
     "cloud-script-migration": {
@@ -397,56 +196,12 @@
       "latest": "BLOCKED.md: reason: The approved plan requires real production edits, publication, and judge-runtime verification, but…"
     }
   },
-  "generated_at": "2026-12-08T06:15:43Z",
-  "generated_at_utc": "2026-12-08T06:15:43Z",
+  "generated_at": "2026-12-08T06:16:24Z",
+  "generated_at_utc": "2026-12-08T06:16:24Z",
   "live_pi_workers": {
-    "by_model": {
-      "omniai/gpt-6.1-sol": 4,
-      "xingchi/gpt-6.1-sol": 4
-    },
-    "running": [
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 35990,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 35991,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40297,
-        "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40298,
-        "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40660,
-        "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40661,
-        "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 43248,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 43249,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      }
-    ],
-    "total": 8
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
   "managers": [
     {
@@ -536,7 +291,7 @@
         "healthy": true,
         "model": "glm-4-flash-250414",
         "provider": "zhipu",
-        "used": 34
+        "used": 36
       },
       {
         "cap": 500,
@@ -696,7 +451,7 @@
         "healthy": true,
         "model": "gemini-3.5-flash",
         "provider": "google-ai-studio",
-        "used": 9
+        "used": 11
       },
       {
         "cap": 500,
@@ -704,7 +459,7 @@
         "healthy": true,
         "model": "gemini-3.6-flash",
         "provider": "google-ai-studio",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 500,
@@ -720,7 +475,7 @@
         "healthy": true,
         "model": "gemini-4-hydrogen",
         "provider": "google-ai-studio",
-        "used": 7
+        "used": 9
       },
       {
         "cap": 500,
@@ -728,7 +483,7 @@
         "healthy": true,
         "model": "gemini-3-flash-preview",
         "provider": "google-ai-studio",
-        "used": 7
+        "used": 8
       },
       {
         "cap": 20000,
@@ -736,7 +491,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -744,7 +499,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -752,7 +507,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -760,7 +515,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -768,7 +523,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -776,7 +531,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -784,7 +539,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -792,7 +547,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -800,7 +555,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -808,7 +563,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 200000,
@@ -824,7 +579,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -832,7 +587,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -840,7 +595,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -848,7 +603,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -856,7 +611,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -864,7 +619,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -872,7 +627,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -880,7 +635,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -888,7 +643,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -896,7 +651,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 200000,
@@ -912,7 +667,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -920,7 +675,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -928,7 +683,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -936,7 +691,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -944,7 +699,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -952,7 +707,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -960,7 +715,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -968,7 +723,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -976,7 +731,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -984,7 +739,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 200000,
@@ -1432,7 +1187,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 3085
+        "used": 3088
       },
       {
         "cap": 200000,
@@ -1440,7 +1195,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "openminds",
-        "used": 1504
+        "used": 1506
       },
       {
         "cap": 200000,
@@ -1448,7 +1203,7 @@
         "healthy": true,
         "model": "gpt-6-astra",
         "provider": "openminds",
-        "used": 14
+        "used": 18
       },
       {
         "cap": 200000,
@@ -1456,7 +1211,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "openminds-2",
-        "used": 1645
+        "used": 1649
       },
       {
         "cap": 200000,
@@ -1464,7 +1219,7 @@
         "healthy": true,
         "model": "gpt-6-astra",
         "provider": "openminds-2",
-        "used": 21
+        "used": 23
       },
       {
         "cap": 300,
@@ -1692,7 +1447,7 @@
         "healthy": true,
         "model": "glm-4-flash-250414",
         "provider": "zhipu",
-        "used": 34
+        "used": 36
       },
       {
         "cap": 500,
@@ -1852,7 +1607,7 @@
         "healthy": true,
         "model": "gemini-3.5-flash",
         "provider": "google-ai-studio",
-        "used": 9
+        "used": 11
       },
       {
         "cap": 500,
@@ -1860,7 +1615,7 @@
         "healthy": true,
         "model": "gemini-3.6-flash",
         "provider": "google-ai-studio",
-        "used": 6
+        "used": 8
       },
       {
         "cap": 500,
@@ -1876,7 +1631,7 @@
         "healthy": true,
         "model": "gemini-4-hydrogen",
         "provider": "google-ai-studio",
-        "used": 7
+        "used": 9
       },
       {
         "cap": 500,
@@ -1884,7 +1639,7 @@
         "healthy": true,
         "model": "gemini-3-flash-preview",
         "provider": "google-ai-studio",
-        "used": 7
+        "used": 8
       },
       {
         "cap": 20000,
@@ -1892,7 +1647,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1900,7 +1655,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1908,7 +1663,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1916,7 +1671,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1924,7 +1679,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1932,7 +1687,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1940,7 +1695,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1948,7 +1703,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1956,7 +1711,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 20000,
@@ -1964,7 +1719,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf",
-        "used": 127
+        "used": 129
       },
       {
         "cap": 200000,
@@ -1980,7 +1735,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -1988,7 +1743,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -1996,7 +1751,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2004,7 +1759,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2012,7 +1767,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2020,7 +1775,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2028,7 +1783,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2036,7 +1791,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2044,7 +1799,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 20000,
@@ -2052,7 +1807,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-2",
-        "used": 101
+        "used": 103
       },
       {
         "cap": 200000,
@@ -2068,7 +1823,7 @@
         "healthy": true,
         "model": "free-large-4t",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2076,7 +1831,7 @@
         "healthy": true,
         "model": "free-m3.1-flash",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2084,7 +1839,7 @@
         "healthy": true,
         "model": "free-bolt-e4b",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2092,7 +1847,7 @@
         "healthy": true,
         "model": "free-glm-flash",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2100,7 +1855,7 @@
         "healthy": true,
         "model": "free-laguna",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2108,7 +1863,7 @@
         "healthy": true,
         "model": "free-ultra-550b",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2116,7 +1871,7 @@
         "healthy": true,
         "model": "free-nano-omni",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2124,7 +1879,7 @@
         "healthy": true,
         "model": "free-lightning",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2132,7 +1887,7 @@
         "healthy": true,
         "model": "free-super-vl",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 20000,
@@ -2140,7 +1895,7 @@
         "healthy": true,
         "model": "free-step-5",
         "provider": "ai-cf-3",
-        "used": 136
+        "used": 138
       },
       {
         "cap": 200000,
@@ -2588,7 +2343,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 3085
+        "used": 3088
       },
       {
         "cap": 200000,
@@ -2596,7 +2351,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "openminds",
-        "used": 1504
+        "used": 1506
       },
       {
         "cap": 200000,
@@ -2604,7 +2359,7 @@
         "healthy": true,
         "model": "gpt-6-astra",
         "provider": "openminds",
-        "used": 14
+        "used": 18
       },
       {
         "cap": 200000,
@@ -2612,7 +2367,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "openminds-2",
-        "used": 1645
+        "used": 1649
       },
       {
         "cap": 200000,
@@ -2620,7 +2375,7 @@
         "healthy": true,
         "model": "gpt-6-astra",
         "provider": "openminds-2",
-        "used": 21
+        "used": 23
       },
       {
         "cap": 300,
@@ -2822,123 +2577,123 @@
   },
   "recent_completions": [
     {
-      "age_sec": 5,
+      "age_sec": 38,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-08T06:15:44Z",
+      "completed_by": null,
+      "completed_by_zh": null,
+      "completed_ts_source": "result.txt",
+      "task_id": "task-116",
+      "task_no": 116,
+      "title": null,
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 46,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T06:15:37Z",
-      "completed_by": "float",
-      "completed_by_zh": "机动",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-129",
+      "task_id": "task-129",
       "task_no": 129,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json] Wire Apifuli…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 17,
+      "age_sec": 58,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T06:15:24Z",
-      "completed_by": "pool-optimization-seat-1-40639-242e4227",
-      "completed_by_zh": "池优化 席位40639",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-123",
+      "task_id": "task-123",
       "task_no": 123,
-      "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 64,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-08T06:14:38Z",
-      "completed_by": "security",
-      "completed_by_zh": "安全",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-116",
-      "task_no": 116,
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 75,
+      "age_sec": 115,
       "board_zh": "运维",
       "completed_at": "2026-12-08T06:14:27Z",
-      "completed_by": "spaces-data",
-      "completed_by_zh": "空间数据",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "oper-050",
+      "task_id": "task-050",
       "task_no": 50,
-      "title": "[inputs: fleet-ops/ruling-20261208-ai-learning-system.md…",
+      "title": null,
       "workstream": "operations"
     },
     {
-      "age_sec": 119,
+      "age_sec": 160,
       "board_zh": "空间数据",
       "completed_at": "2026-12-08T06:13:43Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "spac-029",
+      "task_id": "task-029",
       "task_no": 29,
-      "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
+      "title": null,
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 372,
+      "age_sec": 413,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T06:09:30Z",
-      "completed_by": "operations",
-      "completed_by_zh": "运维",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-114",
+      "task_id": "task-114",
       "task_no": 114,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 432,
+      "age_sec": 473,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T06:08:30Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-108",
+      "task_id": "task-108",
       "task_no": 108,
-      "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 814,
+      "age_sec": 855,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T06:02:08Z",
-      "completed_by": "cloud-script-migration",
-      "completed_by_zh": "云脚本迁移",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "result.txt",
-      "task_id": "pool-112",
+      "task_id": "task-112",
       "task_no": 112,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 1978,
+      "age_sec": 2019,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T05:42:43Z",
       "completed_by": null,
       "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-121",
+      "task_id": "task-121",
       "task_no": 121,
-      "title": "One canonical board module: eliminate the divergent duplicate copies…",
+      "title": null,
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 2095,
+      "age_sec": 2135,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T05:40:47Z",
-      "completed_by": "spaces-data",
-      "completed_by_zh": "空间数据",
+      "completed_by": null,
+      "completed_by_zh": null,
       "completed_ts_source": "done",
-      "task_id": "pool-111",
+      "task_id": "task-111",
       "task_no": 111,
-      "title": "[inputs: llm-workers/manager.py, llm-workers/board_store.py…",
+      "title": null,
       "workstream": "pool-optimization"
     }
   ],
@@ -2949,106 +2704,12 @@
     "total": 58
   },
   "workers": {
-    "by_model": {
-      "omniai/gpt-6.1-sol": 4,
-      "xingchi/gpt-6.1-sol": 4
-    },
-    "running": [
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 35990,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 35991,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40297,
-        "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40298,
-        "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40660,
-        "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-      },
-      {
-        "model": "omniai/gpt-6.1-sol",
-        "pid": 40661,
-        "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 43248,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      },
-      {
-        "model": "xingchi/gpt-6.1-sol",
-        "pid": 43249,
-        "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-      }
-    ],
-    "total": 8
+    "by_model": {},
+    "running": [],
+    "total": 0
   },
-  "workers_detail": [
-    {
-      "count": 4,
-      "model": "omniai/gpt-6.1-sol"
-    },
-    {
-      "count": 4,
-      "model": "xingchi/gpt-6.1-sol"
-    }
-  ],
-  "workers_running": [
-    {
-      "model": "xingchi/gpt-6.1-sol",
-      "pid": 35990,
-      "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-    },
-    {
-      "model": "xingchi/gpt-6.1-sol",
-      "pid": 35991,
-      "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-    },
-    {
-      "model": "omniai/gpt-6.1-sol",
-      "pid": 40297,
-      "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-    },
-    {
-      "model": "omniai/gpt-6.1-sol",
-      "pid": 40298,
-      "title": "[code] [boss-accept]  Xingchi long-conversation cap prevention (user order 2026-"
-    },
-    {
-      "model": "omniai/gpt-6.1-sol",
-      "pid": 40660,
-      "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-    },
-    {
-      "model": "omniai/gpt-6.1-sol",
-      "pid": 40661,
-      "title": "[code] [boss-accept]  Proxy deadline and 524-class rework: per-request deadline "
-    },
-    {
-      "model": "xingchi/gpt-6.1-sol",
-      "pid": 43248,
-      "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-    },
-    {
-      "model": "xingchi/gpt-6.1-sol",
-      "pid": 43249,
-      "title": "[code] [boss-accept]  Wire Apifuli into the pool: three Responses-door entries ("
-    }
-  ],
+  "workers_detail": [],
+  "workers_running": [],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
