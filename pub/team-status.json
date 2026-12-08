@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-08T12:32:40Z",
+    "activity_generated_at": "2026-12-08T12:35:15Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -25,18 +25,18 @@
       "active_jobs": 0,
       "claimed_count": 5,
       "current_task": {
-        "claimed_at": "2026-12-08T12:28:53Z",
-        "claimed_by": "float",
-        "claimed_by_zh": "机动",
-        "claimed_for": "3分钟",
-        "task_id": "pool-108",
-        "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…"
+        "claimed_at": "2026-12-08T12:33:54Z",
+        "claimed_by": "spaces-data",
+        "claimed_by_zh": "空间数据",
+        "claimed_for": "81秒",
+        "task_id": "pool-123",
+        "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…"
       },
-      "cycle_started_at": "2026-12-08T12:22:55Z",
+      "cycle_started_at": "2026-12-08T12:26:01Z",
       "cycle_started_source": "oldest open claim",
       "elapsed": "9分钟",
-      "elapsed_sec": 585,
-      "last_cycle_ended": "2026-12-08T12:32:27Z",
+      "elapsed_sec": 554,
+      "last_cycle_ended": "2026-12-08T12:34:57Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -74,14 +74,14 @@
         "claimed_at": "2026-12-08T12:24:52Z",
         "claimed_by": "security",
         "claimed_by_zh": "安全",
-        "claimed_for": "7分钟",
+        "claimed_for": "10分钟",
         "task_id": "spac-029",
         "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       },
       "cycle_started_at": "2026-12-08T12:24:52Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "7分钟",
-      "elapsed_sec": 468,
+      "elapsed": "10分钟",
+      "elapsed_sec": 623,
       "last_cycle_ended": "2026-12-08T12:25:20Z",
       "name_zh": "空间数据",
       "state": "running",
@@ -105,7 +105,7 @@
     {
       "claimed_now": [],
       "done": 29,
-      "escalation_latest": "BLOCKED.md: reason: the required proxy serve-log source and pool-116 staged-input destination are outside this worker's permitted working…",
+      "escalation_latest": "2026-12-08T12:32:59Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=1044…",
       "name_zh": "云脚本迁移",
       "next_open": [
         "[inputs: llm-workers/fleet_supervisor.py, llm-workers/supervisor-jobs.js…"
@@ -119,62 +119,62 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 585,
-          "claimed_at": "2026-12-08T12:22:55Z",
-          "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-          "claimed_by_zh": "池优化 席位2036",
-          "claimed_for": "9分钟",
-          "task_id": "pool-112",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 585,
-          "claimed_at": "2026-12-08T12:22:55Z",
-          "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-          "claimed_by_zh": "池优化 席位2036",
-          "claimed_for": "9分钟",
-          "task_id": "pool-114",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 585,
-          "claimed_at": "2026-12-08T12:22:55Z",
-          "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-          "claimed_by_zh": "池优化 席位2036",
-          "claimed_for": "9分钟",
-          "task_id": "pool-123",
-          "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 399,
+          "claimed_age_sec": 554,
           "claimed_at": "2026-12-08T12:26:01Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "6分钟",
+          "claimed_for": "9分钟",
           "task_id": "pool-116",
           "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 227,
+          "claimed_age_sec": 382,
           "claimed_at": "2026-12-08T12:28:53Z",
           "claimed_by": "float",
           "claimed_by_zh": "机动",
-          "claimed_for": "3分钟",
+          "claimed_for": "6分钟",
           "task_id": "pool-108",
           "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 138,
+          "claimed_at": "2026-12-08T12:32:57Z",
+          "claimed_by": "operations",
+          "claimed_by_zh": "运维",
+          "claimed_for": "2分钟",
+          "task_id": "pool-112",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 108,
+          "claimed_at": "2026-12-08T12:33:27Z",
+          "claimed_by": "spaces-data",
+          "claimed_by_zh": "空间数据",
+          "claimed_for": "1分钟",
+          "task_id": "pool-114",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 81,
+          "claimed_at": "2026-12-08T12:33:54Z",
+          "claimed_by": "spaces-data",
+          "claimed_by_zh": "空间数据",
+          "claimed_for": "81秒",
+          "task_id": "pool-123",
+          "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
           "workstream": "pool-optimization"
         }
       ],
       "done": 102,
-      "escalation_latest": "BLOCKED.md: reason: The staged proxy and meeting datapack do not include the Chat/Responses caller history owner, existing automatic…",
+      "escalation_latest": "BLOCKED.md: reason: Task-112 acceptance requires real Alilexiwalker sol calls proving same-tier capability, upstream independence, and…",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -182,7 +182,7 @@
         "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261129-defect-and-up…"
       ],
       "open": 28,
-      "status_updated": "2026-12-08T12:29:01Z",
+      "status_updated": "2026-12-08T12:34:42Z",
       "total": 130,
       "workstream": "pool-optimization"
     },
@@ -212,7 +212,7 @@
         "[inputs: fleet-ops/study-20261208-proactive-detection.md] Proactive…"
       ],
       "open": 6,
-      "status_updated": "2026-12-08T12:27:21Z",
+      "status_updated": "2026-12-08T12:32:56Z",
       "total": 52,
       "workstream": "operations"
     },
@@ -220,11 +220,11 @@
       "claimed_now": [
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 468,
+          "claimed_age_sec": 623,
           "claimed_at": "2026-12-08T12:24:52Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "7分钟",
+          "claimed_for": "10分钟",
           "task_id": "spac-029",
           "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
           "workstream": "spaces-data"
@@ -239,85 +239,85 @@
         "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       ],
       "open": 3,
-      "status_updated": "2026-12-08T12:27:41Z",
+      "status_updated": "2026-12-08T12:33:26Z",
       "total": 29,
       "workstream": "spaces-data"
     }
   ],
   "claimed_now": [
     {
-      "board_zh": "池优化",
-      "claimed_age_sec": 585,
-      "claimed_at": "2026-12-08T12:22:55Z",
-      "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-      "claimed_by_zh": "池优化 席位2036",
-      "claimed_for": "9分钟",
-      "task_id": "pool-112",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 585,
-      "claimed_at": "2026-12-08T12:22:55Z",
-      "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-      "claimed_by_zh": "池优化 席位2036",
-      "claimed_for": "9分钟",
-      "task_id": "pool-114",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 585,
-      "claimed_at": "2026-12-08T12:22:55Z",
-      "claimed_by": "pool-optimization-seat-1-2036-d7126790",
-      "claimed_by_zh": "池优化 席位2036",
-      "claimed_for": "9分钟",
-      "task_id": "pool-123",
-      "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
-      "workstream": "pool-optimization"
-    },
-    {
       "board_zh": "空间数据",
-      "claimed_age_sec": 468,
+      "claimed_age_sec": 623,
       "claimed_at": "2026-12-08T12:24:52Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "7分钟",
+      "claimed_for": "10分钟",
       "task_id": "spac-029",
       "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
       "workstream": "spaces-data"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 399,
+      "claimed_age_sec": 554,
       "claimed_at": "2026-12-08T12:26:01Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "6分钟",
+      "claimed_for": "9分钟",
       "task_id": "pool-116",
       "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 227,
+      "claimed_age_sec": 382,
       "claimed_at": "2026-12-08T12:28:53Z",
       "claimed_by": "float",
       "claimed_by_zh": "机动",
-      "claimed_for": "3分钟",
+      "claimed_for": "6分钟",
       "task_id": "pool-108",
       "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
       "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 138,
+      "claimed_at": "2026-12-08T12:32:57Z",
+      "claimed_by": "operations",
+      "claimed_by_zh": "运维",
+      "claimed_for": "2分钟",
+      "task_id": "pool-112",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 108,
+      "claimed_at": "2026-12-08T12:33:27Z",
+      "claimed_by": "spaces-data",
+      "claimed_by_zh": "空间数据",
+      "claimed_for": "1分钟",
+      "task_id": "pool-114",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 81,
+      "claimed_at": "2026-12-08T12:33:54Z",
+      "claimed_by": "spaces-data",
+      "claimed_by_zh": "空间数据",
+      "claimed_for": "81秒",
+      "task_id": "pool-123",
+      "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
+      "workstream": "pool-optimization"
     }
   ],
-  "content_latest_at": "2026-12-08T12:31:56Z",
+  "content_latest_at": "2026-12-08T12:34:42Z",
   "escalations_human": {
     "cloud-script-migration": {
       "dropped_hash_keys": 438,
       "exists": true,
-      "latest": "BLOCKED.md: reason: the required proxy serve-log source and pool-116 staged-input destination are outside this worker's permitted working…"
+      "latest": "2026-12-08T12:32:59Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=1044…"
     },
     "float": {
       "dropped_hash_keys": 208,
@@ -330,9 +330,9 @@
       "latest": "BLOCKED.md: reason: oper-050 cannot meet boss acceptance: the workspace contains prepared extract-craft skill copies without an…"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 1067,
+      "dropped_hash_keys": 1068,
       "exists": true,
-      "latest": "BLOCKED.md: reason: The staged proxy and meeting datapack do not include the Chat/Responses caller history owner, existing automatic…"
+      "latest": "BLOCKED.md: reason: Task-112 acceptance requires real Alilexiwalker sol calls proving same-tier capability, upstream independence, and…"
     },
     "security": {
       "dropped_hash_keys": 36,
@@ -345,8 +345,8 @@
       "latest": "BLOCKED.md: reason: The approved spac-029 plan cannot be completed in this workspace: existing artifacts explicitly leave S1 republication…"
     }
   },
-  "generated_at": "2026-12-08T12:32:40Z",
-  "generated_at_utc": "2026-12-08T12:32:40Z",
+  "generated_at": "2026-12-08T12:35:15Z",
+  "generated_at_utc": "2026-12-08T12:35:15Z",
   "live_pi_workers": {
     "by_model": {
       "merkium/ganymede-1.1": 2,
@@ -536,7 +536,7 @@
         "healthy": true,
         "model": "ganymede-1.1",
         "provider": "merkium",
-        "used": 226
+        "used": 227
       },
       {
         "cap": 45,
@@ -1312,7 +1312,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 329
+        "used": 334
       },
       {
         "cap": 200000,
@@ -1400,7 +1400,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -1408,7 +1408,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -1416,7 +1416,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -1424,7 +1424,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -1432,7 +1432,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -1440,7 +1440,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 300,
@@ -1740,7 +1740,7 @@
         "healthy": true,
         "model": "ganymede-1.1",
         "provider": "merkium",
-        "used": 226
+        "used": 227
       },
       {
         "cap": 45,
@@ -2516,7 +2516,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi",
-        "used": 329
+        "used": 334
       },
       {
         "cap": 200000,
@@ -2604,7 +2604,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -2612,7 +2612,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -2620,7 +2620,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -2628,7 +2628,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -2636,7 +2636,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 200000,
@@ -2644,7 +2644,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli-2",
-        "used": 944
+        "used": 964
       },
       {
         "cap": 300,
@@ -2846,9 +2846,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 12,
+      "age_sec": 18,
       "board_zh": "池优化",
-      "completed_at": "2026-12-08T12:32:27Z",
+      "completed_at": "2026-12-08T12:34:57Z",
       "completed_by": "float",
       "completed_by_zh": "机动",
       "completed_ts_source": "result.txt",
@@ -2858,19 +2858,43 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 144,
+      "age_sec": 54,
       "board_zh": "池优化",
-      "completed_at": "2026-12-08T12:30:15Z",
-      "completed_by": "pool-optimization-seat-1-2036-d7126790",
-      "completed_by_zh": "池优化 席位2036",
-      "completed_ts_source": "result.txt",
+      "completed_at": "2026-12-08T12:34:20Z",
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
+      "completed_ts_source": "done",
       "task_id": "pool-123",
       "task_no": 123,
       "title": "[inputs: fleet-ops/study-20261208-proxy-network.md] Proxy deadline and…",
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 388,
+      "age_sec": 82,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-08T12:33:52Z",
+      "completed_by": "operations",
+      "completed_by_zh": "运维",
+      "completed_ts_source": "done",
+      "task_id": "pool-112",
+      "task_no": 112,
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 84,
+      "board_zh": "池优化",
+      "completed_at": "2026-12-08T12:33:50Z",
+      "completed_by": "spaces-data",
+      "completed_by_zh": "空间数据",
+      "completed_ts_source": "result.txt",
+      "task_id": "pool-114",
+      "task_no": 114,
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "age_sec": 543,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T12:26:11Z",
       "completed_by": "cloud-script-migration",
@@ -2882,7 +2906,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 439,
+      "age_sec": 595,
       "board_zh": "空间数据",
       "completed_at": "2026-12-08T12:25:20Z",
       "completed_by": "security",
@@ -2894,31 +2918,7 @@
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 1515,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-08T12:07:24Z",
-      "completed_by": "pool-optimization-seat-1-2036-d7126790",
-      "completed_by_zh": "池优化 席位2036",
-      "completed_ts_source": "done",
-      "task_id": "pool-112",
-      "task_no": 112,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 1626,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-08T12:05:33Z",
-      "completed_by": "pool-optimization-seat-1-2036-d7126790",
-      "completed_by_zh": "池优化 席位2036",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-114",
-      "task_no": 114,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 2813,
+      "age_sec": 2969,
       "board_zh": "运维",
       "completed_at": "2026-12-08T11:45:46Z",
       "completed_by": null,
@@ -2930,7 +2930,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 17546,
+      "age_sec": 17701,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T07:40:13Z",
       "completed_by": null,
@@ -2942,7 +2942,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 24596,
+      "age_sec": 24751,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T05:42:43Z",
       "completed_by": null,
@@ -2954,7 +2954,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 24712,
+      "age_sec": 24867,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T05:40:47Z",
       "completed_by": "spaces-data",
@@ -3037,7 +3037,7 @@
     "cloud-script-migration": {
       "escalation": {
         "exists": true,
-        "latest": "- key=9a412ac57e8b"
+        "latest": "2026-12-08T12:32:59Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=1044 primary_state=stale primary_age_sec=21757 github_state=stale github_age_sec=21757 threshold_sec=21600 action=1) check the InstaBox publish leg for this file (tick/queue timer) is running; 2) check the primary publish host is reachable from InstaBox (the 2026-11-22 abuse lock froze endpoint A); 3) re-run publish-only from the local payload (no refetch, no re-judge); 4) re-check that both published copies serve a generatedAt newer than the local payload."
       },
       "status": {
         "exists": true,
@@ -3068,7 +3068,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-08T12:27:21Z"
+        "updated": "2026-12-08T12:32:56Z"
       },
       "tasks": {
         "done": 46,
@@ -3093,14 +3093,14 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=60f79ad5266f"
+        "latest": "- key=57b903957341"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-08T12:29:01Z"
+        "updated": "2026-12-08T12:34:42Z"
       },
       "tasks": {
         "done": 102,
@@ -3164,7 +3164,7 @@
         "tasks_done": 0,
         "tasks_open": 0,
         "tasks_total": 0,
-        "updated": "2026-12-08T12:27:41Z"
+        "updated": "2026-12-08T12:33:26Z"
       },
       "tasks": {
         "done": 26,
