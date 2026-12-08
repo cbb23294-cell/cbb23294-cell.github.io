@@ -1,135 +1,58 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-08T01:50:48Z",
+  "generatedAt": "2026-12-08T03:49:54Z",
   "judged": true,
   "round": "deal-scan",
-  "deals": [
-    {
-      "title": "Nomad eSIM 全球 1 GB / 7 天套餐",
-      "provider": "Nomad eSIM",
-      "category": "sim",
-      "specs": "全球流量 1 GB，有效期 7 天",
-      "gpuModel": "",
-      "gpuVramGb": null,
-      "ipType": "",
-      "trafficQuota": "",
-      "domainTld": "",
-      "domainConditions": "",
-      "simType": "旅行数据 eSIM",
-      "simCountries": "全球",
-      "simDataGb": 1.0,
-      "simDataUnlimited": false,
-      "simValidityDays": 7,
-      "simNetwork": "",
-      "simIsKeepNumber": false,
-      "simKeepAnnualCost": null,
-      "simKeepCycleDays": null,
-      "simKeepRequirement": "",
-      "priceAmount": 12.0,
-      "priceCurrency": "USD",
-      "pricePeriod": "once",
-      "memoryGb": null,
-      "cpuCores": null,
-      "region": "全球",
-      "url": "https://www.nomadesim.com/global-eSIM",
-      "source": "Nomad eSIM",
-      "testTarget": null,
-      "comment": "流量、有效期及标价明确，购买前建议核对目的地覆盖。",
-      "isNewUserOnly": null,
-      "requiresRealName": null,
-      "renewalPriceAmount": null,
-      "renewalPriceCurrency": "CNY",
-      "renewalNote": "",
-      "foundDate": "2026-12-08"
-    },
-    {
-      "title": "Nomad eSIM Global-EX 10 GB / 180 天套餐",
-      "provider": "Nomad eSIM",
-      "category": "sim",
-      "specs": "Global-EX 流量 10 GB，有效期 180 天",
-      "gpuModel": "",
-      "gpuVramGb": null,
-      "ipType": "",
-      "trafficQuota": "",
-      "domainTld": "",
-      "domainConditions": "",
-      "simType": "旅行数据 eSIM",
-      "simCountries": "全球",
-      "simDataGb": 10.0,
-      "simDataUnlimited": false,
-      "simValidityDays": 180,
-      "simNetwork": "",
-      "simIsKeepNumber": false,
-      "simKeepAnnualCost": null,
-      "simKeepCycleDays": null,
-      "simKeepRequirement": "",
-      "priceAmount": 39.0,
-      "priceCurrency": "USD",
-      "pricePeriod": "once",
-      "memoryGb": null,
-      "cpuCores": null,
-      "region": "全球",
-      "url": "https://www.nomadesim.com/global-ex-eSIM",
-      "source": "Nomad eSIM",
-      "testTarget": null,
-      "comment": "有效期较长且套餐信息明确，适合按目的地覆盖需求比较。",
-      "isNewUserOnly": null,
-      "requiresRealName": null,
-      "renewalPriceAmount": null,
-      "renewalPriceCurrency": "CNY",
-      "renewalNote": "",
-      "foundDate": "2026-12-08"
-    }
-  ],
+  "deals": [],
   "sourceResults": [
     {
       "source": "LowEndBox",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增 · 本批候选表未提供该来源条目，无法判断端点状态。"
+      "note": "无新增 · 本批未提供候选"
     },
     {
       "source": "LowEndTalk",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增 · 本批候选表未提供该来源条目，无法判断端点状态。"
+      "note": "无新增 · 本批未提供候选"
     },
     {
       "source": "RackNerd",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增 · 本批候选表未提供该来源条目，无法判断端点状态。"
+      "note": "无新增 · 本批未提供候选"
     },
     {
       "source": "Porkbun",
       "ok": true,
       "rateLimited": false,
       "count": 0,
-      "note": "已抓到 · 价格未公示 · 脚本直抓8条标题及链接，摘要均为空；免费功能与促销入口缺少可核验的套餐、价格及适用条件，未收录。"
+      "note": "已抓到 · 价格未公示：候选页面未提供可核实的价格及套餐详情"
     },
     {
       "source": "Namecheap",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增 · 本批候选表未提供该来源条目，无法判断端点状态。"
+      "note": "无新增 · 本批未提供候选"
     },
     {
       "source": "Airalo",
       "ok": true,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增；候选仅列地区名和价格，未提供流量、有效期或优惠信息，无法核验性价比，未收录"
+      "note": "无新增 · 脚本直抓小表仅有10条国家eSIM标价，缺少流量、有效期及优惠条件，无法判断优惠价值，本轮未收录。"
     },
     {
       "source": "Nomad eSIM",
       "ok": true,
       "rateLimited": false,
-      "count": 2,
-      "note": "无新增"
+      "count": 0,
+      "note": "已抓到 · 价格未公示：本轮抓到 7 个页面标题及链接，摘要为空，未发现可核验的套餐优惠。"
     },
     {
       "source": "Linux Do",
@@ -157,7 +80,7 @@
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "端点失效：https://www.v2ex.com/feed/promotions.xml：请求异常：IncompleteRead(6283 bytes read)"
+      "note": "端点失效：https://www.v2ex.com/feed/promotions.xml：请求异常：IncompleteRead(6287 bytes read)"
     },
     {
       "source": "腾讯云",
@@ -175,24 +98,24 @@
     },
     {
       "source": "百度云",
-      "ok": true,
+      "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "抓到但无符合条目"
+      "note": "端点失效：https://cloud.baidu.com/campaign/PromotionActivity/index.html：请求异常：IncompleteRead(78238 bytes read)"
     },
     {
       "source": "华为云",
-      "ok": true,
+      "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增"
+      "note": "端点失效：https://activity.huaweicloud.com/discount_area_v5/index.html：请求异常：IncompleteRead(237483 bytes read)"
     },
     {
       "source": "VPS精选网",
-      "ok": true,
+      "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增"
+      "note": "端点失效：https://www.vpsjxw.com/feed：连接失败：Remote end closed connection without response"
     },
     {
       "source": "老左博客",
@@ -210,10 +133,10 @@
     },
     {
       "source": "VPS侦探",
-      "ok": true,
+      "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增"
+      "note": "端点失效：https://www.vpser.net/feed：XML 解析失败：unclosed CDATA section: line 278, column 94"
     },
     {
       "source": "搬瓦工中文网",
@@ -227,7 +150,7 @@
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "端点失效：https://lowendspirit.com/discussions/feed.rss：请求异常：IncompleteRead(6035 bytes read)"
+      "note": "端点失效：https://lowendspirit.com/discussions/feed.rss：请求异常：IncompleteRead(33323 bytes read)"
     }
   ],
   "egress": "vm"
