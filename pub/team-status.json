@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-08T23:31:04Z",
+    "activity_generated_at": "2026-12-08T23:33:29Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -25,18 +25,18 @@
       "active_jobs": 0,
       "claimed_count": 5,
       "current_task": {
-        "claimed_at": "2026-12-08T23:30:27Z",
-        "claimed_by": "security",
-        "claimed_by_zh": "安全",
-        "claimed_for": "38秒",
-        "task_id": "pool-112",
-        "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…"
+        "claimed_at": "2026-12-08T23:33:12Z",
+        "claimed_by": "cloud-script-migration",
+        "claimed_by_zh": "云脚本迁移",
+        "claimed_for": "18秒",
+        "task_id": "pool-131",
+        "title": "[inputs: llm-workers/board_store.py, llm-workers/event_stream.jsonl…"
       },
       "cycle_started_at": "2026-12-08T23:27:41Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "3分钟",
-      "elapsed_sec": 204,
-      "last_cycle_ended": "2026-12-08T23:31:00Z",
+      "elapsed": "5分钟",
+      "elapsed_sec": 349,
+      "last_cycle_ended": "2026-12-08T23:33:15Z",
       "name_zh": "池优化",
       "state": "running",
       "workstream": "pool-optimization"
@@ -74,14 +74,14 @@
         "claimed_at": "2026-12-08T18:06:17Z",
         "claimed_by": "cloud-script-migration",
         "claimed_by_zh": "云脚本迁移",
-        "claimed_for": "5小时24分",
+        "claimed_for": "5小时27分",
         "task_id": "spac-029",
         "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…"
       },
       "cycle_started_at": "2026-12-08T18:06:17Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "5小时24分",
-      "elapsed_sec": 19488,
+      "elapsed": "5小时27分",
+      "elapsed_sec": 19633,
       "last_cycle_ended": "2026-12-08T18:21:22Z",
       "name_zh": "空间数据",
       "state": "running",
@@ -119,62 +119,62 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 204,
+          "claimed_age_sec": 349,
           "claimed_at": "2026-12-08T23:27:41Z",
           "claimed_by": "float",
           "claimed_by_zh": "机动",
-          "claimed_for": "3分钟",
+          "claimed_for": "5分钟",
           "task_id": "pool-116",
           "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 55,
-          "claimed_at": "2026-12-08T23:30:10Z",
+          "claimed_age_sec": 122,
+          "claimed_at": "2026-12-08T23:31:28Z",
+          "claimed_by": "security",
+          "claimed_by_zh": "安全",
+          "claimed_for": "2分钟",
+          "task_id": "pool-112",
+          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+          "workstream": "pool-optimization"
+        },
+        {
+          "board_zh": "池优化",
+          "claimed_age_sec": 18,
+          "claimed_at": "2026-12-08T23:33:12Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "55秒",
+          "claimed_for": "18秒",
           "task_id": "pool-108",
           "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 55,
-          "claimed_at": "2026-12-08T23:30:10Z",
+          "claimed_age_sec": 18,
+          "claimed_at": "2026-12-08T23:33:12Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "55秒",
+          "claimed_for": "18秒",
           "task_id": "pool-114",
           "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 55,
-          "claimed_at": "2026-12-08T23:30:10Z",
+          "claimed_age_sec": 18,
+          "claimed_at": "2026-12-08T23:33:12Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "55秒",
+          "claimed_for": "18秒",
           "task_id": "pool-131",
           "title": "[inputs: llm-workers/board_store.py, llm-workers/event_stream.jsonl…",
-          "workstream": "pool-optimization"
-        },
-        {
-          "board_zh": "池优化",
-          "claimed_age_sec": 38,
-          "claimed_at": "2026-12-08T23:30:27Z",
-          "claimed_by": "security",
-          "claimed_by_zh": "安全",
-          "claimed_for": "38秒",
-          "task_id": "pool-112",
-          "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
           "workstream": "pool-optimization"
         }
       ],
       "done": 102,
-      "escalation_latest": "BLOCKED.md: reason: The staged proxy marks Alilexiwalker Sol as retired after 26/26 404s, and no approved usable replacement or verified…",
+      "escalation_latest": "BLOCKED.md: reason: pool-112 requires Alilexiwalker Sol, but the authoritative staged proxy retires it (reported 26/26 generation probes…",
       "name_zh": "池优化",
       "next_open": [
         "[inputs: llm-workers/state.json, fleet-ops/pool053-census-input.json]…",
@@ -220,11 +220,11 @@
       "claimed_now": [
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 19488,
+          "claimed_age_sec": 19633,
           "claimed_at": "2026-12-08T18:06:17Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "5小时24分",
+          "claimed_for": "5小时27分",
           "task_id": "spac-029",
           "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
           "workstream": "spaces-data"
@@ -247,68 +247,68 @@
   "claimed_now": [
     {
       "board_zh": "空间数据",
-      "claimed_age_sec": 19488,
+      "claimed_age_sec": 19633,
       "claimed_at": "2026-12-08T18:06:17Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "5小时24分",
+      "claimed_for": "5小时27分",
       "task_id": "spac-029",
       "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
       "workstream": "spaces-data"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 204,
+      "claimed_age_sec": 349,
       "claimed_at": "2026-12-08T23:27:41Z",
       "claimed_by": "float",
       "claimed_by_zh": "机动",
-      "claimed_for": "3分钟",
+      "claimed_for": "5分钟",
       "task_id": "pool-116",
       "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 55,
-      "claimed_at": "2026-12-08T23:30:10Z",
+      "claimed_age_sec": 122,
+      "claimed_at": "2026-12-08T23:31:28Z",
+      "claimed_by": "security",
+      "claimed_by_zh": "安全",
+      "claimed_for": "2分钟",
+      "task_id": "pool-112",
+      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
+      "workstream": "pool-optimization"
+    },
+    {
+      "board_zh": "池优化",
+      "claimed_age_sec": 18,
+      "claimed_at": "2026-12-08T23:33:12Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "55秒",
+      "claimed_for": "18秒",
       "task_id": "pool-108",
       "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 55,
-      "claimed_at": "2026-12-08T23:30:10Z",
+      "claimed_age_sec": 18,
+      "claimed_at": "2026-12-08T23:33:12Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "55秒",
+      "claimed_for": "18秒",
       "task_id": "pool-114",
       "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 55,
-      "claimed_at": "2026-12-08T23:30:10Z",
+      "claimed_age_sec": 18,
+      "claimed_at": "2026-12-08T23:33:12Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "55秒",
+      "claimed_for": "18秒",
       "task_id": "pool-131",
       "title": "[inputs: llm-workers/board_store.py, llm-workers/event_stream.jsonl…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "board_zh": "池优化",
-      "claimed_age_sec": 38,
-      "claimed_at": "2026-12-08T23:30:27Z",
-      "claimed_by": "security",
-      "claimed_by_zh": "安全",
-      "claimed_for": "38秒",
-      "task_id": "pool-112",
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
       "workstream": "pool-optimization"
     }
   ],
@@ -330,9 +330,9 @@
       "latest": "BLOCKED.md: reason: oper-050 cannot meet boss acceptance: the workspace contains prepared extract-craft skill copies without an…"
     },
     "pool-optimization": {
-      "dropped_hash_keys": 1171,
+      "dropped_hash_keys": 1172,
       "exists": true,
-      "latest": "BLOCKED.md: reason: The staged proxy marks Alilexiwalker Sol as retired after 26/26 404s, and no approved usable replacement or verified…"
+      "latest": "BLOCKED.md: reason: pool-112 requires Alilexiwalker Sol, but the authoritative staged proxy retires it (reported 26/26 generation probes…"
     },
     "security": {
       "dropped_hash_keys": 36,
@@ -345,11 +345,11 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-12-08T23:31:05Z",
-  "generated_at_utc": "2026-12-08T23:31:05Z",
+  "generated_at": "2026-12-08T23:33:30Z",
+  "generated_at_utc": "2026-12-08T23:33:30Z",
   "live_pi_workers": {
     "by_model": {
-      "token-harbor/mimo-v2.5:free": 4
+      "token-harbor/mimo-v2.5:free": 2
     },
     "running": [
       {
@@ -361,19 +361,9 @@
         "model": "token-harbor/mimo-v2.5:free",
         "pid": 21514,
         "title": "[code] [boss-accept]  Transactional board-event outbox + per-cycle reconciliatio"
-      },
-      {
-        "model": "token-harbor/mimo-v2.5:free",
-        "pid": 22536,
-        "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
-      },
-      {
-        "model": "token-harbor/mimo-v2.5:free",
-        "pid": 22537,
-        "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
       }
     ],
-    "total": 4
+    "total": 2
   },
   "managers": [
     {
@@ -1167,7 +1157,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -1175,7 +1165,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -1183,7 +1173,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -1191,7 +1181,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 1000,
@@ -1319,7 +1309,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 192
+        "used": 193
       },
       {
         "cap": 200000,
@@ -1343,7 +1333,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 192
+        "used": 193
       },
       {
         "cap": 200000,
@@ -2371,7 +2361,7 @@
         "healthy": true,
         "model": "deepseek-v4.1-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -2379,7 +2369,7 @@
         "healthy": true,
         "model": "mimo-v2.6-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -2387,7 +2377,7 @@
         "healthy": true,
         "model": "deepseek-v4-flash:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 300,
@@ -2395,7 +2385,7 @@
         "healthy": true,
         "model": "mimo-v2.5:free",
         "provider": "token-harbor",
-        "used": 94
+        "used": 95
       },
       {
         "cap": 1000,
@@ -2523,7 +2513,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 192
+        "used": 193
       },
       {
         "cap": 200000,
@@ -2547,7 +2537,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 192
+        "used": 193
       },
       {
         "cap": 200000,
@@ -2845,9 +2835,9 @@
   },
   "recent_completions": [
     {
-      "age_sec": 3,
+      "age_sec": 14,
       "board_zh": "池优化",
-      "completed_at": "2026-12-08T23:31:00Z",
+      "completed_at": "2026-12-08T23:33:15Z",
       "completed_by": "cloud-script-migration",
       "completed_by_zh": "云脚本迁移",
       "completed_ts_source": "result.txt",
@@ -2857,9 +2847,9 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 28,
+      "age_sec": 121,
       "board_zh": "池优化",
-      "completed_at": "2026-12-08T23:30:35Z",
+      "completed_at": "2026-12-08T23:31:28Z",
       "completed_by": "security",
       "completed_by_zh": "安全",
       "completed_ts_source": "result.txt",
@@ -2869,7 +2859,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 172,
+      "age_sec": 317,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T23:28:12Z",
       "completed_by": "float",
@@ -2881,7 +2871,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 896,
+      "age_sec": 1041,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T23:16:08Z",
       "completed_by": "cloud-script-migration",
@@ -2893,7 +2883,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 942,
+      "age_sec": 1087,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T23:15:22Z",
       "completed_by": "cloud-script-migration",
@@ -2905,7 +2895,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 3731,
+      "age_sec": 3877,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T22:28:52Z",
       "completed_by": null,
@@ -2917,7 +2907,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 18581,
+      "age_sec": 18727,
       "board_zh": "空间数据",
       "completed_at": "2026-12-08T18:21:22Z",
       "completed_by": "cloud-script-migration",
@@ -2929,7 +2919,7 @@
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 42318,
+      "age_sec": 42463,
       "board_zh": "运维",
       "completed_at": "2026-12-08T11:45:46Z",
       "completed_by": null,
@@ -2941,7 +2931,7 @@
       "workstream": "operations"
     },
     {
-      "age_sec": 57050,
+      "age_sec": 57195,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T07:40:13Z",
       "completed_by": null,
@@ -2953,7 +2943,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 64100,
+      "age_sec": 64245,
       "board_zh": "池优化",
       "completed_at": "2026-12-08T05:42:43Z",
       "completed_by": null,
@@ -2973,7 +2963,7 @@
   },
   "workers": {
     "by_model": {
-      "token-harbor/mimo-v2.5:free": 4
+      "token-harbor/mimo-v2.5:free": 2
     },
     "running": [
       {
@@ -2985,23 +2975,13 @@
         "model": "token-harbor/mimo-v2.5:free",
         "pid": 21514,
         "title": "[code] [boss-accept]  Transactional board-event outbox + per-cycle reconciliatio"
-      },
-      {
-        "model": "token-harbor/mimo-v2.5:free",
-        "pid": 22536,
-        "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
-      },
-      {
-        "model": "token-harbor/mimo-v2.5:free",
-        "pid": 22537,
-        "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
       }
     ],
-    "total": 4
+    "total": 2
   },
   "workers_detail": [
     {
-      "count": 4,
+      "count": 2,
       "model": "token-harbor/mimo-v2.5:free"
     }
   ],
@@ -3015,16 +2995,6 @@
       "model": "token-harbor/mimo-v2.5:free",
       "pid": 21514,
       "title": "[code] [boss-accept]  Transactional board-event outbox + per-cycle reconciliatio"
-    },
-    {
-      "model": "token-harbor/mimo-v2.5:free",
-      "pid": 22536,
-      "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
-    },
-    {
-      "model": "token-harbor/mimo-v2.5:free",
-      "pid": 22537,
-      "title": "[code] [boss-accept]  Sol front-station fallback + silence alarm (eradication ru"
     }
   ],
   "workstreams": {
@@ -3087,7 +3057,7 @@
     "pool-optimization": {
       "escalation": {
         "exists": true,
-        "latest": "- key=378903e22138"
+        "latest": "- key=6d109e66fdaf"
       },
       "status": {
         "exists": true,
