@@ -1,9 +1,27 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-09T06:18:05Z",
+  "generated_at": "2026-12-09T08:13:04Z",
   "round": "ai-quota-refresh",
   "findings": [
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi",
+      "providerName": "额度变化 · 复旦 MOSS (MOSI)：新增 MOSS-Live-1.1 实时音视频对话模型限时免费（0 积分/分钟），公布 6 折优惠预计 12 月 14 日恢复原价，并明确跨模型共享 RPM 70、RPD 30,000 限流指标。",
+      "changeText": "validity：两款 MOSS-VL 视觉模型限时 0 积分，官方未公布截止日 → 三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；API 限时 6 折优惠预计于 12 月 14 日恢复原价计费 free_models：**限时免费 0 积分**：`moss-vl-1.0`（Beta，文本指令和图片／视频转为文本，`POST /v1/responses`）、`moss-vl-realtime-1.0`（Beta，连续图片帧和文本转为增量文本，WebSocket `/v1/realtime`）、**Nex-N2.6 API 计费**：自 2026-11-25 21:00（北京时间）起按量计费；价格页目前列为六折价：输入（未命中缓存）¥0.48/百万 Tokens＝9.60 积分、输入（命中缓存）¥0.138/百万 Tokens＝2.76 积分、输出 ¥1.68/百万 Tokens＝33.60 积分，实际按积分结算。、**实时交互 MOSS-Live-1.0（六折）**：语音通话 ¥0.15/分钟＝3 积分/分钟（原价 ¥0.25/分钟）；视频通话 ¥0.24/分钟＝4.80 积分/分钟（原价 ¥0.40/分钟），WebSocket `/v1/realtime`、**其他付费模型**：TTS",
+      "changeDate": "Wed, 09 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#40-fireworks-ai",
+      "providerName": "额度变化 · Fireworks AI：限时免费训练活动由 Muse Glimmer 30B 变更为 Inkling 2 Small 与 GLM-5.3-Flash，活动截至 1 月 7 日，免绑信用卡。",
+      "changeText": "validity：Muse Glimmer 30B 免费训练活动截至 2026 年 12 月 7 日 → Inkling 2 Small 与 GLM-5.3-Flash 免费训练活动截至 1 月 7 日 free_models：`Muse Glimmer 30B` —— SFT（监督微调）、DPO（直接偏好优化）和 RL（强化学习）训练限时免费 → `Inkling 2 Small` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练，免绑信用卡、`GLM-5.3-Flash` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练，免绑信用卡 tier_caveats：活动覆盖 Muse Glimmer 30B 的训练。推理（含评测调用）另计费。 → 活动覆盖 Inkling 2 Small 与 GLM-5.3-Flash 的训练。推理调用按 Serverless 规则另计费。",
+      "changeDate": "Wed, 09 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#52-inferencenet",
+      "providerName": "额度变化 · Inference.net：Inference.net 业务全面转型为 Serverless LLM API 平台，采用按量付费与 Inference Pass 订阅制（$20/月起），页面无任何免费额度或免费模型。",
+      "changeText": "free_quota：**$0 免费档给的是观测额度，不是推理额度**：含 **100 万 Gateway 请求**（指 LLM 流量的 tracing/trace 上报）、**30 req/min**、**1 seat**、**14 天数据留存**；官方 ToS 原文「To use non-free aspects of the Service, you must provide ... at least one (1) current, valid payment card」——免费档不需信用卡 → 无免费额度：全面转向按量计费（Pay-as-you-go）及 Inference Pass 订阅（$20/月起），未提供免费层或新用户试用赠额。 free_models：**无免费推理模型**：100 万请求是 Gateway 的观测/追踪请求配额（Tracing spans），不是模型调用次数、要跑推理需先付费购买 **Deploy**（专用 GPU 部署自己的模型），再通过 `api.inference.net/v1` 调用；官方示例的 model 字段是 `acme-corp/my-model` 这类**自部署模型路径**、付费档 Growth 为 $250/月，含 **$50 one-time opening credit**（一次性，**不属于免费档**） → **无免费",
+      "changeDate": "Wed, 09 Dec 2026 00:00:00 +0000"
+    },
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#46-morph-labs",
       "providerName": "额度变化 · Morph Labs：首页新增 Amazon Ergo Abliterated 托管模型 morph-ergo-abliterated（$2.00 输入 / $0.06 缓存 / $6.00 输出每 1M，需审批），并在首页下",
@@ -21,12 +39,6 @@
       "providerName": "额度变化 · Cohere：文档正式明确三类 API Key：注册默认分配的 Trial Key 免费但受限（每月 1,000 次）；另设免费的 Evaluation Key，享有与 Production Key 相同的速率限制，需联系销售",
       "changeText": "promotions：Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min；生产 key 按量计费 → Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min。另提供免费 Evaluation Key（与生产级限速相同，需联系 sales@cohere.com 申请）；生产 key 按量计费 tier_caveats：**Trial Key 明令禁止生产 / 商业用途**（官方原文 “not permitted to be used for production or commercial purposes”）；商用需升级生产 key（按量计费）、Trial Key（以及新 Chat 模型变体的 Prod key）每月总计限制 **1,000 次 API 调用**、Trial 速率限制：Chat 各模型 20 req/min，Rerank 10 req/m",
       "changeDate": "Sat, 05 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi",
-      "providerName": "额度变化 · 复旦 MOSS (MOSI)：MOSS-Live-1.0 实时交互模型已按语音通话和视频通话分档计费：语音通话 ¥0.15/分钟（3 积分/分钟），视频通话 ¥0.24/分钟（4.80 积分/分钟），均为六折价。",
-      "changeText": "free_models：**限时免费 0 积分**：`moss-vl-1.0`（Beta，文本指令和图片／视频转为文本，`POST /v1/responses`）、`moss-vl-realtime-1.0`（Beta，连续图片帧和文本转为增量文本，WebSocket `/v1/realtime`）、**Nex-N2.6 API 计费**：自 2026-11-25 21:00（北京时间）起按量计费。官方六折价每百万 token 为输入 ¥0.48（缓存命中 ¥0.138）、输出 ¥1.68，实际按积分结算。、**其他付费模型**：实时交互 MOSS-Live-1.0 当前标价 ¥0.15/分钟＝3 积分/分钟，官方公告自 12 月 4 日 12:00（北京时间）起区分语音／视频计费（分档价格以届时模型页为准）；TTS 系列 MOSS-TTS-2.0-Flash-Preview / moss-tts-1.5-flash / moss-tts-1.0-pro / moss-ttsd-1.0 / moss-voice-generator-1.0（¥1.20/万字符＝24 积分/万字符）；转写 moss-transcribe-diarize-pro（¥1.20/小时＝24 积分/小时）；文生图 moss-image-base-1.0 / moss-image-sft-1.0（低分辨率 ¥0",
-      "changeDate": "Fri, 04 Dec 2026 00:00:00 +0000"
     },
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#42-nebius-token-factory--ai-cloud",
@@ -123,31 +135,19 @@
       "providerName": "额度变化 · 云知声 Token Hub：U Plan 限时升级折扣由 5 折（低至 29.5 元/月）调整为 7 折（低至 41.3 元/月），Free 档免费权益与模型清单未变。",
       "changeText": "promotions：页面顶部横幅标注：U Plan 正式上线，Free 档免费领，套餐升级限时 5 折，低至 29.5 元/月；U2-Flash、U2-Med 超耐用，ASR、TTS、OCR 模型权益免费送。 → 页面顶部横幅标注：U Plan 正式上线，Free 档免费领，套餐升级限时 7 折，低至 41.3 元/月；U2-Flash、U2-Med 超耐用，ASR、TTS、OCR 模型权益免费送。",
       "changeDate": "Sat, 21 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#86-nango-第三方集成--api-连接",
-      "providerName": "额度变化 · Nango：免费档本身未变，但官方页面新增了「Startup program」限时活动：符合资格的初创最高可获 $10,000 Nango credits，并可免费使用 Growth add-on 六个月。",
-      "changeText": "tier_caveats：免费档的 10 小时计算是**集成同步算力**，不是模型 token、Pay-as-you-go 档为 $50/月 → 免费档的 10 小时计算是**集成同步算力**，不是模型 token、Pay-as-you-go 档为 $50/月，含每月 $50 credits、Startup program（限时、需资格审核）：YC 批次或合作 VC portfolio 可获 $10,000 usage credits；融资 $1M–$10M …",
-      "changeDate": "Sat, 21 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#1-deepseek-深度求索",
-      "providerName": "额度变化 · DeepSeek：更新 Search 与 Fetch API 计费规则：模型调用触发的服务端搜索与网页抓取工具本身免收调用费，改为仅按 Token 计费，API 计费单位改为每 1,000 次成功请求 5 元",
-      "changeText": "promotions：实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：搜… → 实行**峰谷定价**（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8.0/4.0、缓存命中 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中 0.30/0.15。**周边 API 计费**：S…",
-      "changeDate": "Fri, 20 Nov 2026 00:00:00 +0000"
     }
   ],
   "findingsCount": 22,
   "no_change": false,
   "warnings": [
-    "fetch: feed[4] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
-    "fetch: feed[8] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[14] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[7] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
+    "fetch: feed[11] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
+    "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
+    "fetch: feed[17] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
     "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
+    "fetch: feed[27] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
     "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -179,8 +179,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 商汤日日新 Token Plan：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -193,7 +192,7 @@
     },
     "changesFeed": {
       "ok": true,
-      "items": 98
+      "items": 101
     }
   },
   "pool": {
@@ -243,9 +242,8 @@
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": false,
-      "chars": 0,
-      "error": "Remote end closed connection without response"
+      "ok": true,
+      "chars": 24
     }
   ],
   "judged": true,
