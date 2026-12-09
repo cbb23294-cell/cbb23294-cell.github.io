@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-09T02:05:06Z",
+  "generated_at": "2026-12-09T03:53:05Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -179,7 +179,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
@@ -197,7 +197,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
@@ -237,7 +237,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "商汤日日新 Token Plan",
