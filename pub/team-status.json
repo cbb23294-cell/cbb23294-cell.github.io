@@ -1,6 +1,6 @@
 {
   "activity": {
-    "activity_generated_at": "2026-12-09T12:46:56Z",
+    "activity_generated_at": "2026-12-09T12:49:26Z",
     "empty_reasons": {
       "claimed_now": null,
       "recent_completions": null,
@@ -10,15 +10,22 @@
   "admin_cycles": [
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": null,
+      "claimed_count": 1,
+      "current_task": {
+        "claimed_at": "2026-12-09T12:48:43Z",
+        "claimed_by": "cloud-script-migration-seat-1-8429-6d94648d",
+        "claimed_by_zh": "云脚本迁移 席位8429",
+        "claimed_for": "43秒",
+        "task_id": "clou-031",
+        "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…"
+      },
+      "cycle_started_at": "2026-12-09T12:48:43Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "43秒",
+      "elapsed_sec": 43,
+      "last_cycle_ended": "2026-12-09T12:49:01Z",
       "name_zh": "云脚本迁移",
-      "state": "idle",
+      "state": "running",
       "workstream": "cloud-script-migration"
     },
     {
@@ -28,14 +35,14 @@
         "claimed_at": "2026-12-09T12:44:28Z",
         "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
         "claimed_by_zh": "池优化 席位4734",
-        "claimed_for": "2分钟",
+        "claimed_for": "4分钟",
         "task_id": "pool-116",
         "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…"
       },
       "cycle_started_at": "2026-12-09T12:41:16Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "5分钟",
-      "elapsed_sec": 340,
+      "elapsed": "8分钟",
+      "elapsed_sec": 490,
       "last_cycle_ended": "2026-12-09T12:45:25Z",
       "name_zh": "池优化",
       "state": "running",
@@ -43,33 +50,40 @@
     },
     {
       "active_jobs": 0,
-      "claimed_count": 0,
-      "current_task": null,
-      "cycle_started_at": null,
-      "cycle_started_source": null,
-      "elapsed": null,
-      "elapsed_sec": null,
-      "last_cycle_ended": null,
+      "claimed_count": 1,
+      "current_task": {
+        "claimed_at": "2026-12-09T12:49:24Z",
+        "claimed_by": "security-seat-1-8623-8ff56041",
+        "claimed_by_zh": "安全 席位8623",
+        "claimed_for": "2秒",
+        "task_id": "secu-023",
+        "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…"
+      },
+      "cycle_started_at": "2026-12-09T12:49:24Z",
+      "cycle_started_source": "oldest open claim",
+      "elapsed": "2秒",
+      "elapsed_sec": 2,
+      "last_cycle_ended": "2026-12-09T12:49:22Z",
       "name_zh": "安全",
-      "state": "idle",
+      "state": "running",
       "workstream": "security"
     },
     {
       "active_jobs": 0,
-      "claimed_count": 1,
+      "claimed_count": 3,
       "current_task": {
-        "claimed_at": "2026-12-09T12:40:58Z",
-        "claimed_by": "operations-seat-1-1880-caa16123",
-        "claimed_by_zh": "运维 席位1880",
-        "claimed_for": "5分钟",
-        "task_id": "oper-053",
-        "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…"
+        "claimed_at": "2026-12-09T12:48:39Z",
+        "claimed_by": "operations-seat-1-8378-70ce3b31",
+        "claimed_by_zh": "运维 席位8378",
+        "claimed_for": "47秒",
+        "task_id": "oper-056",
+        "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…"
       },
       "cycle_started_at": "2026-12-09T12:40:58Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "5分钟",
-      "elapsed_sec": 358,
-      "last_cycle_ended": "2026-12-09T12:44:56Z",
+      "elapsed": "8分钟",
+      "elapsed_sec": 508,
+      "last_cycle_ended": "2026-12-09T12:49:11Z",
       "name_zh": "运维",
       "state": "running",
       "workstream": "operations"
@@ -78,18 +92,18 @@
       "active_jobs": 0,
       "claimed_count": 3,
       "current_task": {
-        "claimed_at": "2026-12-09T12:46:22Z",
+        "claimed_at": "2026-12-09T12:49:25Z",
         "claimed_by": "spaces-data-seat-1-7910-c118d68d",
         "claimed_by_zh": "空间数据 席位7910",
-        "claimed_for": "34秒",
+        "claimed_for": "1秒",
         "task_id": "spac-032",
         "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…"
       },
       "cycle_started_at": "2026-12-08T18:06:17Z",
       "cycle_started_source": "oldest open claim",
-      "elapsed": "18小时40分",
-      "elapsed_sec": 67239,
-      "last_cycle_ended": "2026-12-09T12:45:47Z",
+      "elapsed": "18小时43分",
+      "elapsed_sec": 67389,
+      "last_cycle_ended": "2026-12-09T12:48:41Z",
       "name_zh": "空间数据",
       "state": "running",
       "workstream": "spaces-data"
@@ -110,16 +124,28 @@
   ],
   "boards": [
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "云脚本迁移",
+          "claimed_age_sec": 43,
+          "claimed_at": "2026-12-09T12:48:43Z",
+          "claimed_by": "cloud-script-migration-seat-1-8429-6d94648d",
+          "claimed_by_zh": "云脚本迁移 席位8429",
+          "claimed_for": "43秒",
+          "task_id": "clou-031",
+          "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+          "workstream": "cloud-script-migration"
+        }
+      ],
       "done": 29,
-      "escalation_latest": "2026-12-09T05:15:42Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=3719…",
+      "escalation_latest": "blocked-file: out/task-031/BLOCKED.md",
       "name_zh": "云脚本迁移",
       "next_open": [
         "[inputs: llm-workers/fleet_supervisor.py, llm-workers/supervisor-jobs.js…",
         "[inputs: fleet-ops/ruling-20261209-full-audit.md…"
       ],
       "open": 2,
-      "status_updated": "2026-12-09T12:39:06Z",
+      "status_updated": "2026-12-09T12:49:01Z",
       "total": 31,
       "workstream": "cloud-script-migration"
     },
@@ -127,66 +153,66 @@
       "claimed_now": [
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 340,
+          "claimed_age_sec": 490,
           "claimed_at": "2026-12-09T12:41:16Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "5分钟",
+          "claimed_for": "8分钟",
           "task_id": "pool-133",
           "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 289,
+          "claimed_age_sec": 439,
           "claimed_at": "2026-12-09T12:42:07Z",
           "claimed_by": "security",
           "claimed_by_zh": "安全",
-          "claimed_for": "4分钟",
+          "claimed_for": "7分钟",
           "task_id": "pool-135",
           "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 148,
+          "claimed_age_sec": 298,
           "claimed_at": "2026-12-09T12:44:28Z",
           "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
           "claimed_by_zh": "池优化 席位4734",
-          "claimed_for": "2分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-108",
           "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 148,
+          "claimed_age_sec": 298,
           "claimed_at": "2026-12-09T12:44:28Z",
           "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
           "claimed_by_zh": "池优化 席位4734",
-          "claimed_for": "2分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-112",
           "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 148,
+          "claimed_age_sec": 298,
           "claimed_at": "2026-12-09T12:44:28Z",
           "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
           "claimed_by_zh": "池优化 席位4734",
-          "claimed_for": "2分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-114",
           "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
           "workstream": "pool-optimization"
         },
         {
           "board_zh": "池优化",
-          "claimed_age_sec": 148,
+          "claimed_age_sec": 298,
           "claimed_at": "2026-12-09T12:44:28Z",
           "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
           "claimed_by_zh": "池优化 席位4734",
-          "claimed_for": "2分钟",
+          "claimed_for": "4分钟",
           "task_id": "pool-116",
           "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
           "workstream": "pool-optimization"
@@ -206,7 +232,19 @@
       "workstream": "pool-optimization"
     },
     {
-      "claimed_now": [],
+      "claimed_now": [
+        {
+          "board_zh": "安全",
+          "claimed_age_sec": 2,
+          "claimed_at": "2026-12-09T12:49:24Z",
+          "claimed_by": "security-seat-1-8623-8ff56041",
+          "claimed_by_zh": "安全 席位8623",
+          "claimed_for": "2秒",
+          "task_id": "secu-023",
+          "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+          "workstream": "security"
+        }
+      ],
       "done": 19,
       "escalation_latest": "blocked-file: out/task-018/BLOCKED.md",
       "name_zh": "安全",
@@ -216,7 +254,7 @@
         "[judgment] [inputs: fleet-ops/ruling-20261206-eradication-1204.md]…"
       ],
       "open": 4,
-      "status_updated": "2026-12-09T12:39:48Z",
+      "status_updated": "2026-12-09T12:48:59Z",
       "total": 23,
       "workstream": "security"
     },
@@ -224,13 +262,35 @@
       "claimed_now": [
         {
           "board_zh": "运维",
-          "claimed_age_sec": 358,
+          "claimed_age_sec": 508,
           "claimed_at": "2026-12-09T12:40:58Z",
           "claimed_by": "operations-seat-1-1880-caa16123",
           "claimed_by_zh": "运维 席位1880",
-          "claimed_for": "5分钟",
+          "claimed_for": "8分钟",
           "task_id": "oper-053",
           "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 60,
+          "claimed_at": "2026-12-09T12:48:26Z",
+          "claimed_by": "float",
+          "claimed_by_zh": "机动",
+          "claimed_for": "60秒",
+          "task_id": "oper-054",
+          "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+          "workstream": "operations"
+        },
+        {
+          "board_zh": "运维",
+          "claimed_age_sec": 47,
+          "claimed_at": "2026-12-09T12:48:39Z",
+          "claimed_by": "operations-seat-1-8378-70ce3b31",
+          "claimed_by_zh": "运维 席位8378",
+          "claimed_for": "47秒",
+          "task_id": "oper-056",
+          "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
           "workstream": "operations"
         }
       ],
@@ -243,7 +303,7 @@
         "[inputs: fleet-ops/study-20261208-proactive-detection.md] Proactive…"
       ],
       "open": 10,
-      "status_updated": "2026-12-09T12:41:47Z",
+      "status_updated": "2026-12-09T12:47:39Z",
       "total": 56,
       "workstream": "operations"
     },
@@ -251,33 +311,33 @@
       "claimed_now": [
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 67239,
+          "claimed_age_sec": 67389,
           "claimed_at": "2026-12-08T18:06:17Z",
           "claimed_by": "cloud-script-migration",
           "claimed_by_zh": "云脚本迁移",
-          "claimed_for": "18小时40分",
+          "claimed_for": "18小时43分",
           "task_id": "spac-029",
           "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
           "workstream": "spaces-data"
         },
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 34,
-          "claimed_at": "2026-12-09T12:46:22Z",
+          "claimed_age_sec": 1,
+          "claimed_at": "2026-12-09T12:49:25Z",
           "claimed_by": "spaces-data-seat-1-7910-c118d68d",
           "claimed_by_zh": "空间数据 席位7910",
-          "claimed_for": "34秒",
+          "claimed_for": "1秒",
           "task_id": "spac-031",
           "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
           "workstream": "spaces-data"
         },
         {
           "board_zh": "空间数据",
-          "claimed_age_sec": 34,
-          "claimed_at": "2026-12-09T12:46:22Z",
+          "claimed_age_sec": 1,
+          "claimed_at": "2026-12-09T12:49:25Z",
           "claimed_by": "spaces-data-seat-1-7910-c118d68d",
           "claimed_by_zh": "空间数据 席位7910",
-          "claimed_for": "34秒",
+          "claimed_for": "1秒",
           "task_id": "spac-032",
           "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
           "workstream": "spaces-data"
@@ -300,121 +360,165 @@
   "claimed_now": [
     {
       "board_zh": "空间数据",
-      "claimed_age_sec": 67239,
+      "claimed_age_sec": 67389,
       "claimed_at": "2026-12-08T18:06:17Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "18小时40分",
+      "claimed_for": "18小时43分",
       "task_id": "spac-029",
       "title": "Deal pipeline publish repair: GitHub 409 blocks publish, judge rounds…",
       "workstream": "spaces-data"
     },
     {
       "board_zh": "运维",
-      "claimed_age_sec": 358,
+      "claimed_age_sec": 508,
       "claimed_at": "2026-12-09T12:40:58Z",
       "claimed_by": "operations-seat-1-1880-caa16123",
       "claimed_by_zh": "运维 席位1880",
-      "claimed_for": "5分钟",
+      "claimed_for": "8分钟",
       "task_id": "oper-053",
       "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
       "workstream": "operations"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 340,
+      "claimed_age_sec": 490,
       "claimed_at": "2026-12-09T12:41:16Z",
       "claimed_by": "cloud-script-migration",
       "claimed_by_zh": "云脚本迁移",
-      "claimed_for": "5分钟",
+      "claimed_for": "8分钟",
       "task_id": "pool-133",
       "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 289,
+      "claimed_age_sec": 439,
       "claimed_at": "2026-12-09T12:42:07Z",
       "claimed_by": "security",
       "claimed_by_zh": "安全",
-      "claimed_for": "4分钟",
+      "claimed_for": "7分钟",
       "task_id": "pool-135",
       "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 148,
+      "claimed_age_sec": 298,
       "claimed_at": "2026-12-09T12:44:28Z",
       "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
       "claimed_by_zh": "池优化 席位4734",
-      "claimed_for": "2分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-108",
       "title": "[inputs: llm-workers/tasks/pool-optimization/manager_watch.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 148,
+      "claimed_age_sec": 298,
       "claimed_at": "2026-12-09T12:44:28Z",
       "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
       "claimed_by_zh": "池优化 席位4734",
-      "claimed_for": "2分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-112",
       "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 148,
+      "claimed_age_sec": 298,
       "claimed_at": "2026-12-09T12:44:28Z",
       "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
       "claimed_by_zh": "池优化 席位4734",
-      "claimed_for": "2分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-114",
       "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
       "workstream": "pool-optimization"
     },
     {
       "board_zh": "池优化",
-      "claimed_age_sec": 148,
+      "claimed_age_sec": 298,
       "claimed_at": "2026-12-09T12:44:28Z",
       "claimed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
       "claimed_by_zh": "池优化 席位4734",
-      "claimed_for": "2分钟",
+      "claimed_for": "4分钟",
       "task_id": "pool-116",
       "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
       "workstream": "pool-optimization"
     },
     {
+      "board_zh": "运维",
+      "claimed_age_sec": 60,
+      "claimed_at": "2026-12-09T12:48:26Z",
+      "claimed_by": "float",
+      "claimed_by_zh": "机动",
+      "claimed_for": "60秒",
+      "task_id": "oper-054",
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "运维",
+      "claimed_age_sec": 47,
+      "claimed_at": "2026-12-09T12:48:39Z",
+      "claimed_by": "operations-seat-1-8378-70ce3b31",
+      "claimed_by_zh": "运维 席位8378",
+      "claimed_for": "47秒",
+      "task_id": "oper-056",
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "operations"
+    },
+    {
+      "board_zh": "云脚本迁移",
+      "claimed_age_sec": 43,
+      "claimed_at": "2026-12-09T12:48:43Z",
+      "claimed_by": "cloud-script-migration-seat-1-8429-6d94648d",
+      "claimed_by_zh": "云脚本迁移 席位8429",
+      "claimed_for": "43秒",
+      "task_id": "clou-031",
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "cloud-script-migration"
+    },
+    {
+      "board_zh": "安全",
+      "claimed_age_sec": 2,
+      "claimed_at": "2026-12-09T12:49:24Z",
+      "claimed_by": "security-seat-1-8623-8ff56041",
+      "claimed_by_zh": "安全 席位8623",
+      "claimed_for": "2秒",
+      "task_id": "secu-023",
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "security"
+    },
+    {
       "board_zh": "空间数据",
-      "claimed_age_sec": 34,
-      "claimed_at": "2026-12-09T12:46:22Z",
+      "claimed_age_sec": 1,
+      "claimed_at": "2026-12-09T12:49:25Z",
       "claimed_by": "spaces-data-seat-1-7910-c118d68d",
       "claimed_by_zh": "空间数据 席位7910",
-      "claimed_for": "34秒",
+      "claimed_for": "1秒",
       "task_id": "spac-031",
       "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
       "workstream": "spaces-data"
     },
     {
       "board_zh": "空间数据",
-      "claimed_age_sec": 34,
-      "claimed_at": "2026-12-09T12:46:22Z",
+      "claimed_age_sec": 1,
+      "claimed_at": "2026-12-09T12:49:25Z",
       "claimed_by": "spaces-data-seat-1-7910-c118d68d",
       "claimed_by_zh": "空间数据 席位7910",
-      "claimed_for": "34秒",
+      "claimed_for": "1秒",
       "task_id": "spac-032",
       "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
       "workstream": "spaces-data"
     }
   ],
-  "content_latest_at": "2026-12-09T12:45:27Z",
+  "content_latest_at": "2026-12-09T12:49:01Z",
   "escalations_human": {
     "cloud-script-migration": {
-      "dropped_hash_keys": 438,
+      "dropped_hash_keys": 439,
       "exists": true,
-      "latest": "2026-12-09T05:15:42Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=3719…"
+      "latest": "blocked-file: out/task-031/BLOCKED.md"
     },
     "float": {
       "dropped_hash_keys": 208,
@@ -442,12 +546,13 @@
       "latest": "runner exit: 1"
     }
   },
-  "generated_at": "2026-12-09T12:46:57Z",
-  "generated_at_utc": "2026-12-09T12:46:57Z",
+  "generated_at": "2026-12-09T12:49:26Z",
+  "generated_at_utc": "2026-12-09T12:49:26Z",
   "live_pi_workers": {
     "by_model": {
       "apifuli-2/codex-auto-review": 2,
-      "apifuli/codex-auto-review": 6
+      "apifuli/codex-auto-review": 10,
+      "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict": 2
     },
     "running": [
       {
@@ -489,9 +594,39 @@
         "model": "apifuli/codex-auto-review",
         "pid": 7937,
         "title": "[code] [boss-accept]  捡漏扫描逐源产出账与发布面龄事件 (task spac-031) [est:50m] [plan:out/spac-"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8336,
+        "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8337,
+        "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8401,
+        "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8402,
+        "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+      },
+      {
+        "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+        "pid": 8834,
+        "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
+      },
+      {
+        "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+        "pid": 8835,
+        "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
       }
     ],
-    "total": 8
+    "total": 14
   },
   "managers": [
     {
@@ -1245,7 +1380,7 @@
         "healthy": true,
         "model": "nvidia-deepseek-v4-1-flash-nvfp4",
         "provider": "packet-ai",
-        "used": 0
+        "used": 6
       },
       {
         "cap": 300,
@@ -1277,7 +1412,7 @@
         "healthy": true,
         "model": "deepseek-ai-deepseek-v4-1-flash-1017-b300",
         "provider": "packet-ai",
-        "used": 0
+        "used": 8
       },
       {
         "cap": 300,
@@ -1437,7 +1572,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 452
+        "used": 455
       },
       {
         "cap": 200000,
@@ -1445,7 +1580,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 442
+        "used": 444
       },
       {
         "cap": 200000,
@@ -1453,7 +1588,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 541
+        "used": 544
       },
       {
         "cap": 200000,
@@ -1461,7 +1596,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 509
+        "used": 513
       },
       {
         "cap": 200000,
@@ -1469,7 +1604,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 474
+        "used": 476
       },
       {
         "cap": 200000,
@@ -1477,7 +1612,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 479
+        "used": 481
       },
       {
         "cap": 200000,
@@ -1517,7 +1652,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -1525,7 +1660,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -1533,7 +1668,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -1541,7 +1676,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -1549,7 +1684,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -1557,7 +1692,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 300,
@@ -2449,7 +2584,7 @@
         "healthy": true,
         "model": "nvidia-deepseek-v4-1-flash-nvfp4",
         "provider": "packet-ai",
-        "used": 0
+        "used": 6
       },
       {
         "cap": 300,
@@ -2481,7 +2616,7 @@
         "healthy": true,
         "model": "deepseek-ai-deepseek-v4-1-flash-1017-b300",
         "provider": "packet-ai",
-        "used": 0
+        "used": 8
       },
       {
         "cap": 300,
@@ -2641,7 +2776,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-9",
-        "used": 452
+        "used": 455
       },
       {
         "cap": 200000,
@@ -2649,7 +2784,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-2",
-        "used": 442
+        "used": 444
       },
       {
         "cap": 200000,
@@ -2657,7 +2792,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-10",
-        "used": 541
+        "used": 544
       },
       {
         "cap": 200000,
@@ -2665,7 +2800,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "xingchi-opus",
-        "used": 509
+        "used": 513
       },
       {
         "cap": 200000,
@@ -2673,7 +2808,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai",
-        "used": 474
+        "used": 476
       },
       {
         "cap": 200000,
@@ -2681,7 +2816,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "omniai-2",
-        "used": 479
+        "used": 481
       },
       {
         "cap": 200000,
@@ -2721,7 +2856,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -2729,7 +2864,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -2737,7 +2872,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -2745,7 +2880,7 @@
         "healthy": true,
         "model": "codex-auto-review",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -2753,7 +2888,7 @@
         "healthy": true,
         "model": "gpt-6.1-sol",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 200000,
@@ -2761,7 +2896,7 @@
         "healthy": true,
         "model": "gpt-6.2-sol",
         "provider": "apifuli-2",
-        "used": 1673
+        "used": 1729
       },
       {
         "cap": 300,
@@ -2963,9 +3098,69 @@
   },
   "recent_completions": [
     {
-      "age_sec": 68,
+      "age_sec": 3,
+      "board_zh": "安全",
+      "completed_at": "2026-12-09T12:49:22Z",
+      "completed_by": "security-seat-1-8623-8ff56041",
+      "completed_by_zh": "安全 席位8623",
+      "completed_ts_source": "result.txt",
+      "task_id": "secu-023",
+      "task_no": 23,
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "security"
+    },
+    {
+      "age_sec": 14,
+      "board_zh": "运维",
+      "completed_at": "2026-12-09T12:49:11Z",
+      "completed_by": "operations-seat-1-1880-caa16123",
+      "completed_by_zh": "运维 席位1880",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-053",
+      "task_no": 53,
+      "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 24,
+      "board_zh": "云脚本迁移",
+      "completed_at": "2026-12-09T12:49:01Z",
+      "completed_by": "cloud-script-migration-seat-1-8429-6d94648d",
+      "completed_by_zh": "云脚本迁移 席位8429",
+      "completed_ts_source": "result.txt",
+      "task_id": "clou-031",
+      "task_no": 31,
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "cloud-script-migration"
+    },
+    {
+      "age_sec": 44,
       "board_zh": "空间数据",
-      "completed_at": "2026-12-09T12:45:47Z",
+      "completed_at": "2026-12-09T12:48:41Z",
+      "completed_by": "spaces-data-seat-1-7910-c118d68d",
+      "completed_by_zh": "空间数据 席位7910",
+      "completed_ts_source": "result.txt",
+      "task_id": "spac-031",
+      "task_no": 31,
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "spaces-data"
+    },
+    {
+      "age_sec": 81,
+      "board_zh": "运维",
+      "completed_at": "2026-12-09T12:48:04Z",
+      "completed_by": "float",
+      "completed_by_zh": "机动",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-054",
+      "task_no": 54,
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 82,
+      "board_zh": "空间数据",
+      "completed_at": "2026-12-09T12:48:03Z",
       "completed_by": "spaces-data-seat-1-7910-c118d68d",
       "completed_by_zh": "空间数据 席位7910",
       "completed_ts_source": "result.txt",
@@ -2975,7 +3170,19 @@
       "workstream": "spaces-data"
     },
     {
-      "age_sec": 91,
+      "age_sec": 105,
+      "board_zh": "运维",
+      "completed_at": "2026-12-09T12:47:40Z",
+      "completed_by": "operations-seat-1-8378-70ce3b31",
+      "completed_by_zh": "运维 席位8378",
+      "completed_ts_source": "result.txt",
+      "task_id": "oper-056",
+      "task_no": 56,
+      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
+      "workstream": "operations"
+    },
+    {
+      "age_sec": 241,
       "board_zh": "池优化",
       "completed_at": "2026-12-09T12:45:25Z",
       "completed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
@@ -2987,31 +3194,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 91,
-      "board_zh": "空间数据",
-      "completed_at": "2026-12-09T12:45:24Z",
-      "completed_by": "spaces-data-seat-1-7910-c118d68d",
-      "completed_by_zh": "空间数据 席位7910",
-      "completed_ts_source": "result.txt",
-      "task_id": "spac-031",
-      "task_no": 31,
-      "title": "[inputs: fleet-ops/ruling-20261209-full-audit.md…",
-      "workstream": "spaces-data"
-    },
-    {
-      "age_sec": 119,
-      "board_zh": "运维",
-      "completed_at": "2026-12-09T12:44:56Z",
-      "completed_by": "operations-seat-1-1880-caa16123",
-      "completed_by_zh": "运维 席位1880",
-      "completed_ts_source": "result.txt",
-      "task_id": "oper-053",
-      "task_no": 53,
-      "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
-      "workstream": "operations"
-    },
-    {
-      "age_sec": 261,
+      "age_sec": 411,
       "board_zh": "池优化",
       "completed_at": "2026-12-09T12:42:34Z",
       "completed_by": "security",
@@ -3023,7 +3206,7 @@
       "workstream": "pool-optimization"
     },
     {
-      "age_sec": 287,
+      "age_sec": 437,
       "board_zh": "池优化",
       "completed_at": "2026-12-09T12:42:08Z",
       "completed_by": "cloud-script-migration",
@@ -3032,54 +3215,6 @@
       "task_id": "pool-133",
       "task_no": 133,
       "title": "[inputs: fleet-ops/ruling-20261209-chronic-starvation.md…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 406,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-09T12:40:09Z",
-      "completed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
-      "completed_by_zh": "池优化 席位4734",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-116",
-      "task_no": 116,
-      "title": "[inputs: llm-workers/proxy.py, fleet-ops/datapack-20261207-extract-craft…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 420,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-09T12:39:56Z",
-      "completed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
-      "completed_by_zh": "池优化 席位4734",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-114",
-      "task_no": 114,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/manager.py…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 431,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-09T12:39:44Z",
-      "completed_by": "pool-optimization-seat-1-4734-9ff3e4dc",
-      "completed_by_zh": "池优化 席位4734",
-      "completed_ts_source": "result.txt",
-      "task_id": "pool-112",
-      "task_no": 112,
-      "title": "[inputs: llm-workers/proxy.py, llm-workers/control.json…",
-      "workstream": "pool-optimization"
-    },
-    {
-      "age_sec": 46412,
-      "board_zh": "池优化",
-      "completed_at": "2026-12-08T23:53:23Z",
-      "completed_by": null,
-      "completed_by_zh": null,
-      "completed_ts_source": "done",
-      "task_id": "pool-131",
-      "task_no": 131,
-      "title": "[inputs: llm-workers/board_store.py, llm-workers/event_stream.jsonl…",
       "workstream": "pool-optimization"
     }
   ],
@@ -3092,7 +3227,8 @@
   "workers": {
     "by_model": {
       "apifuli-2/codex-auto-review": 2,
-      "apifuli/codex-auto-review": 6
+      "apifuli/codex-auto-review": 10,
+      "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict": 2
     },
     "running": [
       {
@@ -3134,18 +3270,52 @@
         "model": "apifuli/codex-auto-review",
         "pid": 7937,
         "title": "[code] [boss-accept]  捡漏扫描逐源产出账与发布面龄事件 (task spac-031) [est:50m] [plan:out/spac-"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8336,
+        "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8337,
+        "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8401,
+        "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+      },
+      {
+        "model": "apifuli/codex-auto-review",
+        "pid": 8402,
+        "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+      },
+      {
+        "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+        "pid": 8834,
+        "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
+      },
+      {
+        "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+        "pid": 8835,
+        "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
       }
     ],
-    "total": 8
+    "total": 14
   },
   "workers_detail": [
     {
-      "count": 6,
+      "count": 10,
       "model": "apifuli/codex-auto-review"
     },
     {
       "count": 2,
       "model": "apifuli-2/codex-auto-review"
+    },
+    {
+      "count": 2,
+      "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict"
     }
   ],
   "workers_running": [
@@ -3188,20 +3358,50 @@
       "model": "apifuli/codex-auto-review",
       "pid": 7937,
       "title": "[code] [boss-accept]  捡漏扫描逐源产出账与发布面龄事件 (task spac-031) [est:50m] [plan:out/spac-"
+    },
+    {
+      "model": "apifuli/codex-auto-review",
+      "pid": 8336,
+      "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+    },
+    {
+      "model": "apifuli/codex-auto-review",
+      "pid": 8337,
+      "title": "[code] [boss-accept]  常设全范围对账 v1：退出码分类聚合与差分聚合与覆盖清单 (task oper-054) [est:60m] [pl"
+    },
+    {
+      "model": "apifuli/codex-auto-review",
+      "pid": 8401,
+      "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+    },
+    {
+      "model": "apifuli/codex-auto-review",
+      "pid": 8402,
+      "title": "[code] [boss-accept]  标题号与 store 实号对齐清查（一次性） (task oper-056) [est:40m] [plan:out"
+    },
+    {
+      "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+      "pid": 8834,
+      "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
+    },
+    {
+      "model": "packet-ai/nvidia-deepseek-v4-1-flash-nvfp4#strict",
+      "pid": 8835,
+      "title": "[code] [boss-accept]  探测器证明制与隔离演练包：事件链审计与双故障注入 (task secu-023) [est:60m] [plan:o"
     }
   ],
   "workstreams": {
     "cloud-script-migration": {
       "escalation": {
         "exists": true,
-        "latest": "2026-12-09T05:15:42Z ALERT pub_stale trigger=pub kind=publish_leg file=vps-deals.json local_state=fresh local_age_sec=3719 primary_state=stale primary_age_sec=25707 github_state=stale github_age_sec=25707 threshold_sec=21600 action=1) check the InstaBox publish leg for this file (tick/queue timer) is running; 2) check the primary publish host is reachable from InstaBox (the 2026-11-22 abuse lock froze endpoint A); 3) re-run publish-only from the local payload (no refetch, no re-judge); 4) re-check that both published copies serve a generatedAt newer than the local payload."
+        "latest": "- key=4c1f1ec52a8e"
       },
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-09T12:39:06Z"
+        "tasks_open": 1,
+        "tasks_total": 1,
+        "updated": "2026-12-09T12:49:01Z"
       },
       "tasks": {
         "done": 29,
@@ -3213,7 +3413,7 @@
           },
           {
             "full": true,
-            "title": "[code] [boss-accept] [inputs: fleet-ops/ruling-20261209-full-audit.md, fleet-ops/ledger-20261209-full-audit.md, llm-workers/supervisor-jobs.json] 实例对账落地与无注册副实例定案 (task clou-031) [est:50m] [plan:out/clou-031/plan.json] | 落地裁定 A-6 迁移线部分与 E 集群迁移域差分：实例对账以宿主机加实例标识加代次加采样时点四元组为准，未注册副实例清零。点名对象：迁移线副实例已连跑 18 轮、每轮报实例无注册条目——本任务与运营线二选一定案（补注册在役，或退役登记），不许第三种悬置；定案结果写回登记并入常设对账的实例差分。跨线（运营线退出码分类）以接单确认才算落实。 | selftest: 未注册副实例 0（在役有注册或退役有登记）；实例对账四元组逐项可核；定案结论留痕并入差分。复查：2026-12-15。"
+            "title": "[code] [boss-accept] [inputs: fleet-ops/ruling-20261209-full-audit.md, fleet-ops/ledger-20261209-full-audit.md, llm-workers/supervisor-jobs.json] 实例对账落地与无注册副实例定案 (task clou-031) [est:50m] [plan:out/clou-031/plan.json] | 落地裁定 A-6 迁移线部分与 E 集群迁移域差分：实例对账以宿主机加实例标识加代次加采样时点四元组为准，未注册副实例清零。点名对象：迁移线副实例已连跑 18 轮、每轮报实例无注册条目——本任务与运营线二选一定案（补注册在役，或退役登记），不许第三种悬置；定案结果写回登记并入常设对账的实例差分。跨线（运营线退出码分类）以接单确认才算落实。 | selftest: 未注册副实例 0（在役有注册或退役有登记）；实例对账四元组逐项可核；定案结论留痕并入差分。复查：2026-12-15。 (claimed-by cloud-script-migration-seat-1-8429-6d94648d 2026-12-09T12:48:43Z)"
           }
         ],
         "open": 2
@@ -3229,7 +3429,7 @@
         "tasks_done": 0,
         "tasks_open": 1,
         "tasks_total": 1,
-        "updated": "2026-12-09T12:41:47Z"
+        "updated": "2026-12-09T12:47:39Z"
       },
       "tasks": {
         "done": 46,
@@ -3291,9 +3491,9 @@
       "status": {
         "exists": true,
         "tasks_done": 0,
-        "tasks_open": 0,
-        "tasks_total": 0,
-        "updated": "2026-12-09T12:39:48Z"
+        "tasks_open": 1,
+        "tasks_total": 1,
+        "updated": "2026-12-09T12:48:59Z"
       },
       "tasks": {
         "done": 19,
