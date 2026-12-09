@@ -1,18 +1,23 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T20:02:11Z",
+  "generatedAt": "2026-12-09T21:23:11Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：2 个实查通过、11 个未核对，7 个仅端点可达，首轮基准",
+  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，7 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
       "slug": "simular-box",
-      "checked": false,
-      "status": null,
-      "statusLabel": null,
-      "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "simular-box-key/box_status: exit 1: error: MCP returned HTTP 503; the operation was not replayed; simular-box-key/usage: exit 1: error: MCP returned HTTP 503; the operation was not replayed"
+      "checked": true,
+      "status": "wait",
+      "statusLabel": "hibernated · 已连接",
+      "specUpdates": [
+        {
+          "label": "镜像",
+          "value": "sbxdesk:v40（最新 sbxdesk:v41，可升级）"
+        }
+      ],
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
@@ -146,15 +151,15 @@
     }
   ],
   "resultCount": 13,
-  "checkedCount": 2,
+  "checkedCount": 3,
   "connectorStatus": [
     {
       "slug": "simular-box",
-      "ok": false,
-      "checked": false,
-      "note": "simular-box-key/box_status: exit 1: error: MCP returned HTTP 503; the operation was not replayed; simular-box-key/usage: exit 1: error: MCP returned HTTP 503; the operation was not replayed",
-      "checkType": "none",
-      "checkNote": "simular-box-key/box_status: exit 1: error: MCP returned HTTP 503; the operation was not replayed; simular-box-key/usage: exit 1: error: MCP returned HTTP 503; the operation was not replayed"
+      "ok": true,
+      "checked": true,
+      "note": "Account data returned by simular-box-key/box_status, simular-box-key/usage.",
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
