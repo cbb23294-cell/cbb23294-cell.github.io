@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-10T10:37:35Z",
+  "generatedAt": "2026-12-10T12:43:43Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，6 个仅端点可达，首轮基准",
+  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，7 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
@@ -13,7 +13,7 @@
       "specUpdates": [
         {
           "label": "镜像",
-          "value": "sbxdesk:v40（最新 sbxdesk:v41，可升级）"
+          "value": "sbxdesk:v40（最新 sbxdesk:v42，可升级）"
         }
       ],
       "checkType": "account",
@@ -47,8 +47,8 @@
       "status": null,
       "statusLabel": null,
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
     },
     {
       "slug": "cloady",
@@ -171,11 +171,11 @@
     },
     {
       "slug": "google-colab",
-      "ok": false,
+      "ok": true,
       "checked": false,
-      "note": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout",
-      "checkType": "none",
-      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
+      "note": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked.",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
     },
     {
       "slug": "cloady",
