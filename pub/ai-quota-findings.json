@@ -1,22 +1,23 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-10T14:46:55Z",
+  "generated_at": "2026-12-10T16:45:53Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
-      "guid": "refresh-2026-12-10-no-change",
+      "guid": "refresh-2026-12-11-no-change",
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
-      "changeDate": "2026-12-10"
+      "changeDate": "2026-12-11"
     }
   ],
   "findingsCount": 1,
   "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 111063 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(49152 bytes read, 143831 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "verify: 页面抓取失败 商汤日日新 Token Plan：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
@@ -29,12 +30,12 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(81920 bytes read, 111063 more expected)"
+      "error": "IncompleteRead(49152 bytes read, 143831 more expected)"
     }
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
@@ -79,8 +80,9 @@
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": true,
-      "chars": 24
+      "ok": false,
+      "chars": 0,
+      "error": "Remote end closed connection without response"
     }
   ],
   "judged": true,
