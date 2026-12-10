@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-10T16:45:53Z",
+  "generated_at": "2026-12-10T18:48:05Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -14,10 +14,9 @@
   "findingsCount": 1,
   "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(49152 bytes read, 143831 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(65536 bytes read, 127447 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 商汤日日新 Token Plan：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -30,7 +29,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(49152 bytes read, 143831 more expected)"
+      "error": "IncompleteRead(65536 bytes read, 127447 more expected)"
     }
   },
   "pool": {
@@ -80,9 +79,8 @@
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": false,
-      "chars": 0,
-      "error": "Remote end closed connection without response"
+      "ok": true,
+      "chars": 24
     }
   ],
   "judged": true,
