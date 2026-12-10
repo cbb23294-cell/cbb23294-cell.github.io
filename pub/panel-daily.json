@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-10T08:38:34Z",
+  "generatedAt": "2026-12-10T10:37:35Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，7 个仅端点可达，首轮基准",
+  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，6 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
@@ -47,8 +47,8 @@
       "status": null,
       "statusLabel": null,
       "specUpdates": [],
-      "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
+      "checkType": "none",
+      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
     },
     {
       "slug": "cloady",
@@ -171,11 +171,11 @@
     },
     {
       "slug": "google-colab",
-      "ok": true,
+      "ok": false,
       "checked": false,
-      "note": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked.",
-      "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
+      "note": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout",
+      "checkType": "none",
+      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
     },
     {
       "slug": "cloady",
