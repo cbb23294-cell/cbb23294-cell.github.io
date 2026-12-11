@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-11T01:23:00Z",
+  "generatedAt": "2026-12-11T03:19:00Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：2 个实查通过、11 个未核对，5 个仅端点可达，首轮基准",
+  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，6 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
       "slug": "simular-box",
-      "checked": false,
-      "status": null,
-      "statusLabel": null,
+      "checked": true,
+      "status": "wait",
+      "statusLabel": "absent · 已连接",
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "simular-box-key/usage: timeout after 60s"
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
@@ -96,8 +96,8 @@
       "status": null,
       "statusLabel": null,
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked."
     },
     {
       "slug": "free-hosting",
@@ -146,15 +146,15 @@
     }
   ],
   "resultCount": 13,
-  "checkedCount": 2,
+  "checkedCount": 3,
   "connectorStatus": [
     {
       "slug": "simular-box",
-      "ok": false,
-      "checked": false,
-      "note": "simular-box-key/usage: timeout after 60s",
-      "checkType": "none",
-      "checkNote": "simular-box-key/usage: timeout after 60s"
+      "ok": true,
+      "checked": true,
+      "note": "Account data returned by simular-box-key/box_status, simular-box-key/usage.",
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
@@ -206,11 +206,11 @@
     },
     {
       "slug": "uppcoder",
-      "ok": false,
+      "ok": true,
       "checked": false,
-      "note": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout",
-      "checkType": "none",
-      "checkNote": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout"
+      "note": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked.",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked."
     },
     {
       "slug": "free-hosting",
