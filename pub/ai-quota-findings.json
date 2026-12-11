@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-11T15:23:33Z",
+  "generated_at": "2026-12-11T15:35:42Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -9,21 +9,14 @@
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
       "changeDate": "2026-12-11"
-    },
-    {
-      "guid": "refresh-2026-12-11-google-gemini",
-      "providerName": "谷歌 Gemini",
-      "changeText": "模型清单：上次巡检记录未列出 Gemini 4 Hydrogen → 本次官方定价页已列出 Gemini 4 Hydrogen（gemini-4-hydrogen），并提供 AI Studio 入口。前值依据：free-llm-intel 变更日志中 2026-12-11 的 Google Gemini 最新模型记录；后值依据：Google 官方 Gemini Developer API 定价页（https://ai.google.dev/pricing）的“Gemini 4 Hydrogen”小节。仅确认相对记录新增的模型条目；所给页面在模型描述处截断，不能确认其免费层资格、免费额度或实际发布日期。",
-      "changeDate": "2026-12-11"
     }
   ],
-  "findingsCount": 2,
-  "no_change": false,
+  "findingsCount": 1,
+  "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(163840 bytes read, 31572 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(147456 bytes read, 47956 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response",
-    "verify: 页面抓取失败 商汤日日新 Token Plan：IncompleteRead(15918 bytes read, 739 more expected)"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -36,7 +29,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(163840 bytes read, 31572 more expected)"
+      "error": "IncompleteRead(147456 bytes read, 47956 more expected)"
     }
   },
   "pool": {
@@ -81,14 +74,13 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": false,
-      "chars": 0,
-      "error": "IncompleteRead(15918 bytes read, 739 more expected)"
+      "ok": true,
+      "chars": 24
     }
   ],
   "judged": true,
