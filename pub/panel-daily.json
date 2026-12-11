@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-11T15:23:09Z",
+  "generatedAt": "2026-12-11T15:35:17Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：1 个实查通过、12 个未核对，7 个仅端点可达，首轮基准",
+  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，7 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
       "slug": "simular-box",
-      "checked": false,
-      "status": null,
-      "statusLabel": null,
+      "checked": true,
+      "status": "wait",
+      "statusLabel": "absent · 已连接",
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "simular-box-key/box_status: exit 1: error: MCP request did not complete; check any write before retrying"
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
@@ -47,12 +47,21 @@
     },
     {
       "slug": "cloady",
-      "checked": false,
-      "status": null,
-      "statusLabel": null,
-      "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "cloady/listWorkspaces: exit 1: error: MCP request did not complete; check any write before retrying"
+      "checked": true,
+      "status": "ok",
+      "statusLabel": "已连接可用",
+      "specUpdates": [
+        {
+          "label": "工作区",
+          "value": "1 个 · 0 个应用"
+        },
+        {
+          "label": "费用",
+          "value": "$0.00 / 月"
+        }
+      ],
+      "checkType": "account",
+      "checkNote": "Account data returned by cloady/getMe, cloady/listWorkspaces."
     },
     {
       "slug": "kaggle",
@@ -137,15 +146,15 @@
     }
   ],
   "resultCount": 13,
-  "checkedCount": 1,
+  "checkedCount": 3,
   "connectorStatus": [
     {
       "slug": "simular-box",
-      "ok": false,
-      "checked": false,
-      "note": "simular-box-key/box_status: exit 1: error: MCP request did not complete; check any write before retrying",
-      "checkType": "none",
-      "checkNote": "simular-box-key/box_status: exit 1: error: MCP request did not complete; check any write before retrying"
+      "ok": true,
+      "checked": true,
+      "note": "Account data returned by simular-box-key/box_status, simular-box-key/usage.",
+      "checkType": "account",
+      "checkNote": "Account data returned by simular-box-key/box_status, simular-box-key/usage."
     },
     {
       "slug": "openrouter",
@@ -165,11 +174,11 @@
     },
     {
       "slug": "cloady",
-      "ok": false,
-      "checked": false,
-      "note": "cloady/listWorkspaces: exit 1: error: MCP request did not complete; check any write before retrying",
-      "checkType": "none",
-      "checkNote": "cloady/listWorkspaces: exit 1: error: MCP request did not complete; check any write before retrying"
+      "ok": true,
+      "checked": true,
+      "note": "Account data returned by cloady/getMe, cloady/listWorkspaces.",
+      "checkType": "account",
+      "checkNote": "Account data returned by cloady/getMe, cloady/listWorkspaces."
     },
     {
       "slug": "kaggle",
