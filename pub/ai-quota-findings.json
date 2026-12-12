@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-12T01:10:44Z",
+  "generated_at": "2026-12-12T03:26:59Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -129,15 +129,9 @@
       "providerName": "额度变化 · OpenAI：API 定价页更新 GPT-6.2 系列模型（gpt-6.2-astra 与 gpt-6.2-sol），API 仍无免费模型层并全量按需付费",
       "changeText": "free_models：**API 无免费模型层**，当前代际均按量付费：旗舰 `GPT-6 Astra`（$10/$50 每百万 token）、`GPT-5.6 Sol/Terra/Luna`；最低价 `gpt-5-nano`（$0.05/$0.40）；`text-embedding-3-small` 仍在售 → **API 无免费模型层**，当前代际均按量付费：最新代际 `gpt-6.2-astra`（$8.00/$40.00 每百万 token）、`gpt-6.2-sol`（$2.00/$10.00）；上一代 `gpt-6-astra`（$10.00/$50.00）、`gpt-6.1-sol`（$2.00/$10.00）；Flex 模式含 `gpt-6.1-terra`（$0.50/$2.50）及 `gpt-6-luna`（$0.05/$0.25）",
       "changeDate": "Thu, 26 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-12-google-gemini",
-      "providerName": "谷歌 Gemini",
-      "changeText": "模型清单新增：上次巡检未记录 Gemini 4 Hydrogen → 当前官方定价页已列出 Gemini 4 Hydrogen（gemini-4-hydrogen），并提供 AI Studio 试用入口。对比依据：free-llm-intel 变更日志中 2026-12-11 的 Gemini 记录；官方依据：Google AI Studio 定价页（https://ai.google.dev/pricing）。所给页面在该模型介绍处截断，未展示免费层状态或免费额度，不能据此认定该模型免费；此处仅报告相对巡检记录新增的模型。",
-      "changeDate": "2026-12-12"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 21,
   "no_change": false,
   "warnings": [
     "fetch: feed[8] duplicate guid 'https://github.com/rockbenben/free-llm-intel#40-fireworks-ai' dropped (kept first)",
