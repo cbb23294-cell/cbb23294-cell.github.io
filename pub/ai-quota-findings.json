@@ -1,184 +1,26 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-12T17:51:53Z",
+  "generated_at": "2026-12-12T19:54:49Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#2-通义千问-阿里云",
-      "providerName": "额度变化 · 通义千问 Qwen：官方免费额度页的「已下架免费额度」列表已包含档案中作为示例的 qwen-max、qwen3.7-max、qwen-plus 等，因此需更新 free_models 示例并说明下架状态。",
-      "changeText": "free_models：`qwen-max` / `qwen3.7-max` 等大语言模型、多模态、向量、语音、视觉模型 —— 大部分模型**独立享有 100 万 Token** 免费额度，**有效期 90 天**，快照版本与最新版本额度独立计算，仅抵扣实时推理 → `qwen3.8-max` 等文本与代码、多模态、图像、视频、音频、向量、重排模型 —— 大部分模型**独立享有 100 万 Token** 免费额度，有效期 **90 天**（开通时已发布的模型自账号开通日起算，开通后新上线的模型自发布日起算），快照版本与不带日期的最新版本额度独立计算，仅抵扣实时推理、`qwen-max`、`qwen3.7-max`、`qwen-plus` 等已下架免费额度的模型 —— 新用户**不再获得**该模型免费额度，已发放给老用户的额度仍可继续使用至到期或耗尽，具体以权益页面显示为准",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#34-cloudflare-workers-ai",
-      "providerName": "额度变化 · Cloudflare Workers AI：新增 System One 系列模型（clef 与 clairic 系列）独立限速 500 RPM",
-      "changeText": "tier_caveats：免费额度是账号级 **每日 10,000 Neurons 共享总额度**（不是每模型各 1 万），所有限额每日 00:00 UTC 重置；超额按 $0.011 / 1,000 Neurons 计费，需开通 Workers Paid、Text Generation 模型默认限速 300 请求/分钟；要求付费计费方式的模型按账户、按模型限速，Workers Paid 为 20 请求/分钟，预付 AI Gateway credits 为 50 请求/分钟、免费层主要面向 Workers 平台内调用；Neurons 换算随模型不同 → 免费额度是账号级 **每日 10,000 Neurons 共享总额度**（不是每模型各 1 万），所有限额每日 00:00 UTC 重置；超额按 $0.011 / 1,000 Neurons 计费，需开通 Workers Paid、限速按任务类型划分：Text Generation 模型默认限速 300 请求/分钟；System One 模型（clef、clairic 系列）限速 500 请求/分钟；要求付费计费方式的模型按账户、按模型限速，Workers Paid 为 20 请求/分钟，预付 AI Gateway credits 为 50 请求/分钟、免费层主要面向 Workers 平台内调用；Neurons 换算随模型不同",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#38-cerebras-inference-晶圆级推理",
-      "providerName": "额度变化 · Cerebras：新增上线 Inkling 2 Small 模型（评估可用至 2027 年 1 月 13 日），Free Trial 层支持 15 RPM / 30K uncached TPM，单请求限 2 张图片。",
-      "changeText": "free_models：**`gpt-oss-120b`** —— Free Trial 层限额 **5 RPM / 30K uncached TPM（90K total TPM）/ 1M TPH / 1M TPD**、**`qwen-3.8-27b`** —— Free Trial 层限额 **300 RPM / 150K uncached TPM（临时提升至 750K total TPM）/ 无小时与每日限制**；单请求限 2 张图片、10 MiB 请求载荷、Llama 模型已不在公共目录（旧“永久免费 Developer Tier / 30 RPM / 60K TPM”说法均已过时） → **`inkling-2-small`** —— Free Trial 层限额 **15 RPM / 30K uncached TPM（150K total TPM）/ 1M TPH / 1M TPD**；单请求限 2 张图片、10 MiB 请求载荷（评估可用至 2027 年 1 月 13 日）、**`gpt-oss-120b`** —— Free Trial 层限额 **5 RPM / 30K uncached TPM（90K total TPM）/ 1M TPH / 1M TPD**、**`qwen-3.8-27b`** —— Free Trial 层限额 **300 RPM / 150",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#52-inferencenet",
-      "providerName": "额度变化 · Inference.net：订阅方案更新为 Inference Pass（$20/月起），原 $9/月方案下线；新增首笔付款赠送 $5 迎新额度的促销活动，平台依然无免充值免费额度。",
-      "changeText": "free_quota：无免费额度：全面转向按量计费（Pay-as-you-go）及月度订阅（$9/月起含 $10 额度），未提供免费层或新用户试用赠额。 → 无免费额度：全面转向按量计费（Pay-as-you-go）及月度订阅（Inference Pass $20/月起），未提供常设免费层或免充值试用赠额。 free_models：**无免费推理模型**：平台接入 70+ 开源与前沿模型，全部实行按量付费或需订阅月度方案（$9/月起）调用 → **无免费推理模型**：平台接入 70+ 开源与前沿模型，全部实行按量付费或需订阅月度方案 Inference Pass（$20/月起）调用 promotions：Growth 档含 $50 一次性开户赠金；免费档本身无额外活动。 → 首充活动：首次符合资格的付款可获赠 $5 迎新赠金（Get $5 welcome credit on your first eligible payment）；无免费档额外活动。",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#11-科大讯飞星火-spark-api",
-      "providerName": "额度变化 · 科大讯飞星火：Spark-X2.5-4B 迭代升级为 Spark-X2.6-4B 并维持限时免费与1M上下文，旗舰模型更新为 Spark-X2.6。",
-      "changeText": "free_quota：**无独立注册赠金**；Spark-X2.5-1.7B 标明“免费”，Spark-X2.5-4B 标明“限时免费”，Spark Lite 等模型在产品页支持“免费领取” → **无独立注册赠金**；Spark-X2.5-1.7B 标明“免费”，Spark-X2.6-4B 标明“限时免费”，产品页支持“免费领取” free_models：**Spark-X2.5-1.7B** —— 官方定价标明“免费”，1.7B级端侧通用语言Dense模型（1M上下文），需在产品页点击“免费领取”、**Spark-X2.5-4B** —— 官方定价标明“限时免费”，4B级端侧通用语言Dense模型（1M上下文），需在产品页点击“免费领取”、**Spark Lite** —— 官方提供产品页“免费领取”入口（文本生成多语言8k） → **Spark-X2.5-1.7B** —— 官方定价标明“免费”，1.7B级端侧通用语言Dense模型（1M上下文），需在产品页点击“免费领取”、**Spark-X2.6-4B** —— 官方定价标明“限时免费”，4B级端侧通用语言Dense模型（1M上下文），需在产品页点击“免费领取” tier_caveats：免费额度需在产品页手动点击“免费领取”后使用，非注册自动到账、Spark-X2.5-4B 标注为“限时免费”，存在活动到期转收费风险、旗",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#51-inceptionlabs",
-      "providerName": "额度变化 · InceptionLabs：官方宣布 Mercury API 正在逐步关停，服务保持完全可用至 2026 年 12 月 28 日，此后将无法访问服务及平台数据。",
-      "changeText": "validity：官方文档未载明免费额度的有效期 → Mercury API 正在逐步关停下线，服务保持完全可用至 2026 年 12 月 28 日，该日期后将无法访问服务及数据 tier_caveats：1 亿 tokens 的**有效期官方文档未载明**，也未说明是否按月重置，按一次性到账规划用量、免费额度对应 Mercury 系列模型；超出后需到 Billing 添加付款方式按量计费（Mercury 3 上线 50% 折扣价：输入 $0.10 / 输出 $0.35 每百万 tokens） → Mercury API 正在逐步关停（wind-down），服务保持完全可用至 2026 年 12 月 28 日，之后将无法再访问服务或平台数据、1 亿 tokens 未说明是否按月重置，按一次性到账规划用量、免费额度对应 Mercury 系列模型；超出后需到 Billing 添加付款方式按量计费（Mercury 3 优惠价：输入 $0.10 / 输出 $0.35 每百万 tokens）",
-      "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#28-google-gemini-google-ai-studio",
-      "providerName": "额度变化 · Google Gemini：限速页新增 Gemini Transcribe 1 与 Gemini Transcribe Live 1 的免费层限速，免费模型清单需补充这两款。",
-      "changeText": "free_models：`Gemini 3.x Flash`、`Gemma 4`、Gemini Embedding 系列 —— **免费层可用**，多数模型官方不公开逐模型限额，调用前以 AI Studio 的 Rate Limit 页为准、`Gemini Decision 1` —— **免费层可用**：200 RPM / 50,000 TPM / 10,000 RPD（Decisions API；不支持 Batch API）、`gemini-4-live` —— **免费层可用**（Gemini Live API）：**TPM 65,000**，RPM / RPD 官方标注 Not set、`gemini-4-live-translate` —— **免费层可用**（Gemini Live API / Live Translate）：**TPM 20,000**，RPM / RPD 官方标注 Not set、`Gemini 4 Carbon`、`Gemini 4 Argon`、`Gemini 4 Neon`、`Genie 4`、`Gemini 3.1 Pro Preview`、`Gemini Omni Flash` (`gemini-omni-1.2-flash`) 与 Nano Banana 图像系列 —— **无免费层**（Free tier 明确标注 Not availa",
-      "changeDate": "Fri, 11 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#40-fireworks-ai",
-      "providerName": "额度变化 · Fireworks AI：官方定价页移除了免费训练「无需信用卡」的表述，更新计费与前置条件说明",
-      "changeText": "free_models：`Inkling 2 Small` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练，免绑信用卡、`GLM-5.3-Flash` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练，免绑信用卡 → `Inkling 2 Small` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练、`GLM-5.3-Flash` —— 训练限时免费，支持通过 Coding Agent 或 Serverless Training API 训练 preconditions：参加免费训练无需绑定信用卡。常规 Serverless 推理需添加付款方式并预充值。 → 常规服务采用预付费积分制，使用时扣减额度。官方定价页已移除免费训练「免信用卡」的说明。",
-      "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#50-anyscale",
-      "providerName": "额度变化 · Anyscale：官网首页注册赠额宣传调整为最高 $500 Credits（对应 KubeRay 专项额度），原 pricing 页的 KubeRay Connect 免费试用横幅已下线。",
-      "changeText": "free_quota：注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动附带额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5\"） → 主页标示最高可获 **$500 Credits**（原文：\"Get started with up to $500 credit\"）；定价页注册即送 **$100 Anyscale Credits**（原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5",
-      "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#71-lightning-ai-gpu-云--studio",
-      "providerName": "额度变化 · Lightning AI：官网移除了起步赠送的 30 credits / 50 GPU hours 说明，免费档仅保留 1 个需每 4 小时重启的免费 CPU Studio",
-      "changeText": "free_quota：Free $0 档：**起步最多 30 credits**（官方口径 “30 free credits gets you ~50 GPU hours on interruptible machines”）；1 个免费常驻 Studio（24/7 运行、每 4 小时需重启一次）；最多 2 席、2 张并发 GPU、50GB 持久存储、32 核 CPU Studio → Free $0 档：**无赠送算力 credits**；提供 1 个免费活跃 CPU Studio（Default CPU 16GB 免费，24/7 运行、每 4 小时需重启一次）；最多 2 席、50GB 持久存储、10GB 免费存储 validity：credits 为一次性起步额度，官方未公布其有效期与免费档结束日期；额度用尽后按秒计费 → 常设免费；免费 CPU Studio 每次会话上限 4 小时需手动重启 free_models：**无模型级免费层**——免费的是 GPU 算力：30 credits 起步额度，官方折算约 50 GPU 小时（interruptible 机器）、免费常驻 Studio —— 24/7 运行但**每 4 小时需重启一次**；Pro 及以上才不限会话时长 → **无模型级免费层与免费 GPU 额度** —— 免费权益仅为 1 个 Default (CPU) 16",
-      "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#44-ai21-labs",
-      "providerName": "额度变化 · AI21 Labs：官方定价页显示提供 7 天内有效的 $10 免费试用额度，无需信用卡，可用于 Jamba Mini 与 Jamba Large 模型。",
-      "changeText": "free_quota：原 AI21 Studio 的 $10／7 天 Jamba API 试用已失效。 → $10 免费试用额度 validity：对应的 Jamba API 已于 2026 年 8 月 9 日下线 → 7 天有效 free_models：**无可核实的 Studio 免费模型层**。AI21 已下线其托管的 Jamba API。 → `Jamba Mini` —— $10 试用额度（7 天有效），标准费率 $0.2/1M 输入、$0.4/1M 输出、`Jamba Large` —— $10 试用额度（7 天有效），标准费率 $2/1M 输入、$8/1M 输出 notes：AI21 Maestro API 和 File Library 同日下线。官方定价页仍提到免卡试用，但未说明可用端点及额度。 → 注册无需绑定信用卡。",
-      "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#43-stability-ai",
-      "providerName": "额度变化 · Stability AI：Pricing 页面所列的可用服务已从纯图像扩展到音频、3D、上采样和编辑；SD3.5 Flash 等新模型上架，开源许可名单也明确列出 Stable Audio 3.0 等模型；新账号仍赠送 25",
-      "changeText": "free_models：`Stable Diffusion 3.5 Large/Turbo/Medium` 及 Stable Image 系列（API）—— 调用可使用新账号 **25 免费积分**抵扣、**开源模型权重免费下载**：Community License 下年营收低于 **100 万美元** 的组织/个人可免费使用（含商用），超过需申请企业授权 → `Stable Image Ultra`（8 积分/次）、`Stable Diffusion 3.5 Large`（6.5 积分）、`Stable Diffusion 3.5 Large Turbo`（4 积分）、`Stable Diffusion 3.5 Medium`（3.5 积分）、`Stable Diffusion 3.5 Flash`（2.5 积分）、`Stable Image Core`（3 积分）、`SDXL 1.0`（0.9 积分起）—— 可用新账号 **25 免费积分**抵扣（1 积分 = $0.01）、`Stable Audio 3.0`（8 积分）、`Stable Audio 2.5`（8 积分）—— 音频生成同样按积分计费，可抵扣免费积分、`Stable Fast 3D`（10 积分）、`Stable Point Aware 3D`（4 积分）—— 3D 生成服务，按积分计费、上采样、编辑、控制类服",
-      "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi",
-      "providerName": "额度变化 · 复旦 MOSS (MOSI)：新增 MOSS-Live-1.1 实时音视频对话模型限时免费（0 积分/分钟），公布 6 折优惠预计 12 月 14 日恢复原价，并明确跨模型共享 RPM 70、RPD 30,000 限流指标。",
-      "changeText": "validity：两款 MOSS-VL 视觉模型限时 0 积分，官方未公布截止日 → 三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；API 限时 6 折优惠预计于 12 月 14 日恢复原价计费 free_models：**限时免费 0 积分**：`moss-vl-1.0`（Beta，文本指令和图片／视频转为文本，`POST /v1/responses`）、`moss-vl-realtime-1.0`（Beta，连续图片帧和文本转为增量文本，WebSocket `/v1/realtime`）、**Nex-N2.6 API 计费**：自 2026-11-25 21:00（北京时间）起按量计费；价格页目前列为六折价：输入（未命中缓存）¥0.48/百万 Tokens＝9.60 积分、输入（命中缓存）¥0.138/百万 Tokens＝2.76 积分、输出 ¥1.68/百万 Tokens＝33.60 积分，实际按积分结算。、**实时交互 MOSS-Live-1.0（六折）**：语音通话 ¥0.15/分钟＝3 积分/分钟（原价 ¥0.25/分钟）；视频通话 ¥0.24/分钟＝4.80 积分/分钟（原价 ¥0.40/分钟），WebSocket `/v1/realtime`、**其他付费模型**：TTS",
-      "changeDate": "Wed, 09 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#46-morph-labs",
-      "providerName": "额度变化 · Morph Labs：首页新增 Amazon Ergo Abliterated 托管模型 morph-ergo-abliterated（$2.00 输入 / $0.06 缓存 / $6.00 输出每 1M，需审批），并在首页下",
-      "changeText": "free_models：托管开源模型（OpenAI 兼容）：`morph-ergo`（Amazon Ergo，1.1T MoE、55B 激活、1M 上下文，推理不可关闭；$1.00 输入 / $0.03 缓存 / $3.00 输出每 1M）、`morph-kimik31`（Kimi K3.1 Pro，1M 上下文）、`morph-kimik3-abliterated`（Kimi K3.1 Pro Abliterated，1M，标注 Gated 需申请）、`morph-glm53-744b`（GLM-5.3 744B，1M）、`morph-glm53flash`（GLM-5.3-Flash，1M）、`morph-dsv41flash`、`morph-dsv41flash-1017`、`morph-dsv41flash-abliterated`（DeepSeek V4.1 Flash，1M，其中 Abliterated 标注 Gated 需申请） —— 免费层 **每月 200 次请求**（200 req free every month，按月重置）；另有 Ultra 订阅 **$200/月不限量** Kimi K3.1 与 DeepSeek V4.1 Flash、专用 API：Fast Apply `morph-v3-fast`（$0.80 输入 / $1.20 输出每 1M，262",
-      "changeDate": "Sun, 06 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#82-zed-编辑器--ai-托管额度",
-      "providerName": "额度变化 · Zed：Personal 免费档不再含 2,000 次编辑预测：官方定价页现只承诺编辑器永久免费 + 自带 Key / 外接 Agent 不限次，编辑预测为 Pro/Business 权益（试用期内不限次）。",
-      "changeText": "free_quota：**Personal 档 $0 forever**：定价页原文 “The next-generation code editor. Free forever. 2,000 accepted edit predictions Unlimited use with your API keys or external agents…”——内置模型免费额度为 **2,000 次被采纳的编辑预测**；自带 Key / 外接 Agent（Claude Agent、Codex CLI 等）不限次 → **Personal 档 $0 forever**：定价页原文 “The next-generation code editor. Free forever.” + “Unlimited use with your API keys or external agents like Claude Agent, Codex CLI, and more”——该档**不含** Zed 托管模型用量，也**不含**编辑预测额度（“Unlimited edit predictions” 属 Pro 与 Business 档）。新用户可走 Pro 14 天试用：$5 GPT-6 Luna 用量 + 不限次 accepted edit predictions，无需信用卡 free_models",
-      "changeDate": "Sun, 06 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#35-cohere",
-      "providerName": "额度变化 · Cohere：文档正式明确三类 API Key：注册默认分配的 Trial Key 免费但受限（每月 1,000 次）；另设免费的 Evaluation Key，享有与 Production Key 相同的速率限制，需联系销售",
-      "changeText": "promotions：Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min；生产 key 按量计费 → Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min。另提供免费 Evaluation Key（与生产级限速相同，需联系 sales@cohere.com 申请）；生产 key 按量计费 tier_caveats：**Trial Key 明令禁止生产 / 商业用途**（官方原文 “not permitted to be used for production or commercial purposes”）；商用需升级生产 key（按量计费）、Trial Key（以及新 Chat 模型变体的 Prod key）每月总计限制 **1,000 次 API 调用**、Trial 速率限制：Chat 各模型 20 req/min，Rerank 10 req/m",
-      "changeDate": "Sat, 05 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#42-nebius-token-factory--ai-cloud",
-      "providerName": "额度变化 · Nebius：更新 Promo Code 激活规则：≥$25 优惠码激活账单无需绑卡；低于 $25 或绑卡时首付改为扣款 $5 转入余额。",
-      "changeText": "free_quota：**无自动赠送额度**：绑卡时扣款 **$25 并转为账户余额**（最低首付，**非赠送**；官方注册文档原文）；免费额度仅通过不定期 **promo code** 活动发放（官方原文 “You can receive a promo code from Nebius as part of a special offer”） → **无自动赠送额度**：常规注册无免费额度（常规首充最低门槛为 $25）；免费额度仅通过官方活动 **promo code** 发放。持有 **$25 或以上** promo code 可直接激活账单且**无需绑卡**；低于 $25 的 promo code 则需绑卡并首充 $5 转入余额 preconditions：注册 Nebius 账户并绑卡（$25 扣款转余额） → 注册 Nebius 账户；若持有 ≥$25 的 promo code 无需绑卡即可激活，常规使用或持有 <$25 promo code 需绑卡",
-      "changeDate": "Fri, 04 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#33-openrouter-模型统一网关",
-      "providerName": "额度变化 · OpenRouter：限速文档补全了高日限的触发门槛：表格阈值为 $10 credits，官方称实际从阈值下浮 1 credit（9 credits）起即按每日 1,000 次档计算。",
-      "changeText": "free_quota：免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；购满 10 credits 可将免费模型日限从 50 次提升至 1,000 次 → 免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；免费模型 **20 RPM、每日 50 次**，累计购买满 10 credits（表格阈值）后日限升至 1,000 次；官方说明为吸收凑整与充值手续费，实际自阈值下浮 1 credit（即 9 credits）起就按更高日限计 free_models：免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累计购买至少 $10 credits）。失败请求同样计入每日上限。、`openrouter/free` 从符合请求能力要求的可用免费模型中随机选择。需要指定模型时，从当前目录选独立的 `:free` 条目。 → 免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累",
-      "changeDate": "Thu, 03 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#81-kiro-aws-背景-agentic-ide",
-      "providerName": "额度变化 · Kiro：Kiro Free 每月 50 credits、可用开源权重模型 + Claude Sonnet 4.5 的规则未变，但官方页面列出的开源权重模型阵容已更新为 Kimi K3、DeepSeek 3.2、MiniMax",
-      "changeText": "free_models：开源权重模型 —— Qwen3 Coder Next、DeepSeek 3.2、MiniMax M2.1 等（Free 档可用）、Claude Sonnet 4.5 —— Free 档限量可用 → Kimi K3、DeepSeek 3.2、MiniMax M2.5、GLM-5、Qwen3 Coder Next 等开源权重模型 —— Free 档可用，原文仅注明 “with limits”，未给出具体次数或速率、Claude Sonnet 4.5 —— Free 档限量可用（原文 “with limits”）",
-      "changeDate": "Tue, 01 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#57-parallel-web-api-数据--搜索-api",
-      "providerName": "额度变化 · Parallel Web API：只有 Scale 付费档的 Search/Extract 限速从 1,500 次/分钟提高到 3,000 次/分钟；Build 档每月 5,000 次免费请求、$5 月度和最高 $80 注册赠",
-      "changeText": "tier_caveats：免费额度只覆盖请求量、不计 token 深度：Build 档 Search/Extract 限速 600 次/分钟，Decisions API 600 次/分钟，Task API 2,000 次/分钟（Scale 档 Search/Extract 提至 1,500 次/分钟，不含 Turbo）、用量单价按档位上浮：Task API 起步 $5 / 1k 次成功运行、Responses API 起步 $10 / 1k 次成功请求，官方称 starting price，深度研究场景消耗很快、$80 注册赠金与 $250 startup credits 随时可能调整，以官方定价页为准 → 免费额度只覆盖请求量、不计 token 深度：Build 档的 Search/Extract 限速为 600 次/分钟，Decisions API 为 600 次/分钟，Task API 为 2,000 次/分钟；Scale 付费档的 Search/Extract 限速提高到 3,000 次/分钟，其中 Turbo 模式 Search 不含在 Search 提额内，Extract API 也按 3,000 次/分钟计算、用量单价按档位上调：Task API 起步 $5 / 1k 次成功运行，Responses API 起步 $10 / 1k 次成功请求，官方称 starting",
-      "changeDate": "Tue, 01 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#3-智谱-glm",
-      "providerName": "额度变化 · 智谱 AI GLM：官方定价页与特惠专区重新公示新用户注册专享「2000万免费Tokens资源包」及「120次图像和视频资源包」。",
-      "changeText": "free_quota：新用户资源包**以注册后控制台到账为准**：历史官方页曾写「注册得 2000 万 Tokens」，但**现行定价页与特惠区已不再公示该数额**（2026-11-03 复核，只看到 7 折付费资源包与邀请奖励）；免费模型本身不需要资源包 → 新用户注册专享：赠送 **2000 万免费 Tokens 资源包**与 **120 次图像和视频资源包**（定价页及特惠区已恢复官方公示）；`glm-4.7-flash` 与 `glm-4.6v-flash` 等基础模型本身长期 0 元免费调用，无需消耗资源包 tier_caveats：**版本代差**：0 元只覆盖 4.x 代，最新一代 5.x（GLM-5.3 / GLM-5.3-Flash）全部收费；想要最新模型只能付费（新用户资源包是否到账以控制台为准）、**限速按模型独立设置且数值不公开**：官方速率限制文档未给统一 RPM/TPM 数值，需登录控制台「速率限制」页查看本账户额度；触发限流返回错误码 1302、平台过载返回 1305；可申请提并发（10 个工作日审核）、**旧模型会下线**：GLM-4.5-Flash 已于 2026-01-30 下线（自动路由至 4.7-Flash）；调用方不应把免费 model id 写死，需关注官方下线公告、新用户资源包（历史说法「2000 万 Tokens + 120 次图像/",
-      "changeDate": "Tue, 01 Dec 2026 00:00:00 +0000"
+      "guid": "refresh-2026-12-13-no-change",
+      "providerName": "每日复核",
+      "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
+      "changeDate": "2026-12-13"
     },
     {
       "guid": "refresh-2026-12-13-google-gemini",
       "providerName": "谷歌 Gemini",
-      "changeText": "模型清单新增收录：上次巡检记录未列出 Gemini 4 Hydrogen → 本次官方定价页已列出 Gemini 4 Hydrogen（gemini-4-hydrogen），并提供模型文档链接及 AI Studio 试用入口。前值依据：free-llm-intel 变更日志 2026-12-11 的 Google Gemini 巡检后清单（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）；后值依据：Google 官方定价页（https://ai.google.dev/pricing）。仅确认相对巡检记录新增列示，不确定实际上线日期；所给页面在该模型介绍处截断，无法确认其免费层资格、额度或限速，不将其认定为新增免费模型。",
+      "changeText": "模型清单新增列示：上次记录未列 Gemini 4 Hydrogen → 当前官方定价页已列出 Gemini 4 Hydrogen（gemini-4-hydrogen）独立条目。前值对照：free-llm-intel 变更日志中 2026-12-11 的 Google Gemini 模型记录（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）；当前依据：Gemini Developer API pricing（https://ai.google.dev/pricing）。仅确认模型列示差异，不推断实际发布日期；所给内容在该模型介绍处截断，无法确认免费层、额度或限速，不认定免费额度增加。",
       "changeDate": "2026-12-13"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 2,
   "no_change": false,
   "warnings": [
-    "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
-    "fetch: feed[14] duplicate guid 'https://github.com/rockbenben/free-llm-intel#40-fireworks-ai' dropped (kept first)",
-    "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
-    "fetch: feed[19] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[20] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
-    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
-    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-morph-labs' dropped (kept first)",
-    "fetch: feed[29] duplicate guid 'https://github.com/rockbenben/free-llm-intel#38-cerebras-inf' dropped (kept first)",
-    "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[33] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[34] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[35] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[36] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[37] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[38] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[39] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[40] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[41] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[42] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[43] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[44] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[45] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[46] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[47] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[48] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[49] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[50] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[51] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[52] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[53] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[54] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[55] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[56] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[57] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
-    "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
+    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 123290 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -192,8 +34,8 @@
       ]
     },
     "changesFeed": {
-      "ok": true,
-      "items": 114
+      "ok": false,
+      "error": "IncompleteRead(81920 bytes read, 123290 more expected)"
     }
   },
   "pool": {
