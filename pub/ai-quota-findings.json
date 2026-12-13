@@ -1,20 +1,20 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-13T13:52:03Z",
+  "generated_at": "2026-12-13T16:13:50Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
-      "guid": "refresh-2026-12-13-no-change",
+      "guid": "refresh-2026-12-14-no-change",
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
-      "changeDate": "2026-12-13"
+      "changeDate": "2026-12-14"
     }
   ],
   "findingsCount": 1,
   "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(98304 bytes read, 106906 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 123290 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -29,12 +29,12 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(98304 bytes read, 106906 more expected)"
+      "error": "IncompleteRead(81920 bytes read, 123290 more expected)"
     }
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
