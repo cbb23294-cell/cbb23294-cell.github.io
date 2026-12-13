@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-13T11:28:03Z",
+  "generated_at": "2026-12-13T13:52:03Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -14,7 +14,7 @@
   "findingsCount": 1,
   "no_change": true,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(114688 bytes read, 90522 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(98304 bytes read, 106906 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -29,12 +29,12 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(114688 bytes read, 90522 more expected)"
+      "error": "IncompleteRead(98304 bytes read, 106906 more expected)"
     }
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
+    "path": "/v1/chat/completions",
     "attempt": 1
   },
   "pages": [
