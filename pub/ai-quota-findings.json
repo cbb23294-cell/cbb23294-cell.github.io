@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-13T16:13:50Z",
+  "generated_at": "2026-12-13T16:36:08Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -9,14 +9,21 @@
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
       "changeDate": "2026-12-14"
+    },
+    {
+      "guid": "refresh-2026-12-14-google-gemini",
+      "providerName": "谷歌 Gemini",
+      "changeText": "模型清单变化：上次巡检记录未列出 Gemini 4 Hydrogen → 当前官方定价页已列出 Gemini 4 Hydrogen（gemini-4-hydrogen）。页面内容截断，暂无法确认其免费层可用性及具体限额。（依据：Google AI Studio 免费层定价页；对照 free-llm-intel 2026-12-11 变更日志，历史清单待核实）",
+      "changeDate": "2026-12-14"
     }
   ],
-  "findingsCount": 1,
-  "no_change": true,
+  "findingsCount": 2,
+  "no_change": false,
   "warnings": [
     "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 123290 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "verify: 页面抓取失败 商汤日日新 Token Plan：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
@@ -79,8 +86,9 @@
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": true,
-      "chars": 24
+      "ok": false,
+      "chars": 0,
+      "error": "Remote end closed connection without response"
     }
   ],
   "judged": true,
