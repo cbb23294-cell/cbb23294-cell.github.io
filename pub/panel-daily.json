@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-15T13:41:59Z",
+  "generatedAt": "2026-12-15T14:24:56Z",
   "round": "panel-daily",
-  "summary": "核对 13 个服务：3 个实查通过、10 个未核对，7 个仅端点可达，首轮基准",
+  "summary": "核对 16 个服务：3 个实查通过、13 个未核对，9 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
@@ -40,10 +40,10 @@
       "slug": "google-colab",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "cloady",
@@ -67,85 +67,112 @@
       "slug": "kaggle",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "设计排除·手机验证状态 API 查不到，不自动核对",
       "specUpdates": [],
       "checkType": "account",
-      "checkNote": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。"
+      "checkNote": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。 · 设计排除·手机验证状态 API 查不到，不自动核对"
     },
     {
       "slug": "sakupa",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "instabox",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "设计排除·账户级不自动核对",
       "specUpdates": [],
       "checkType": "none",
-      "checkNote": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins"
+      "checkNote": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins · 设计排除·账户级不自动核对"
     },
     {
       "slug": "uppcoder",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "free-hosting",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "urnetwork",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "yunamo",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "pxxl",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "site-ac",
       "checked": false,
       "status": null,
-      "statusLabel": null,
+      "statusLabel": "设计排除·站点封锁机房出口，不自动核对",
       "specUpdates": [],
       "checkType": "none",
-      "checkNote": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0)"
+      "checkNote": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0) · 设计排除·站点封锁机房出口，不自动核对"
+    },
+    {
+      "slug": "cloudzyro",
+      "checked": false,
+      "status": null,
+      "statusLabel": "仅可达性·账户级不可查（登记恢复）",
+      "specUpdates": [],
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://cloudzyro.com/: HTTP 200 at https://cloudzyro.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）"
+    },
+    {
+      "slug": "layero",
+      "checked": false,
+      "status": null,
+      "statusLabel": "仅可达性·账户级不可查（登记恢复）",
+      "specUpdates": [],
+      "checkType": "none",
+      "checkNote": "public-https/https://layero.com/: exit 52: curl: (52) Empty reply from server · 仅可达性·账户级不可查（登记恢复）"
+    },
+    {
+      "slug": "alwaysdata",
+      "checked": false,
+      "status": null,
+      "statusLabel": "仅可达性·账户级不可查（登记恢复）",
+      "specUpdates": [],
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://www.alwaysdata.com/: HTTP 200 at https://www.alwaysdata.com/fr/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）"
     }
   ],
-  "resultCount": 13,
+  "resultCount": 16,
   "checkedCount": 3,
   "connectorStatus": [
     {
@@ -168,9 +195,9 @@
       "slug": "google-colab",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "cloady",
@@ -184,73 +211,97 @@
       "slug": "kaggle",
       "ok": true,
       "checked": false,
-      "note": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。",
+      "note": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。 · 设计排除·手机验证状态 API 查不到，不自动核对",
       "checkType": "account",
-      "checkNote": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。"
+      "checkNote": "API 凭据有效 · 竞赛列表可读（20 项）；手机验证无 API 可核，面板状态维持人工冻结。 · 设计排除·手机验证状态 API 查不到，不自动核对"
     },
     {
       "slug": "sakupa",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://sakupa.com/: HTTP 200 at https://sakupa.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "instabox",
       "ok": false,
       "checked": false,
-      "note": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins",
+      "note": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins · 设计排除·账户级不自动核对",
       "checkType": "none",
-      "checkNote": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins"
+      "checkNote": "instabox/ls: exit 1: error: instabox CLI failed (exit 3): instabox: error account_disabled: This account was disabled for breaking our Terms of Service. To appeal, email appeals@ins · 设计排除·账户级不自动核对"
     },
     {
       "slug": "uppcoder",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "free-hosting",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://free-hosting.org/: HTTP 200 at https://free-hosting.org/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "urnetwork",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://ur.io/: HTTP 200 at https://ur.io/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "yunamo",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://yunamo.com/: HTTP 200 at https://yunamo.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "pxxl",
       "ok": true,
       "checked": false,
-      "note": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked.",
+      "note": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
       "checkType": "endpoint",
-      "checkNote": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked."
+      "checkNote": "Public HTTPS GET https://pxxl.app/: HTTP 200 at https://pxxl.app/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "site-ac",
       "ok": false,
       "checked": false,
-      "note": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0)",
+      "note": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0) · 设计排除·站点封锁机房出口，不自动核对",
       "checkType": "none",
-      "checkNote": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0)"
+      "checkNote": "public-https/https://site.ac/: HTTPS GET https://site.ac/: HTTP 403 at https://site.ac/ (redirects=0) · 设计排除·站点封锁机房出口，不自动核对"
+    },
+    {
+      "slug": "cloudzyro",
+      "ok": true,
+      "checked": false,
+      "note": "Public HTTPS GET https://cloudzyro.com/: HTTP 200 at https://cloudzyro.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://cloudzyro.com/: HTTP 200 at https://cloudzyro.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）"
+    },
+    {
+      "slug": "layero",
+      "ok": false,
+      "checked": false,
+      "note": "public-https/https://layero.com/: exit 52: curl: (52) Empty reply from server · 仅可达性·账户级不可查（登记恢复）",
+      "checkType": "none",
+      "checkNote": "public-https/https://layero.com/: exit 52: curl: (52) Empty reply from server · 仅可达性·账户级不可查（登记恢复）"
+    },
+    {
+      "slug": "alwaysdata",
+      "ok": true,
+      "checked": false,
+      "note": "Public HTTPS GET https://www.alwaysdata.com/: HTTP 200 at https://www.alwaysdata.com/fr/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://www.alwaysdata.com/: HTTP 200 at https://www.alwaysdata.com/fr/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查（登记恢复）"
     }
   ],
   "maxAgeSec": 259200,
