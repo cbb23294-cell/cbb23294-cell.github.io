@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-16T07:10:18Z",
+  "generated_at": "2026-12-16T08:59:16Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -133,7 +133,7 @@
     {
       "guid": "refresh-2026-12-16-google-gemini",
       "providerName": "谷歌 Gemini",
-      "changeText": "免费模型清单新增 Gemini 4 Hydrogen（gemini-4-hydrogen）：上一次巡检记录未列出 → 官方定价页已列出，Standard 的 Free Tier 输入、输出（含思考 tokens）及上下文缓存价格均标注为“Free of charge”。依据：free-llm-intel 变更日志 2026-12-16 的 free_models 记录，以及 Google 官方定价页 https://ai.google.dev/pricing 的 Gemini 4 Hydrogen 章节。所提供内容未显示该模型的具体免费限速或额度，不推断其数值及实际上线日期。",
+      "changeText": "免费模型清单新增 Gemini 4 Hydrogen（gemini-4-hydrogen）：上一次巡检记录未列入 → 当前官方定价页已列出，Standard 的 Free Tier 输入、输出（含思考 tokens）及上下文缓存均标为“Free of charge”。依据：Google AI Studio 免费层定价页（https://ai.google.dev/pricing）；前值参照 free-llm-intel 变更日志 2026-12-16 的免费模型清单。本条确认清单新增，不推定模型的实际上线日期。",
       "changeDate": "2026-12-16"
     }
   ],
@@ -185,7 +185,7 @@
   "sources": {
     "openrouter": {
       "ok": true,
-      "freeModels": 15,
+      "freeModels": 14,
       "excluded": [
         "google/lyria-4",
         "google/lyria-3-pro-preview",
