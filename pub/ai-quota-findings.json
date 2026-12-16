@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-16T15:52:58Z",
+  "generated_at": "2026-12-16T17:38:39Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -129,15 +129,9 @@
       "providerName": "额度变化 · OpenRouter：限速文档补全了高日限的触发门槛：表格阈值为 $10 credits，官方称实际从阈值下浮 1 credit（9 credits）起即按每日 1,000 次档计算。",
       "changeText": "free_quota：免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；购满 10 credits 可将免费模型日限从 50 次提升至 1,000 次 → 免费模型**无需充值**即可调用，邮箱或 GitHub 登录创建 API Key、免信用卡；免费模型 **20 RPM、每日 50 次**，累计购买满 10 credits（表格阈值）后日限升至 1,000 次；官方说明为吸收凑整与充值手续费，实际自阈值下浮 1 credit（即 9 credits）起就按更高日限计 free_models：免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累计购买至少 $10 credits）。失败请求同样计入每日上限。、`openrouter/free` 从符合请求能力要求的可用免费模型中随机选择。需要指定模型时，从当前目录选独立的 `:free` 条目。 → 免费推理可用 **`openrouter/free` 或目录内的 `:free` 模型**。平台免费模型限速 **20 RPM**；每日 **50 次**（累计购买不足 $10 credits）或 **1,000 次**（累",
       "changeDate": "Thu, 03 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-16-google-gemini",
-      "providerName": "谷歌 Gemini",
-      "changeText": "免费层模型清单新增 Gemini 4 Hydrogen（gemini-4-hydrogen）：上一次巡检记录未列出 → 当前官方定价页已列出，Standard 免费层输入和输出（含思考 tokens）均标为 Free of charge。依据：Google AI Studio 免费层官方定价页（https://ai.google.dev/pricing，Gemini 4 Hydrogen 段）；前值对照：free-llm-intel 变更日志（https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）2026-12-16 Google Gemini 条目。此前未列出仅代表巡检记录状态，不代表此前明确不支持免费层。",
-      "changeDate": "2026-12-16"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 21,
   "no_change": false,
   "warnings": [
     "fetch: feed[11] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
