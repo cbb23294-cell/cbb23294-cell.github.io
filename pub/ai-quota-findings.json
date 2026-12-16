@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-16T02:49:19Z",
+  "generated_at": "2026-12-16T07:10:18Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -133,7 +133,7 @@
     {
       "guid": "refresh-2026-12-16-google-gemini",
       "providerName": "谷歌 Gemini",
-      "changeText": "免费模型清单：上一次巡检记录未列出 Gemini 4 Hydrogen（gemini-4-hydrogen）→ 当前官方定价页已列出该模型，Standard 免费层的输入、输出（含思考 tokens）及上下文缓存价格均标为 Free of charge。此处确认的是相对巡检记录新增收录，不据此推断实际上线日期或具体调用限额。依据：Google AI Studio 免费层定价页 https://ai.google.dev/pricing；对照：free-llm-intel 变更日志 2026-12-16 的 Google Gemini free_models 记录。",
+      "changeText": "免费模型清单新增 Gemini 4 Hydrogen（gemini-4-hydrogen）：上一次巡检记录未列出 → 官方定价页已列出，Standard 的 Free Tier 输入、输出（含思考 tokens）及上下文缓存价格均标注为“Free of charge”。依据：free-llm-intel 变更日志 2026-12-16 的 free_models 记录，以及 Google 官方定价页 https://ai.google.dev/pricing 的 Gemini 4 Hydrogen 章节。所提供内容未显示该模型的具体免费限速或额度，不推断其数值及实际上线日期。",
       "changeDate": "2026-12-16"
     }
   ],
@@ -180,7 +180,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -239,7 +239,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
