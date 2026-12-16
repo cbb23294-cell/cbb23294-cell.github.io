@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-16T00:48:18Z",
+  "generatedAt": "2026-12-16T02:49:07Z",
   "round": "panel-daily",
-  "summary": "核对 16 个服务：3 个实查通过、13 个未核对，7 个仅端点可达，首轮基准",
+  "summary": "核对 16 个服务：3 个实查通过、13 个未核对，9 个仅端点可达，首轮基准",
   "changes": [],
   "results": [
     {
@@ -42,8 +42,8 @@
       "status": null,
       "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) SSL connection timeout · 仅可达性·账户级不可查"
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "cloady",
@@ -96,8 +96,8 @@
       "status": null,
       "statusLabel": "仅可达性·账户级不可查",
       "specUpdates": [],
-      "checkType": "none",
-      "checkNote": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout · 仅可达性·账户级不可查"
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "free-hosting",
@@ -193,11 +193,11 @@
     },
     {
       "slug": "google-colab",
-      "ok": false,
+      "ok": true,
       "checked": false,
-      "note": "public-https/https://colab.research.google.com/: exit 28: curl: (28) SSL connection timeout · 仅可达性·账户级不可查",
-      "checkType": "none",
-      "checkNote": "public-https/https://colab.research.google.com/: exit 28: curl: (28) SSL connection timeout · 仅可达性·账户级不可查"
+      "note": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://colab.research.google.com/: HTTP 200 at https://colab.research.google.com/ (redirects=0); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "cloady",
@@ -233,11 +233,11 @@
     },
     {
       "slug": "uppcoder",
-      "ok": false,
+      "ok": true,
       "checked": false,
-      "note": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout · 仅可达性·账户级不可查",
-      "checkType": "none",
-      "checkNote": "public-https/https://uppcoder.com/: exit 28: curl: (28) Proxy CONNECT aborted due to timeout · 仅可达性·账户级不可查"
+      "note": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查",
+      "checkType": "endpoint",
+      "checkNote": "Public HTTPS GET https://uppcoder.com/: HTTP 200 at https://portal.uppcoder.com/ (redirects=1); reachability only; account not checked. · 仅可达性·账户级不可查"
     },
     {
       "slug": "free-hosting",
