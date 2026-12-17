@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-17T13:18:48Z",
+  "generated_at": "2026-12-17T15:42:51Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,9 +123,33 @@
       "providerName": "额度变化 · Cohere：文档正式明确三类 API Key：注册默认分配的 Trial Key 免费但受限（每月 1,000 次）；另设免费的 Evaluation Key，享有与 Production Key 相同的速率限制，需联系销售",
       "changeText": "promotions：Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min；生产 key 按量计费 → Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min。另提供免费 Evaluation Key（与生产级限速相同，需联系 sales@cohere.com 申请）；生产 key 按量计费 tier_caveats：**Trial Key 明令禁止生产 / 商业用途**（官方原文 “not permitted to be used for production or commercial purposes”）；商用需升级生产 key（按量计费）、Trial Key（以及新 Chat 模型变体的 Prod key）每月总计限制 **1,000 次 API 调用**、Trial 速率限制：Chat 各模型 20 req/min，Rerank 10 req/m",
       "changeDate": "Sat, 05 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-17-duke-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "API 限时 6 折优惠结束并恢复原价计费 → 输入（未命中缓存）¥0.80/百万 Tokens；输入（命中缓存）¥0.23/百万 Tokens；输出 ¥2.80/百万 Tokens；TTS 等模型计费标准上调至 ¥2/万字符；文生图高分辨率 ¥0.30/张",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-stability-ai",
+      "providerName": "Stability AI",
+      "changeText": "Stable Audio 3.0 使用 Signature Models 时额外计费 2 积分；新增 Signature Models 训练相关免费步骤；开源权重年营收门槛设为 100 万美元",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "平台新增 $20/月 起的 Inference Pass 订阅方案 → Starter $20/月（约 12,000 次/month），Pro $100/月（约 14,000 次/周），Fleet $200/月（约 38,000 次/周）",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-nango",
+      "providerName": "Nango",
+      "changeText": "Free 档新增每月 10k 次工具调用、20k 个 webhook、20k 次代理请求额度 → Free $0/月：10 人 connections、10k tool calls/月、20k webhooks/月、20k proxy requests/月、10 小时计算/月、10GB 数据传输/月",
+      "changeDate": "2026-12-17"
     }
   ],
-  "findingsCount": 20,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[7] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
@@ -188,7 +212,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
+    "path": "/v1/chat/completions",
     "attempt": 1
   },
   "pages": [
