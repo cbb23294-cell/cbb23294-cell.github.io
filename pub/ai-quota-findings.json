@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-17T09:44:50Z",
+  "generated_at": "2026-12-17T11:44:49Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -9,12 +9,30 @@
       "providerName": "每日复核",
       "changeText": "本轮无变化：官方页面与变更 Feed 均无新增记录",
       "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-fudan-moss",
+      "providerName": "复旦 MOSS",
+      "changeText": "新增限时免费模型 MOSS-MOVA-1.1；MOSS-Live 1.1 限免截止日变更为 2026-12-21 15:00（此前未公布）；Nex-N2.6 恢复原价计费（输入未命中缓存 ¥0.80/百万 Tokens、输出 ¥2.80/百万 Tokens）（依据：free-llm-intel 变更日志 2026-12-17 复旦 MOSS 条目）",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-stability-ai",
+      "providerName": "Stability AI",
+      "changeText": "Stable Audio 3.0 使用 Signature Models 时每个模型另加 2 积分；新增 Signature Models 数据集 profiling 与 checkpoint finalizing 为免费（依据：free-llm-intel 变更日志 2026-12-17 Stability AI 条目）",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-17-nango",
+      "providerName": "Nango",
+      "changeText": "Free 档免费额度新增：每月 10k 次工具调用、20k 个 webhook、20k 次代理请求（依据：free-llm-intel 变更日志 2026-12-17 Nango 条目）",
+      "changeDate": "2026-12-17"
     }
   ],
-  "findingsCount": 1,
-  "no_change": true,
+  "findingsCount": 4,
+  "no_change": false,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 148355 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(114688 bytes read, 115587 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -30,7 +48,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(81920 bytes read, 148355 more expected)"
+      "error": "IncompleteRead(114688 bytes read, 115587 more expected)"
     }
   },
   "pool": {
