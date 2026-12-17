@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-17T18:01:51Z",
+  "generated_at": "2026-12-17T20:51:50Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,27 +123,9 @@
       "providerName": "额度变化 · Cohere：文档正式明确三类 API Key：注册默认分配的 Trial Key 免费但受限（每月 1,000 次）；另设免费的 Evaluation Key，享有与 Production Key 相同的速率限制，需联系销售",
       "changeText": "promotions：Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min；生产 key 按量计费 → Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min。另提供免费 Evaluation Key（与生产级限速相同，需联系 sales@cohere.com 申请）；生产 key 按量计费 tier_caveats：**Trial Key 明令禁止生产 / 商业用途**（官方原文 “not permitted to be used for production or commercial purposes”）；商用需升级生产 key（按量计费）、Trial Key（以及新 Chat 模型变体的 Prod key）每月总计限制 **1,000 次 API 调用**、Trial 速率限制：Chat 各模型 20 req/min，Rerank 10 req/m",
       "changeDate": "Sat, 05 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-18-moss",
-      "providerName": "复旦 MOSS",
-      "changeText": "MOSS-MOVA-1.1 由无→新增限时免费 0 积分（文生与首尾帧音视频同步生成）；MOSS-Live 1.1 限免截止日由官方未公布→明确为 2026-12-21 15:00；Nex-N2.6 由限时 6 折→恢复原价计费（输入未命中缓存 ¥0.80/百万 Tokens、命中缓存 ¥0.23/百万 Tokens、输出 ¥2.80/百万 Tokens）。依据：free-llm-intel 变更日志（2026-12-17 复旦 MOSS 条目）。",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-stability-ai",
-      "providerName": "Stability AI",
-      "changeText": "Signature Models 数据集 profiling 与 checkpoint finalizing 由收费→免费；Stable Audio 3.0 使用 Signature Models 时由无额外说明→每个 Signature Model 另加 2 积分。依据：free-llm-intel 变更日志（2026-12-17 Stability AI 条目）。",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-nango",
-      "providerName": "Nango",
-      "changeText": "Free 档免费额度由「10 个 connections、10 hours 计算/月、10GB 数据传输/月、不限 environments」→「10 个 connections、10k tool calls/月、20k webhooks/月、20k proxy requests/月、10 小时计算/月、10GB 数据传输/月；每月重置，超出需升级」。依据：free-llm-intel 变更日志（2026-12-17 Nango 条目）。",
-      "changeDate": "2026-12-18"
     }
   ],
-  "findingsCount": 23,
+  "findingsCount": 20,
   "no_change": false,
   "warnings": [
     "fetch: feed[7] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
