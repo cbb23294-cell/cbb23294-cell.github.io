@@ -1,25 +1,31 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-18T01:39:58Z",
+  "generated_at": "2026-12-18T03:33:59Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi",
-      "providerName": "额度变化 · 复旦 MOSS (MOSI)：新增 MOSS-MOVA-1.1 限时免费活动，并明确 MOSS-Live 1.1 的限免预计于 12 月 21 日 15:00 结束。",
-      "changeText": "validity：三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；原 API 限时 6 折优惠已结束并恢复原价计费 → MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOSS-VL-Realtime-1.0 仍为限时 0 积分，页面未注明截止时间。 free_models：**限时免费 0 积分**：`moss-live-1.1`（实时音视频对话模型，支持边听边说、主动视觉与待机唤醒，WebSocket `/v1/realtime`，¥0/分钟＝0 积分/分钟）、`moss-vl-1.0`（Beta，文本指令和图片／视频转为文本，`POST /v1/responses`）、`moss-vl-realtime-1.0`（Beta，连续图片帧和文本转为增量文本，WebSocket `/v1/realtime`）、**Nex-N2.6 API 计费（已恢复原价）**：输入（未命中缓存）¥0.80/百万 Tokens＝16 积分、输入（命中缓存）¥0.23/百万 Tokens＝4.60 积分、输出 ¥2.80/百万 Tokens＝56 积分，实际按积分结算、**其他",
-      "changeDate": "Thu, 17 Dec 2026 00:00:00 +0000"
+      "providerName": "额度变化 · 复旦 MOSS (MOSI)：MOSS-VL 系列限时免费活动新增明确结束时间，将于 12 月 21 日 15:00 恢复计费。",
+      "changeText": "validity：MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOSS-VL-Realtime-1.0 仍为限时 0 积分，页面未注明截止时间。 → MOSS-VL 系列模型将于 12 月 21 日 15:00 恢复计费；MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 预计限免至 12 月 21 日 15:00。 free_models：**限时免费 0 积分**：`moss-live-1.1`（实时音视频对话模型，支持边听边说、主动视觉与待机唤醒，WebSocket `/v1/realtime` 或 WebRTC，¥0/分钟＝0 积分/分钟；预计限免至 12 月 21 日 15:00）、`moss-vl-1.0`（Beta，文本指令和图片／视频转为文本，`POST /v1/responses`）、`moss-vl-realtime-1.0`（Beta，连续图片帧和文本转为增量文本，WebSocket `/v1/realtime`）、`MOSS-MOVA-1.1`（文生与首尾帧音视频同步生成，限时免费）、**Nex-N2.6 API 计费（已恢复原价）**：输入（未命中缓存）¥0.80/百",
+      "changeDate": "Fri, 18 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#52-inferencenet",
+      "providerName": "额度变化 · Inference.net：Inference Pass 各档额度及对应模型估算次数下调，Fleet 每周 DeepSeek 额度由约 38,000 次降至约 28,000 次。",
+      "changeText": "free_quota：新增按月订阅 Inference Pass：Starter $20/月，约 12,000 次 DeepSeek V4.1 Flash 1214 turns/月；Pro $100/月，约 14,000 次/周；Fleet $200/月，约 38,000 次/周。Starter 每月重置，Pro 和 Fleet 每周重置。页面未证明存在无需付费即可领取的免费额度。 → 新增按月订阅 Inference Pass：Starter $20/月，约 12,000 次 DeepSeek V4.1 Flash 1214 turns/月；Pro $100/月，约 14,000 次/周；Fleet $200/月，约 28,000 次/周。Starter 每月重置，Pro 和 Fleet 每周重置。页面未证明存在无需付费即可领取的免费额度。 free_models：**Starter（$20/月）** —— DeepSeek V4.1 Flash 1214 约 12,000 次/月；GLM-5.3 约 2,400 次/月；Kimi K3.1 Pro 约 1,300 次/月；Kimi K3.1 Pro Cyber 约 480 次/月；Claude Opus 5.5 约 250 次/月；GPT-6.3 Astra 约 120 次/月、**Pro（$100/月）** —— DeepSe",
+      "changeDate": "Fri, 18 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#85-dify-云版-sandbox",
+      "providerName": "额度变化 · Dify：Sandbox 新增每月 500 次应用运行额度，并明确 200 AI credits 为基础模型的一次性额度；另新增 50 MB 向量存储和 1,000 次总量触发事件额度。",
+      "changeText": "free_quota：Sandbox 免费：**200 message credits**、5 Apps、1 Member、50 知识库文档、50MB 知识库存储 → Sandbox 免费：**200 AI credits total（basic models，一次性）**、**500 app runs / month**、5 Apps、1 Member、50 知识库文档、50 MB 知识库向量存储、1,000 次总量触发事件（不重置） free_models：Sandbox message credits —— 200 条一次性体验额度，按模型类型消耗（不同模型消耗速率不同）；用尽后可切自己的 API Key 继续 → 基础模型 —— 200 AI credits 一次性额度；按模型类型消耗（用量因模型而异）；用尽后可使用自己的 API Key，按提供商费率计费",
+      "changeDate": "Fri, 18 Dec 2026 00:00:00 +0000"
     },
     {
       "guid": "https://github.com/rockbenben/free-llm-intel#43-stability-ai",
       "providerName": "额度变化 · Stability AI：官方定价页新增 Signature Models 训练相关免费步骤，并明确 Stable Audio 3.0 使用 Signature Models 时会额外计费。",
       "changeText": "free_models：`Stable Image Ultra`（8 积分/次）、`Stable Diffusion 3.5 Large`（6.5 积分）、`Stable Diffusion 3.5 Large Turbo`（4 积分）、`Stable Diffusion 3.5 Medium`（3.5 积分）、`Stable Diffusion 3.5 Flash`（2.5 积分）、`Stable Image Core`（3 积分）、`SDXL 1.0`（0.9 积分起）—— 可用新账号 **25 免费积分**抵扣（1 积分 = $0.01）、`Stable Audio 3.0`（8 积分）、`Stable Audio 2.5`（8 积分）—— 音频生成同样按积分计费，可抵扣免费积分、`Stable Fast 3D`（10 积分）、`Stable Point Aware 3D`（4 积分）—— 3D 生成服务，按积分计费、上采样、编辑、控制类服务按次扣积分（如 Fast Upscaler 2 积分、Creative Upscaler 60 积分、Erase Object/Inpaint 各 5 积分）—— 均消耗同一积分余额、**开源模型权重免费下载**：Community License 覆盖 Stable Audio 3.0、Stable Diffusion 3.5 Suit",
-      "changeDate": "Thu, 17 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "https://github.com/rockbenben/free-llm-intel#52-inferencenet",
-      "providerName": "额度变化 · Inference.net：新增 $20/月起的 Inference Pass 订阅，提供按月或按周重置的常设额度；平台不再能概括为全付费且无免费额度。",
-      "changeText": "free_quota：无免费额度：全面转向按量计费（Pay-as-you-go）及月度订阅（Inference Pass $20/月起），未提供常设免费层或免充值试用赠额。 → 新增按月订阅 Inference Pass：Starter $20/月，约 12,000 次 DeepSeek V4.1 Flash 1214 turns/月；Pro $100/月，约 14,000 次/周；Fleet $200/月，约 38,000 次/周。Starter 每月重置，Pro 和 Fleet 每周重置。页面未证明存在无需付费即可领取的免费额度。 free_models：**无免费推理模型**：平台接入 70+ 开源与前沿模型，全部实行按量付费或需订阅月度方案 Inference Pass（$20/月起）调用 → **Starter（$20/月）** —— DeepSeek V4.1 Flash 1214 约 12,000 次/月；GLM-5.3 约 2,400 次/月；Kimi K3.1 Pro 约 1,300 次/月；Kimi K3.1 Pro Cyber 约 480 次/月；Claude Opus 5.5 约 250 次/月；GPT-6.3 Astra 约 120 次/月、**Pro（$100/月）** —— DeepSeek V4.1 Flash 1214 约 14,000 次/周；G",
       "changeDate": "Thu, 17 Dec 2026 00:00:00 +0000"
     },
     {
@@ -119,25 +125,61 @@
       "changeDate": "Sun, 06 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#35-cohere",
-      "providerName": "额度变化 · Cohere：文档正式明确三类 API Key：注册默认分配的 Trial Key 免费但受限（每月 1,000 次）；另设免费的 Evaluation Key，享有与 Production Key 相同的速率限制，需联系销售",
-      "changeText": "promotions：Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min；生产 key 按量计费 → Trial 速率：Chat 20 req/min、Embed 2,000 inputs/min（Images 5 inputs/min）、Rerank 10 req/min、Audio Transcriptions 5 req/min、Parse 500 req/min。另提供免费 Evaluation Key（与生产级限速相同，需联系 sales@cohere.com 申请）；生产 key 按量计费 tier_caveats：**Trial Key 明令禁止生产 / 商业用途**（官方原文 “not permitted to be used for production or commercial purposes”）；商用需升级生产 key（按量计费）、Trial Key（以及新 Chat 模型变体的 Prod key）每月总计限制 **1,000 次 API 调用**、Trial 速率限制：Chat 各模型 20 req/min，Rerank 10 req/m",
-      "changeDate": "Sat, 05 Dec 2026 00:00:00 +0000"
+      "guid": "refresh-2026-12-18-duke-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "免费额度新增 MOSS-MOVA-1.1 限时免费0积分；MOSS-VL-1.0、MOSS-VL-Realtime-1.0、MOSS-Live-1.1 限时免费0积分，预计于12月21日15:00恢复计费；Nex-N2.6 API模型恢复原价计费",
+      "changeDate": "2026-12-18"
+    },
+    {
+      "guid": "refresh-2026-12-18-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "免费额度变更：取消常设免费层，新增按月订阅方案Inference Pass（Starter $20/月≈12,000次DeepSeek V4.1 Flash/月；Pro $100/月≈14,000次/周；Fleet $200/月≈28,000次/周），Fleet档DeepSeek额度由约38,000次/周降至约28,000次/周",
+      "changeDate": "2026-12-18"
+    },
+    {
+      "guid": "refresh-2026-12-18-dify",
+      "providerName": "Dify",
+      "changeText": "免费额度变更：Sandbox免费额度从200条message credits、5 Apps、50知识库文档增至200 AI credits一次性额度+500次应用运行/月+50 MB向量存储+1,000次总量触发事件额度",
+      "changeDate": "2026-12-18"
+    },
+    {
+      "guid": "refresh-2026-12-18-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "新增无免费层模型：Lyria 4（lyria-4）Free档RPM/TPM/RPD均为Not supported；原有免费模型限额未变",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-18-deepseek",
+      "providerName": "DeepSeek",
+      "changeText": "模型版本更新：DeepSeek-V4.1-Flash-1017升级为DeepSeek-V4.1-Flash-1214；旧模型名仍可调用但自动由新版本提供服务并按Flash价格计费；无免费模型层",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-18-moonshot-kimi",
+      "providerName": "月之暗面 Kimi",
+      "changeText": "代金券领取门槛变更：15元代金券由注册并完成实名认证即获改为完成首次充值后领取；可用抵扣模型从kimi-k3.1-pro和kimi-k3改为仅限完成首次充值后获券",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-18-nango",
+      "providerName": "Nango",
+      "changeText": "免费额度扩增：Free档新增10k次工具调用、20k个webhook、20k次代理请求额度；原有10小时计算/月和10GB数据传输保持不变",
+      "changeDate": "2026-12-16"
     }
   ],
-  "findingsCount": 20,
+  "findingsCount": 27,
   "no_change": false,
   "warnings": [
-    "fetch: feed[7] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
-    "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
-    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
-    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#43-stability-ai' dropped (kept first)",
-    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[23] duplicate guid 'https://github.com/rockbenben/free-llm-intel#40-fireworks-ai' dropped (kept first)",
-    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
-    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[29] duplicate guid 'https://github.com/rockbenben/free-llm-intel#35-cohere' dropped (kept first)",
+    "fetch: feed[3] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
+    "fetch: feed[10] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
+    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#28-google-gemin' dropped (kept first)",
+    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
+    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#43-stability-ai' dropped (kept first)",
+    "fetch: feed[25] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[26] duplicate guid 'https://github.com/rockbenben/free-llm-intel#40-fireworks-ai' dropped (kept first)",
+    "fetch: feed[27] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
     "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -183,7 +225,7 @@
     },
     "changesFeed": {
       "ok": true,
-      "items": 123
+      "items": 126
     }
   },
   "pool": {
