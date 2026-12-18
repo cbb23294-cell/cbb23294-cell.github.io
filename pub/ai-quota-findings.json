@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-18T15:45:21Z",
+  "generated_at": "2026-12-18T17:56:17Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,51 +123,9 @@
       "providerName": "额度变化 · Zed：Personal 免费档不再含 2,000 次编辑预测：官方定价页现只承诺编辑器永久免费 + 自带 Key / 外接 Agent 不限次，编辑预测为 Pro/Business 权益（试用期内不限次）。",
       "changeText": "free_quota：**Personal 档 $0 forever**：定价页原文 “The next-generation code editor. Free forever. 2,000 accepted edit predictions Unlimited use with your API keys or external agents…”——内置模型免费额度为 **2,000 次被采纳的编辑预测**；自带 Key / 外接 Agent（Claude Agent、Codex CLI 等）不限次 → **Personal 档 $0 forever**：定价页原文 “The next-generation code editor. Free forever.” + “Unlimited use with your API keys or external agents like Claude Agent, Codex CLI, and more”——该档**不含** Zed 托管模型用量，也**不含**编辑预测额度（“Unlimited edit predictions” 属 Pro 与 Business 档）。新用户可走 Pro 14 天试用：$5 GPT-6 Luna 用量 + 不限次 accepted edit predictions，无需信用卡 free_models",
       "changeDate": "Sun, 06 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-18-duke-moss",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "免费额度：MOSS-VL-1.0、MOSS-VL-Realtime-1.0、MOSS-Live-1.1 系列模型限时免费 0 积分，结束时间从无 → 12 月 21 日 15:00 前后（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-duke-moss-2",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "新增免费模型：MOSS-MOVA-1.1 文生与首尾帧音视频同步生成模型限时免费；MOSS-Live-1.1 实时音视频对话模型明确限免至 12 月 21 日 15:00（依据：2026-12-17/2026-12-18 变更日志）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-inference-net",
-      "providerName": "Inference.net",
-      "changeText": "免费额度变更：取消原有的「无免费额度」政策，新增按月订阅的 Inference Pass：Starter $20/月约 12,000 次/月，Pro $100/月约 14,000 次/周，Fleet $200/月约 28,000 次/周（原为 38,000 次/周）→  Fleet 限额从约 38,000 次/周降至约 28,000 次/周；且明确「页面未证明存在无需付费即可领取的免费额度」（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-dify",
-      "providerName": "Dify",
-      "changeText": "免费额度新增：Sandbox 免费额度从 200 条 message credits + 5 Apps + 50 知识库文档 → 变为 200 AI credits（一次性）+ 500 次应用运行/月 + 1,000 次总量触发事件额度 + 50 MB 向量存储（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-google-gemini",
-      "providerName": "Google Gemini",
-      "changeText": "新增免费模型：Lyria 4（`lyria-4`） → 免费层 RPM/TPM/RPD 均为 Not supported，无免费额度（依据：2026-12-16 变更日志，Google AI Studio 定价页）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-deepseek",
-      "providerName": "DeepSeek",
-      "changeText": "模型变更：DeepSeek-V4.1-Flash-1017 升级为 DeepSeek-V4.1-Flash-1214；旧模型名 `deepseek-v4-flash`、`deepseek-v4-flash-vision-exp` 仍可调用但自动由新版本提供服务并按 Flash 计费（依据：2026-12-16 变更日志）",
-      "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-moonshot-kimi",
-      "providerName": "月之暗面 Kimi",
-      "changeText": "15 元代金券领取门槛变更：由「注册并完成实名认证」→「完成首次充值后领取」（依据：2026-12-16 变更日志）",
-      "changeDate": "2026-12-18"
     }
   ],
-  "findingsCount": 27,
+  "findingsCount": 20,
   "no_change": false,
   "warnings": [
     "fetch: feed[3] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
@@ -231,7 +189,7 @@
   "pool": {
     "ok": true,
     "path": "/chat/completions",
-    "attempt": 1
+    "attempt": 2
   },
   "pages": [
     {
