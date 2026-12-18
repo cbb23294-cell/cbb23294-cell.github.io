@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-18T05:30:57Z",
+  "generated_at": "2026-12-18T07:36:58Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -127,41 +127,53 @@
     {
       "guid": "refresh-2026-12-18-duke-moss",
       "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "免费额度新增 MOSS-MOVA-1.1 限时免费 0 积分；MOSS-VL 系列模型（moss-vl-1.0、moss-vl-realtime-1.0）将于 12 月 21 日 15:00 恢复计费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00",
+      "changeText": "免费额度新增 MOSS-MOVA-1.1 限时免费 0 积分模型；MOSS-VL 系列（MOSS-VL-1.0、MOSS-VL-Realtime-1.0）限时免费 0 积分模型明确至 12 月 21 日 15:00 结束；Nex-N2.6 API 计费模型已恢复原价计费。",
       "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-inference-net",
       "providerName": "Inference.net",
-      "changeText": "免费额度从无免费层调整为新增按月订阅 Inference Pass（Starter $20/月约 12,000 次/DeepSeek V4.1，Pro $100/月约 14,000 次/周，Fleet $200/月约 28,000 次/周）",
+      "changeText": "免费额度变更：取消常设免费层，新增按月订阅 Inference Pass（Starter $20/月约 12,000 次/DeepSeek V4.1 Flash，Pro $100/月约 14,000 次/周，Fleet $200/月约 28,000 次/周）；Fleet 版每周额度由约 38,000 次降至约 28,000 次。",
       "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-dify",
       "providerName": "Dify",
-      "changeText": "免费额度新增每月 500 次应用运行额度；200 AI credits 调整为基础模型一次性额度；新增 1,000 次总量触发事件额度（不重置）",
+      "changeText": "免费额度新增：Sandbox 免费版新增 500 次应用运行/月额度，200 AI credits 变为一次性额度，新增 50 MB 向量存储和 1,000 次总量触发事件额度（不重置）。",
       "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-google-gemini",
       "providerName": "Google Gemini",
-      "changeText": "免费模型新增 Lyria 4（lyria-4）标注为无免费层， RPM / TPM / RPD 均为 Not supported；其他免费层无变更",
-      "changeDate": "2026-12-18"
+      "changeText": "模型下架/免费层变更：新增 Lyria 4（lyria-4）模型，免费层 RPM/TPM/RPD 均为 Not supported，无免费层；部分型号（Gemini 4 Carbon、Neon、Hydrogen、Genie 4、Gemini 3.1 Pro Preview、Gemini Omni Flash、Nano Banana 图像系列）Free tier 标注 Not available。",
+      "changeDate": "2026-12-17"
     },
     {
       "guid": "refresh-2026-12-18-deepseek",
       "providerName": "DeepSeek",
-      "changeText": "模型名称升级：DeepSeek-V4.1-Flash-1017 升级为 DeepSeek-V4.1-Flash-1214；旧模型名仍可调用但自动由新版本提供服务并按 Flash 计费",
-      "changeDate": "2026-12-18"
+      "changeText": "模型升级：DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214；旧模型名仍可调用但自动由新版本提供服务并按 Flash 计费；无免费模型层，全量按量计费。",
+      "changeDate": "2026-12-17"
     },
     {
       "guid": "refresh-2026-12-18-moonshot-kimi",
       "providerName": "月之暗面 Kimi",
-      "changeText": "15 元代金券领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」",
-      "changeDate": "2026-12-18"
+      "changeText": "免费额度变更：15 元代金券领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」，不再是完成认证即可得，需充值后方可获得。",
+      "changeDate": "2026-12-17"
+    },
+    {
+      "guid": "refresh-2026-12-18-nango",
+      "providerName": "Nango",
+      "changeText": "免费额度变更：Free 档新增 10k 次工具调用/月、20k 个 webhook/月、20k 次代理请求/月；保持原有 10 小时计算/月、10 GB 数据传输/月免费额度。",
+      "changeDate": "2026-12-16"
+    },
+    {
+      "guid": "refresh-2026-12-18-stability-ai",
+      "providerName": "Stability AI",
+      "changeText": "免费额度变更：新增 Signature Models 训练相关免费步骤；Stable Audio 3.0 使用 Signature Models 时额外计费；新号 25 免费积分可抵扣，且开源模型权重年营收低于 100 万美元者免费使用。",
+      "changeDate": "2026-12-16"
     }
   ],
-  "findingsCount": 26,
+  "findingsCount": 28,
   "no_change": false,
   "warnings": [
     "fetch: feed[3] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
@@ -205,7 +217,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
@@ -264,7 +276,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "Remote end closed connection without response"
     },
     {
       "name": "商汤日日新 Token Plan",
