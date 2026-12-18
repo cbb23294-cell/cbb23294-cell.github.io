@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-18T09:31:58Z",
+  "generated_at": "2026-12-18T11:57:11Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -127,59 +127,41 @@
     {
       "guid": "refresh-2026-12-18-duke-moss",
       "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "免费额度新增 MOSS-MOVA-1.1 限时免费0积分；MOSS-VL 系列模型（moss-vl-1.0、moss-vl-realtime-1.0、MOSS-MOVA-1.1）明确结束时间为12月21日15:00恢复计费；MOSS-Live 1.1 限免预计至12月21日15:00结束。",
+      "changeText": "免费额度：MOSS-VL-1.0、MOSS-VL-Realtime-1.0 等 3 款模型新增限时免费行动，明确结束时间为 12 月 21 日 15:00；MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00",
       "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-inference-net",
       "providerName": "Inference.net",
-      "changeText": "免费额度变更：取消常设免费层，新增按月订阅方案；Starter $20/月约12,000次DeepSeek V4.1 Flash；Pro $100/月约14,000次/周；Fleet $200/月约28,000次/周（原为约38,000次/周）。",
+      "changeText": "免费额度调整：新增按月订阅 Inference Pass 方案，Starter $20/月约 12,000 次/月，Pro $100/月约 14,000 次/周，Fleet $200/月约 28,000 次/周（原为约 38,000 次/周）；原无免费额度声明调整为有额度的订阅方案",
       "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-dify",
       "providerName": "Dify",
-      "changeText": "免费额度调整：新增每月500次应用运行额度；200 message credits → 200 AI credits一次性额度；新增1,000次总量触发事件额度（不重置），50MB向量存储。",
+      "changeText": "免费额度：Sandbox 新增每月 500 次应用运行额度；200 message credits → 200 AI credits（基础模型一次性额度）；新增 50 MB 向量存储和 1,000 次总量触发事件额度（不重置）",
       "changeDate": "2026-12-18"
-    },
-    {
-      "guid": "refresh-2026-12-18-duke-moss-2",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "限时免费模型MOSS-MOVA-1.1新增（文生与首尾帧音视频同步生成），原有moss-live-1.1、moss-vl-1.0、moss-vl-realtime-1.0限时免费0积分，预计至12月21日15:00结束。",
-      "changeDate": "2026-12-17"
-    },
-    {
-      "guid": "refresh-2026-12-18-inference-net-2",
-      "providerName": "Inference.net",
-      "changeText": "平台从全付费变为订阅制：新增$20/月起的Inference Pass订阅方案，提供按月或按周重置的常设额度。",
-      "changeDate": "2026-12-17"
-    },
-    {
-      "guid": "refresh-2026-12-18-nango",
-      "providerName": "Nango",
-      "changeText": "免费额度扩增：新增每月10k次工具调用、20k个webhook、20k次代理请求额度；原10小时计算/月、10GB数据传输保持不变。",
-      "changeDate": "2026-12-17"
     },
     {
       "guid": "refresh-2026-12-18-google-gemini",
       "providerName": "Google Gemini",
-      "changeText": "免费层新增模型Lyria 4（lyria-4），官方标注Free tier RPM/TPM/RPD均为Not supported，无免费层。",
-      "changeDate": "2026-12-16"
+      "changeText": "模型变更：新增 `lyria-4`（Lyria 4）模型，免费层 RPM/TPM/RPD 均为 Not supported，无免费层；原有免费模型保持不变",
+      "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-deepseek",
       "providerName": "DeepSeek",
-      "changeText": "模型版本更新：DeepSeek-V4.1-Flash-1017升级为DeepSeek-V4.1-Flash-1214；旧模型名仍可调用但自动由新版本提供服务并按Flash价格计费。",
-      "changeDate": "2026-12-16"
+      "changeText": "模型变更：DeepSeek-V4.1-Flash-1017 升级为 DeepSeek-V4.1-Flash-1214；旧模型名 `deepseek-v4-flash`、`deepseek-v4-flash-vision-exp` 仍可调用，但自动由新版本提供服务并按 Flash 计费",
+      "changeDate": "2026-12-18"
     },
     {
       "guid": "refresh-2026-12-18-moonshot-kimi",
       "providerName": "月之暗面 Kimi",
-      "changeText": "代金券领取门槛变更：15元代金券由注册并完成实名认证即获改为完成首次充值后领取。",
-      "changeDate": "2026-12-16"
+      "changeText": "免费额度调整：15 元代金券领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」",
+      "changeDate": "2026-12-18"
     }
   ],
-  "findingsCount": 29,
+  "findingsCount": 26,
   "no_change": false,
   "warnings": [
     "fetch: feed[3] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
