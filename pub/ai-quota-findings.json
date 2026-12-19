@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-19T14:05:46Z",
+  "generated_at": "2026-12-19T16:05:45Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -119,43 +119,37 @@
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-19-kiro",
+      "guid": "refresh-2026-12-20-aliyun-qwen",
+      "providerName": "通义千问",
+      "changeText": "新用户完成实名认证并首次开通千问AI平台后，仅北京地域的部分模型自动获得免费额度，其他地域调用按目标地域价格计费（原可能为全地域免费）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "Lyria 4 (lyria-4) 免费层已取消，不再提供免费额度，需付费使用（原可能有免费层）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-deepseek",
+      "providerName": "DeepSeek",
+      "changeText": "DeepSeek 所有模型均为付费计费，取消了原有的免费模型层，全量模型按量计费",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-moss",
+      "providerName": "复旦 MOSS",
+      "changeText": "MOSS-Live 1.1 限免预计至 12 月 21 日 15:00 结束；MOSS-MOVA-1.1 限时免费至 12 月 22 日 15:00；原限免时间更长",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-kiro",
       "providerName": "Kiro",
-      "changeText": "免费模型新增 Claude Haiku 4.5 → Free 档可用 DeepSeek 3.2、MiniMax M2.1、MiniMax M2.5、GLM-5 和 Qwen3 Coder Next，每月 50 Credits；Claude Sonnet 4.5 → Free 档限量可用；Claude Haiku 4.5 → Free 档可用，0.4x",
-      "changeDate": "2026-12-19"
-    },
-    {
-      "guid": "refresh-2026-12-19-tongyi-lingma-qoder-cn",
-      "providerName": "通义灵码 / Qoder CN",
-      "changeText": "免费额度 → 旧社区版补全额度仅面向存量用户",
-      "changeDate": "2026-12-19"
-    },
-    {
-      "guid": "refresh-2026-12-19-moss",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "MOSS-VL 系列限时免费活动新增明确结束时间 → MOSS-VL 系列模型将于 12 月 21 日 15:00 恢复计费；MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOSS-VL-Realtime-1.0 仍为限时 0 积分，页面未注明截止时间",
-      "changeDate": "2026-12-19"
-    },
-    {
-      "guid": "refresh-2026-12-19-inference-net",
-      "providerName": "Inference.net",
-      "changeText": "Fleet 订阅免费额度调整 → Pro $100/月约 14,000 次/周；Fleet $200/月约 28,000 次/周（原为 38,000 次/周）",
-      "changeDate": "2026-12-19"
-    },
-    {
-      "guid": "refresh-2026-12-19-dify",
-      "providerName": "Dify",
-      "changeText": "Sandbox 免费额度新增 → 200 AI credits 一次性额度、500 app runs / month、50 MB 知识库向量存储、1,000 次总量触发事件（不重置）",
-      "changeDate": "2026-12-19"
-    },
-    {
-      "guid": "refresh-2026-12-19-nango",
-      "providerName": "Nango",
-      "changeText": "Free 档额度新增 → 10k tool calls/月、20k webhooks/月、20k proxy requests/月",
-      "changeDate": "2026-12-19"
+      "changeText": "新增 Claude Haiku 4.5 至 Free 模型列表，Free 免费额度不变，模型可用",
+      "changeDate": "2026-12-20"
     }
   ],
-  "findingsCount": 25,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
