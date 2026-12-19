@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-19T07:55:45Z",
+  "generated_at": "2026-12-19T10:17:45Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -119,19 +119,55 @@
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-19-aliyun-qwen",
-      "providerName": "通义千问 Qwen",
-      "changeText": "免费额度适用地域收窄：新用户实名认证并首次开通千问AI平台后，由“大部分模型会自动获得独立的免费额度（通常每模型100万 Token）”改为“仅北京地域的部分模型会自动获得独立免费额度；其他地域调用按目标地域价格计费”（依据：免费额度变更日志 2026-12-19，https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）",
+      "guid": "refresh-2026-12-19-kiro",
+      "providerName": "Kiro",
+      "changeText": "免费模型新增 Claude Haiku 4.5，原 Free 可用模型列表中新增 DeepSeek 3.2、MiniMax M2.1、MiniMax M2.5、GLM-5 和 Qwen3 Coder Next；Claude Sonnet 4.5 仍为 Free 档限量可用（依据：2026-12-19 变更日志）",
       "changeDate": "2026-12-19"
     },
     {
-      "guid": "refresh-2026-12-19-kiro",
-      "providerName": "Kiro",
-      "changeText": "Free 档模型上架：新增 Claude Haiku 4.5 为 Free 档可用模型（0.4x 倍率），此前 Free 档开源权重模型含 DeepSeek 3.2、MiniMax M2.1、MiniMax M2.5、GLM-5、Qwen3 Coder Next，且仅 Claude Sonnet 4.5 限量可用（依据：免费额度变更日志 2026-12-19，https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/llm-intel-changelog.md）",
+      "guid": "refresh-2026-12-19-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "新增 MOSS-MOVA-1.1 限时免费活动；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOSS-VL-Realtime-1.0 限时免费 0 积分，页面未注明截止时间；原 API Nex-N2.6 限时 6 折优惠已结束（依据：2026-12-18 及 2026-12-17 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "新增按月订阅 Inference Pass：Starter $20/月约 12,000 次/月，Pro $100/月约 14,000 次/周，Fleet $200/月约 28,000 次/周；原页面无免费额度，现新增订阅制免费额度（依据：2026-12-18 及 2026-12-17 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-dify",
+      "providerName": "Dify",
+      "changeText": "Sandbox 免费额度新增：500 次应用运行/月，200 AI credits 一次性额度，50 MB 向量存储，1,000 次总量触发事件（不重置）（依据：2026-12-18 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "新增 Lyria 4（lyria-4）模型，该模型 Free 档 RPM / TPM / RPD 均为 Not supported，原免费模型清单中未包含该模型（依据：2026-12-16 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-deepseek",
+      "providerName": "DeepSeek",
+      "changeText": "DeepSeek-V4.1-Flash-1017 升级为 DeepSeek-V4.1-Flash-1214；旧模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 仍可调用但自动由新版本提供服务并按 Flash 计费（依据：2026-12-16 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-moonshot-kimi",
+      "providerName": "月之暗面 Kimi",
+      "changeText": "15 元代金券领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」（依据：2026-12-16 变更日志）",
+      "changeDate": "2026-12-19"
+    },
+    {
+      "guid": "refresh-2026-12-19-stability-ai",
+      "providerName": "Stability AI",
+      "changeText": "新增 Signature Models 训练相关免费步骤，Stable Audio 3.0 使用 Signature Models 时额外计费 2 积分（依据：2026-12-17 变更日志）",
       "changeDate": "2026-12-19"
     }
   ],
-  "findingsCount": 21,
+  "findingsCount": 27,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
