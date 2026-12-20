@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-20T02:16:47Z",
+  "generated_at": "2026-12-20T04:09:52Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -133,41 +133,29 @@
     {
       "guid": "refresh-2026-12-20-inference-net",
       "providerName": "Inference.net",
-      "changeText": "Fleet 订阅层 DeepSeek V4.1 Flash 1214 次数额度由约 38,000 次/周降至约 28,000 次/周；Starter 订阅层 GLM-5.3 约 2,400 次/月降至约 1,400 次/月；Kimi K3.1 Pro 约 1,300 次/月降至约 910 次/月；Kimi K3.1 Pro Cyber 约 480 次/月降至约 310 次/月（依据：2026-12-18 变更日志）",
+      "changeText": "Fleet 订阅每周 DeepSeek 额度由约 38,000 次降至约 28,000 次（依据：2026-12-18 变更日志）",
       "changeDate": "2026-12-20"
     },
     {
       "guid": "refresh-2026-12-20-dify",
       "providerName": "Dify",
-      "changeText": "Sandbox 免费额度新增：每月 500 次应用运行额度、1,000 次总量触发事件额度（依据：2026-12-18 变更日志）",
+      "changeText": "Sandbox 免费额度新增：500 次应用运行/月、1,000 次总量触发事件额度（依据：2026-12-18 变更日志）",
       "changeDate": "2026-12-20"
     },
     {
       "guid": "refresh-2026-12-20-google-gemini",
       "providerName": "Google Gemini",
-      "changeText": "新增无免费层模型 Lyria 4（`lyria-4`）——免费层 RPM / TPM / RPD 均为 Not supported（依据：2026-12-16 变更日志及 AI Studio 定价页）",
+      "changeText": "新增 Lyria 4 (lyria-4) 模型，无免费层（Free tier RPM / TPM / RPD 均为 Not supported，依据：2026-12-16 变更日志）",
       "changeDate": "2026-12-20"
     },
     {
       "guid": "refresh-2026-12-20-deepseek",
       "providerName": "DeepSeek",
-      "changeText": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214，旧模型名 `deepseek-v4-flash`、`deepseek-v4-flash-vision-exp` 已下线，调用自动由新版本提供服务并按 Flash 价格计费（依据：2026-12-16 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-kiro",
-      "providerName": "Kiro",
-      "changeText": "Free 档新增可用模型 Claude Haiku 4.5，确认其与 Claude Sonnet 4.5 同属 Free 可用模型（依据：2026-12-19 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-tongyi-lingma-qoder-cn",
-      "providerName": "通义灵码 / Qoder CN",
-      "changeText": "免费额度仅适用于华北 2（北京），其他地域调用按目标地域价格计费（依据：2026-12-19 变更日志）",
+      "changeText": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214；旧模型名已下线，调用自动由新版本提供服务并按 Flash 价格计费（依据：2026-12-16 变更日志）",
       "changeDate": "2026-12-20"
     }
   ],
-  "findingsCount": 27,
+  "findingsCount": 25,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
