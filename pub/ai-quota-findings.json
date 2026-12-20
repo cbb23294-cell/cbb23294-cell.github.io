@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-20T04:09:52Z",
+  "generated_at": "2026-12-20T06:07:58Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -125,37 +125,13 @@
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-20-du",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "MOSS-VL 系列限时免费活动新增明确结束时间，将于 2026-12-21 15:00 恢复计费（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-inference-net",
-      "providerName": "Inference.net",
-      "changeText": "Fleet 订阅每周 DeepSeek 额度由约 38,000 次降至约 28,000 次（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-dify",
-      "providerName": "Dify",
-      "changeText": "Sandbox 免费额度新增：500 次应用运行/月、1,000 次总量触发事件额度（依据：2026-12-18 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-google-gemini",
-      "providerName": "Google Gemini",
-      "changeText": "新增 Lyria 4 (lyria-4) 模型，无免费层（Free tier RPM / TPM / RPD 均为 Not supported，依据：2026-12-16 变更日志）",
-      "changeDate": "2026-12-20"
-    },
-    {
-      "guid": "refresh-2026-12-20-deepseek",
-      "providerName": "DeepSeek",
-      "changeText": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214；旧模型名已下线，调用自动由新版本提供服务并按 Flash 价格计费（依据：2026-12-16 变更日志）",
+      "guid": "refresh-2026-12-20-modal",
+      "providerName": "Modal",
+      "changeText": "Modal Starter 免费额度明细调整：官方确认 Starter 每月 $30 仅用于算力（GPU/CPU/内存、Functions 和 Sandboxes），不适用于 Model APIs，模型 API 从首次请求起按 token 计费；free_models 由“可自行部署 vLLM、LLM 推理、Whisper、FLUX 等任意模型/函数 —— 调用消耗 每月 $30 免费额度，可抵扣 GPU/CPU 使用，超出后按量计费”改为“可自行部署应用、LLM 推理及其他容器化工作负载 —— Starter 每月 $30 compute 额度，可用于 Functions 和 Sandboxes 的 CPU、内存、GPU 使用；Model APIs 不包含在内，token 从首次请求起计费”。依据：free-llm-intel 变更日志 2026-12-20 Modal 条目（引用官方定价页）。",
       "changeDate": "2026-12-20"
     }
   ],
-  "findingsCount": 25,
+  "findingsCount": 21,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
