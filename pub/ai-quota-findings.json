@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-20T08:07:54Z",
+  "generated_at": "2026-12-20T10:30:59Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -125,13 +125,43 @@
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-20-modal",
-      "providerName": "Modal",
-      "changeText": "免费额度从无 → 每月 $30 免费算力额度（Starter 免费，按月刷新），不适用于 Model APIs，模型 API 从首次请求起计费",
+      "guid": "refresh-2026-12-20-duke-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "MOSS-VL 系列限时免费活动新增明确结束时间，将于 2026-12-21 15:00 恢复计费（依据：2026-12-18 变更日志）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-kiro",
+      "providerName": "Kiro",
+      "changeText": "Free 档新增 Claude Haiku 4.5，模型表确认其与 Claude Sonnet 4.5 同属 Free 可用模型（依据：2026-12-19 变更日志）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-qoder-cn",
+      "providerName": "通义灵码 / Qoder CN",
+      "changeText": "新增 Qoder CN 免费档：限量使用基础模型；符合资格的新用户可试用 Pro 14 天，含 300 Credits（依据：README 中白嫖攻略）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-dify",
+      "providerName": "Dify",
+      "changeText": "Sandbox 免费额度新增：500 次应用运行/月 及 1,000 次总量触发事件额度（依据：2026-12-18 变更日志）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-nango",
+      "providerName": "Nango",
+      "changeText": "Free 档新增每月 10k 次工具调用、20k 个 webhook 和 20k 次代理请求额度（依据：2026-12-17 变更日志）",
+      "changeDate": "2026-12-20"
+    },
+    {
+      "guid": "refresh-2026-12-20-deepseek",
+      "providerName": "DeepSeek",
+      "changeText": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214；旧模型名已下线，调用自动由新版本提供服务并按 Flash 价格计费（依据：2026-12-16 变更日志）",
       "changeDate": "2026-12-20"
     }
   ],
-  "findingsCount": 21,
+  "findingsCount": 26,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
@@ -194,7 +224,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
+    "path": "/v1/chat/completions",
     "attempt": 1
   },
   "pages": [
