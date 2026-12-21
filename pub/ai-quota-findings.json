@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-21T00:25:54Z",
+  "generated_at": "2026-12-21T02:41:55Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,9 +123,57 @@
       "providerName": "额度变化 · AI21 Labs：官方定价页显示提供 7 天内有效的 $10 免费试用额度，无需信用卡，可用于 Jamba Mini 与 Jamba Large 模型。",
       "changeText": "free_quota：原 AI21 Studio 的 $10／7 天 Jamba API 试用已失效。 → $10 免费试用额度 validity：对应的 Jamba API 已于 2026 年 8 月 9 日下线 → 7 天有效 free_models：**无可核实的 Studio 免费模型层**。AI21 已下线其托管的 Jamba API。 → `Jamba Mini` —— $10 试用额度（7 天有效），标准费率 $0.2/1M 输入、$0.4/1M 输出、`Jamba Large` —— $10 试用额度（7 天有效），标准费率 $2/1M 输入、$8/1M 输出 notes：AI21 Maestro API 和 File Library 同日下线。官方定价页仍提到免卡试用，但未说明可用端点及额度。 → 注册无需绑定信用卡。",
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-21-zhipu-glm",
+      "providerName": "智谱 GLM",
+      "changeText": "免费额度 20 次/天 → 10 次/天（依据：智谱 GLM 定价页）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-aliyun-qwen",
+      "providerName": "通义千问 Qwen",
+      "changeText": "新用户免费额度明确仅适用于华北 2（北京），其他地域调用按目标地域计费（依据：free-llm-intel README）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-kiro",
+      "providerName": "Kiro",
+      "changeText": "Kiro Free 新增 Claude Haiku 4.5；模型表确认其与 Claude Sonnet 4.5 同属 Free 可用模型（依据：free-llm-intel README）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-moss",
+      "providerName": "复旦 MOSS (MOSI)",
+      "changeText": "MOSS-VL 系列模型将于 12 月 21 日 15:00 恢复计费；MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 预计限免至 12 月 21 日 15:00（依据：free-llm-intel 变更日志）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "Inference Pass 各档额度及对应模型估算次数下调，Fleet 每周 DeepSeek 额度由约 38,000 次降至约 28,000 次（依据：free-llm-intel 变更日志）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-dify",
+      "providerName": "Dify",
+      "changeText": "Sandbox 新增每月 500 次应用运行额度，并明确 200 AI credits 为基础模型的一次性额度；另新增 50 MB 向量存储和 1,000 次总量触发事件额度（依据：free-llm-intel 变更日志）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "官方 rate-limits 页新增 `Lyria 4` 速率表，其免费层 RPM / TPM / RPD 均为 Not supported，免费模型清单需补充该模型无免费层（依据：free-llm-intel README）",
+      "changeDate": "2026-12-21"
+    },
+    {
+      "guid": "refresh-2026-12-21-deepseek",
+      "providerName": "DeepSeek",
+      "changeText": "DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214，调用方式保持不变；旧模型名仍可调用，但请求也会由该新版本提供服务，并按 Flash 价格计费（依据：free-llm-intel README）",
+      "changeDate": "2026-12-21"
     }
   ],
-  "findingsCount": 20,
+  "findingsCount": 28,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
@@ -189,7 +237,7 @@
   "pool": {
     "ok": true,
     "path": "/chat/completions",
-    "attempt": 1
+    "attempt": 2
   },
   "pages": [
     {
