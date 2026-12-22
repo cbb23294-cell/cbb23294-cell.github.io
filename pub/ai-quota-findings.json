@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-22T17:57:30Z",
+  "generated_at": "2026-12-22T19:10:31Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -127,7 +127,7 @@
     {
       "guid": "refresh-2026-12-23-google-gemini",
       "providerName": "谷歌 Gemini",
-      "changeText": "免费模型清单：上次巡检记录未列出 Gemini Helium（gemini-helium）→ 当前官方定价页列出该模型，免费层输入、输出（含思考 tokens）均为 Free of charge。依据：Google AI Studio 免费层定价页 https://ai.google.dev/pricing；对比基线为 free-llm-intel 变更日志 2026-12-16 的 Gemini 模型清单。此处确认清单新增，不据此推定实际上架日期。",
+      "changeText": "免费模型清单新增记录：上次巡检清单未收录 Gemini Helium → 官方定价页已列出 gemini-helium，Standard 免费层输入、输出（含思考 tokens）均为 Free of charge。依据：Google AI Studio 免费层定价页（https://ai.google.dev/pricing）；前值参照 free-llm-intel 变更日志 2026-12-16 的模型清单。此变化仅表示新增收录，页面未提供实际上架日期。",
       "changeDate": "2026-12-23"
     }
   ],
@@ -180,7 +180,7 @@
   "sources": {
     "openrouter": {
       "ok": true,
-      "freeModels": 16,
+      "freeModels": 15,
       "excluded": [
         "google/lyria-4",
         "google/lyria-3-pro-preview",
