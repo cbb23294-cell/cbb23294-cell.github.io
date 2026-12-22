@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-22T07:14:53Z",
+  "generated_at": "2026-12-22T08:59:54Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,15 +123,9 @@
       "providerName": "额度变化 · AI21 Labs：官方定价页显示提供 7 天内有效的 $10 免费试用额度，无需信用卡，可用于 Jamba Mini 与 Jamba Large 模型。",
       "changeText": "free_quota：原 AI21 Studio 的 $10／7 天 Jamba API 试用已失效。 → $10 免费试用额度 validity：对应的 Jamba API 已于 2026 年 8 月 9 日下线 → 7 天有效 free_models：**无可核实的 Studio 免费模型层**。AI21 已下线其托管的 Jamba API。 → `Jamba Mini` —— $10 试用额度（7 天有效），标准费率 $0.2/1M 输入、$0.4/1M 输出、`Jamba Large` —— $10 试用额度（7 天有效），标准费率 $2/1M 输入、$8/1M 输出 notes：AI21 Maestro API 和 File Library 同日下线。官方定价页仍提到免卡试用，但未说明可用端点及额度。 → 注册无需绑定信用卡。",
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-22-google-gemini",
-      "providerName": "谷歌 Gemini",
-      "changeText": "免费模型清单：上一次巡检记录未列出 Gemini Helium（gemini-helium）→ 当前官方定价页已列出该模型，Standard 的 Free Tier 输入、输出（含思考 tokens）均标为“Free of charge”。所给内容未提供其具体请求额度或限速，不推断其他模型下架。依据：Google AI Studio 免费层定价页（https://ai.google.dev/pricing）；对比基线：free-llm-intel 变更日志 2026-12-16 的 Google Gemini 记录。",
-      "changeDate": "2026-12-22"
     }
   ],
-  "findingsCount": 21,
+  "findingsCount": 20,
   "no_change": false,
   "warnings": [
     "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#18-复旦-moss-mosi' dropped (kept first)",
