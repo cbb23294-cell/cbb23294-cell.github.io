@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-23T01:51:38Z",
+  "generated_at": "2026-12-23T03:30:40Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -135,9 +135,39 @@
       "providerName": "额度变化 · Anyscale：官网首页注册赠额宣传调整为最高 $500 Credits（对应 KubeRay 专项额度），原 pricing 页的 KubeRay Connect 免费试用横幅已下线。",
       "changeText": "free_quota：注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动附带额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5\"） → 主页标示最高可获 **$500 Credits**（原文：\"Get started with up to $500 credit\"）；定价页注册即送 **$100 Anyscale Credits**（原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5",
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-23-tencent-hunyuan",
+      "providerName": "腾讯混元",
+      "changeText": "免费额度领取活动截止日：未明确 → 2026-12-31；免费资源包有效期：1 年 → 语言和多模态理解模型额度自领取起 1 年；免费模型：8 款生文/视觉/翻译模型合并共享 100 万 tokens + Hunyuan-embedding 独立 100 万 → 全部语言模型 100 万 Tokens + 全部多模态理解模型 100 万 Tokens，主账号共享；并发：默认 5 并发 → 主账号共享（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-anthropic",
+      "providerName": "Anthropic Claude",
+      "changeText": "API 免费额度：官方 FAQ 确认新用户有测试赠额（公开页未标金额期限）→ Claude API 没有免费档、自助试用或新用户免费额度，起步需购买 $5 Credits；免费模型层：新用户少量测试 credits 可抵扣付费模型 → API 无免费模型层，Claude 模型 API 按量付费（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-groq",
+      "providerName": "Groq Cloud",
+      "changeText": "免费层限速：gpt-oss-120b/gpt-oss-20b/qwen3.8-27b 30 RPM/1,000 RPD → 10 RPM/100 RPD；llama-prompt-guard-2-22m/86m 30 RPM/14.4K RPD → 10 RPM/100 RPD；whisper-large-v3/turbo 20 RPM/2,000 RPD → 10 RPM/100 RPD，ASD 28.8K → 7.2K；tier_caveats 中 gpt-oss 限速 30 RPM → 10 RPM（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-ai21-labs",
+      "providerName": "AI21 Labs",
+      "changeText": "Jamba API：可用，$10 免费试用额度，7 天有效 → 已于 2026-08-09 下线，新平台免费额度未核实；免费模型：Jamba Mini/Jamba Large $10 试用 → 无可核实的 Studio 免费推理端点（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "免费推理额度：付费订阅 Inference Pass 各档包含估算次数 → 未核实无需付费即可领取的免费推理额度，Inference Pass 为付费订阅；有效期：100 万请求为档内包含额度（是否按月重置未载明）→ 不适用，付费 Starter 按月重置，Pro/Fleet 按周重置（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-23"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 27,
   "no_change": false,
   "warnings": [
     "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
@@ -179,7 +209,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -198,7 +228,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
+    "path": "/v1/chat/completions",
     "attempt": 1
   },
   "pages": [
@@ -238,7 +268,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
