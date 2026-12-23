@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-23T09:40:56Z",
+  "generated_at": "2026-12-23T12:04:04Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -138,12 +138,30 @@
     },
     {
       "guid": "refresh-2026-12-23-tencent-hunyuan",
-      "providerName": "腾讯混元 (TokenHub)",
-      "changeText": "免费额度由 0 变为 100 万 tokens（8 款生文/多模态模型共享）+ 100 万 tokens 文本嵌入模型，活动截止至 2026-12-31（依据：2026-12-23 核查）",
+      "providerName": "腾讯混元",
+      "changeText": "新人免费体验包活动截止日：未注明 → 2026-12-31；免费额度规则由“8款生文/多模态模型共享100万 tokens”迁移为语言模型与多模态理解模型均列有100万 Tokens 免费体验额度，主账号共享，额度有效期均为1年。依据：free-llm-intel 变更日志（2026-12-23，记录 TokenHub 官方文档核查；数字待核实）。",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-anthropic-claude",
+      "providerName": "Anthropic Claude",
+      "changeText": "API 免费权益：新用户测试赠额（金额和期限未明确）→ 无免费档、自助试用或新用户免费额度；起步需购买 $5 Credits，网页端 Claude Free 不等于 API 免费。依据：free-llm-intel 变更日志（2026-12-23，记录 Anthropic 官方 API 定价 FAQ 核查；$5 数字待核实）。",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-groq-cloud",
+      "providerName": "Groq Cloud",
+      "changeText": "免费层限速下调：openai/gpt-oss-120b、openai/gpt-oss-20b 及 qwen/qwen3.8-27b 的 RPM/RPD 由 30 RPM/1,000 RPD → 10 RPM/100 RPD；gpt-oss-safeguard-20b 的 RPD 由1,000→100；prompt-guard 的 RPM/RPD 由30/14.4K→10/100；Whisper 的 RPM/RPD 由20/2,000→10/100。依据：free-llm-intel 变更日志（2026-12-23，称依据 Groq 官方免费速率表；数字待核实）。",
+      "changeDate": "2026-12-23"
+    },
+    {
+      "guid": "refresh-2026-12-23-ai21-labs",
+      "providerName": "AI21 Labs",
+      "changeText": "Jamba 免费 API：$10、7天试用（Jamba Mini/Large）→ 旧 Jamba API 已于2026-08-09下线，当前无可核实的 Studio 免费推理端点；相关免费模型/API 下架。依据：free-llm-intel 变更日志（2026-12-23，记录 AI21 官方平台核查；数字及下线状态待核实）。",
       "changeDate": "2026-12-23"
     }
   ],
-  "findingsCount": 23,
+  "findingsCount": 26,
   "no_change": false,
   "warnings": [
     "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
