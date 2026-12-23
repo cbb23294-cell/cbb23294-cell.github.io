@@ -1,18 +1,18 @@
 {
- "collectedAt": "2026-12-23T16:19:20Z",
+ "collectedAt": "2026-12-23T16:25:19Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-23T16:19:20Z",
+   "collectedAt": "2026-12-23T16:25:19Z",
    "cpuPct": 6.1,
-   "load1": 0.0,
-   "load5": 0.05,
-   "load15": 0.07,
+   "load1": 0.07,
+   "load5": 0.06,
+   "load15": 0.06,
    "uptimeDays": 181.1,
-   "memUsedMb": 464,
+   "memUsedMb": 466,
    "memTotalMb": 1019,
    "diskUsedGb": 8.2,
    "diskTotalGb": 18.2,
@@ -27,18 +27,18 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 137.781,
-     "packetLoss": 0.0
+     "latencyMs": 136.97,
+     "packetLoss": 20.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 184.1,
+     "latencyMs": 187.411,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 185.286,
-     "packetLoss": 40.0
+     "latencyMs": 186.332,
+     "packetLoss": 20.0
     }
    ]
   },
@@ -47,13 +47,13 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-23T16:19:26Z",
-   "cpuPct": 4.8,
+   "collectedAt": "2026-12-23T16:25:26Z",
+   "cpuPct": 0.0,
    "load1": 0.0,
    "load5": 0.0,
    "load15": 0.0,
    "uptimeDays": 37.1,
-   "memUsedMb": 489,
+   "memUsedMb": 483,
    "memTotalMb": 1775,
    "diskUsedGb": 6.6,
    "diskTotalGb": 39.3,
@@ -68,17 +68,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 24.31,
+     "latencyMs": 24.47,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 39.657,
+     "latencyMs": 39.444,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.141,
+     "latencyMs": 7.153,
      "packetLoss": 0.0
     }
    ]
