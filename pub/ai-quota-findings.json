@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-24T18:00:36Z",
+  "generated_at": "2026-12-24T20:01:45Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -135,9 +135,39 @@
       "providerName": "额度变化 · Anyscale：官网首页注册赠额宣传调整为最高 $500 Credits（对应 KubeRay 专项额度），原 pricing 页的 KubeRay Connect 免费试用横幅已下线。",
       "changeText": "free_quota：注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动附带额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5\"） → 主页标示最高可获 **$500 Credits**（原文：\"Get started with up to $500 credit\"）；定价页注册即送 **$100 Anyscale Credits**（原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5",
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-25-groq",
+      "providerName": "Groq Cloud",
+      "changeText": "免费速率从 30 RPM / 1,000 RPD 降至 10 RPM / 100 RPD（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-25"
+    },
+    {
+      "guid": "refresh-2026-12-25-kiro",
+      "providerName": "Kiro",
+      "changeText": "新增 Claude Haiku 4.5 至 Free 模型列表（依据：free-llm-intel 变更日志 2026-12-18）",
+      "changeDate": "2026-12-25"
+    },
+    {
+      "guid": "refresh-2026-12-25-dify",
+      "providerName": "Dify",
+      "changeText": "Sandbox 每月应用运行额度由未明确提升至 500 次（依据：free-llm-intel 变更日志 2026-12-20）",
+      "changeDate": "2026-12-25"
+    },
+    {
+      "guid": "refresh-2026-12-25-moss",
+      "providerName": "复旦 MOSS",
+      "changeText": "MOSS-Live 1.1 限免截止日期从无限期改为 2026-12-21 15:00（依据：free-llm-intel 变更日志 2026-12-18）",
+      "changeDate": "2026-12-25"
+    },
+    {
+      "guid": "refresh-2026-12-25-moss-2",
+      "providerName": "复旦 MOSS",
+      "changeText": "新增 MOSS-MOVA-1.1 限时免费模型（依据：free-llm-intel 变更日志 2026-12-23）",
+      "changeDate": "2026-12-25"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 27,
   "no_change": false,
   "warnings": [
     "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
@@ -198,7 +228,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
