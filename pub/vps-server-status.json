@@ -1,16 +1,16 @@
 {
- "collectedAt": "2026-12-24T05:15:15Z",
+ "collectedAt": "2026-12-24T05:21:30Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-24T05:15:15Z",
+   "collectedAt": "2026-12-24T05:21:30Z",
    "cpuPct": 6.2,
-   "load1": 0.21,
-   "load5": 0.16,
-   "load15": 0.11,
+   "load1": 0.18,
+   "load5": 0.15,
+   "load15": 0.1,
    "uptimeDays": 181.6,
    "memUsedMb": 432,
    "memTotalMb": 1019,
@@ -20,24 +20,24 @@
    "netMonthLimitGb": 1074,
    "netRxTotalGb": 336.3,
    "netTxTotalGb": 352.3,
-   "netRxMbps": 0.02,
-   "netTxMbps": 0.02,
+   "netRxMbps": 0.01,
+   "netTxMbps": 0.01,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 137.633,
-     "packetLoss": 20.0
+     "latencyMs": 137.887,
+     "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 183.381,
+     "latencyMs": 182.629,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 184.279,
+     "latencyMs": 187.91,
      "packetLoss": 0.0
     }
    ]
@@ -47,13 +47,13 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-24T05:15:24Z",
+   "collectedAt": "2026-12-24T05:21:37Z",
    "cpuPct": 4.5,
-   "load1": 0.0,
-   "load5": 0.0,
-   "load15": 0.0,
+   "load1": 0.08,
+   "load5": 0.02,
+   "load15": 0.01,
    "uptimeDays": 37.6,
-   "memUsedMb": 481,
+   "memUsedMb": 477,
    "memTotalMb": 1775,
    "diskUsedGb": 6.6,
    "diskTotalGb": 39.3,
@@ -68,17 +68,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 24.499,
+     "latencyMs": 24.314,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 37.692,
+     "latencyMs": 37.89,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.164,
+     "latencyMs": 7.148,
      "packetLoss": 0.0
     }
    ]
