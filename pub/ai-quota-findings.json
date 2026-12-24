@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-24T20:01:45Z",
+  "generated_at": "2026-12-24T22:00:42Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -47,7 +47,7 @@
       "changeDate": "Sat, 19 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#81-kiro-aws-背景-agentic-ide",
+      "guid": "https://github.com/rockbenben/free-llm-intel#80-kiro-aws-背景-agentic-ide",
       "providerName": "额度变化 · Kiro：Kiro Free 新增 Claude Haiku 4.5；模型表确认其与 Claude Sonnet 4.5 同属 Free 可用模型。",
       "changeText": "free_models：开源权重模型 —— Free 档可用 DeepSeek 3.2、MiniMax M2.1、MiniMax M2.5、GLM-5 和 Qwen3 Coder Next，按模型倍率消耗每月 50 Credits、Claude Sonnet 4.5 —— Free 档限量可用 → 开源权重模型 —— Free 档可用 DeepSeek 3.2、MiniMax M2.1、MiniMax M2.5、GLM-5 和 Qwen3 Coder Next，按模型倍率消耗每月 50 Credits、Claude Sonnet 4.5 —— Free 档限量可用、Claude Haiku 4.5 —— Free 档可用，0.4x",
       "changeDate": "Sat, 19 Dec 2026 00:00:00 +0000"
@@ -59,7 +59,7 @@
       "changeDate": "Fri, 18 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#85-dify-云版-sandbox",
+      "guid": "https://github.com/rockbenben/free-llm-intel#84-dify-云版-sandbox",
       "providerName": "额度变化 · Dify：Sandbox 新增每月 500 次应用运行额度，并明确 200 AI credits 为基础模型的一次性额度；另新增 50 MB 向量存储和 1,000 次总量触发事件额度。",
       "changeText": "free_quota：Sandbox 免费：**200 message credits**、5 Apps、1 Member、50 知识库文档、50MB 知识库存储 → Sandbox 免费：**200 AI credits total（basic models，一次性）**、**500 app runs / month**、5 Apps、1 Member、50 知识库文档、50 MB 知识库向量存储、1,000 次总量触发事件（不重置） free_models：Sandbox message credits —— 200 条一次性体验额度，按模型类型消耗（不同模型消耗速率不同）；用尽后可切自己的 API Key 继续 → 基础模型 —— 200 AI credits 一次性额度；按模型类型消耗（用量因模型而异）；用尽后可使用自己的 API Key，按提供商费率计费",
       "changeDate": "Fri, 18 Dec 2026 00:00:00 +0000"
@@ -71,7 +71,7 @@
       "changeDate": "Thu, 17 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#86-nango-第三方集成--api-连接",
+      "guid": "https://github.com/rockbenben/free-llm-intel#85-nango-第三方集成--api-连接",
       "providerName": "额度变化 · Nango：Free 档新增每月 10k 次工具调用、20k 个 webhook 和 20k 次代理请求额度，原有额度及每月重置规则仍在。",
       "changeText": "free_quota：Free $0/月：10 个 connections、**10 hours 计算/月**、10GB 数据传输/月、不限 environments → Free $0/月：10 个 connections、10k tool calls/月、20k webhooks/月、20k proxy requests/月、10 小时计算/月、10GB 数据传输/月；每月重置，超出需升级 free_models：**无免费模型层**——免费的是集成同步算力（10 小时计算/月 + 10GB 传输/月），与模型额度无关 → **无免费模型层**——免费的是集成与 API 连接用量（10 个 connections、10k tool calls/月、20k webhooks/月、20k proxy requests/月、10 小时计算/月、10GB 数据传输/月），与模型额度无关",
       "changeDate": "Thu, 17 Dec 2026 00:00:00 +0000"
@@ -135,39 +135,9 @@
       "providerName": "额度变化 · Anyscale：官网首页注册赠额宣传调整为最高 $500 Credits（对应 KubeRay 专项额度），原 pricing 页的 KubeRay Connect 免费试用横幅已下线。",
       "changeText": "free_quota：注册即送 **$100 Anyscale Credits**（官方 pricing 页原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动附带额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5\"） → 主页标示最高可获 **$500 Credits**（原文：\"Get started with up to $500 credit\"）；定价页注册即送 **$100 Anyscale Credits**（原文：\"Get started with $100 credit\"）；另有 **KubeRay 专项 $500 Credits**（原文：\"$500 in Credits for KubeRay\"）；项目模板一键启动额度分别为 **Multimodal AI 工作流 $3、LLM 训练与推理 $5、微调 PI0.5 VLA $5**（原文：\"Launch project with $3\"、\"Launch project with $5",
       "changeDate": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-25-groq",
-      "providerName": "Groq Cloud",
-      "changeText": "免费速率从 30 RPM / 1,000 RPD 降至 10 RPM / 100 RPD（依据：free-llm-intel 变更日志 2026-12-23）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-kiro",
-      "providerName": "Kiro",
-      "changeText": "新增 Claude Haiku 4.5 至 Free 模型列表（依据：free-llm-intel 变更日志 2026-12-18）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-dify",
-      "providerName": "Dify",
-      "changeText": "Sandbox 每月应用运行额度由未明确提升至 500 次（依据：free-llm-intel 变更日志 2026-12-20）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-moss",
-      "providerName": "复旦 MOSS",
-      "changeText": "MOSS-Live 1.1 限免截止日期从无限期改为 2026-12-21 15:00（依据：free-llm-intel 变更日志 2026-12-18）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-moss-2",
-      "providerName": "复旦 MOSS",
-      "changeText": "新增 MOSS-MOVA-1.1 限时免费模型（依据：free-llm-intel 变更日志 2026-12-23）",
-      "changeDate": "2026-12-25"
     }
   ],
-  "findingsCount": 27,
+  "findingsCount": 22,
   "no_change": false,
   "warnings": [
     "fetch: feed[9] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
