@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-25T07:59:56Z",
+  "generated_at": "2026-12-25T10:11:55Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -147,33 +147,9 @@
       "providerName": "额度变化 · Cerebras：新增上线 Inkling 2 Small 模型（评估可用至 2027 年 1 月 13 日），Free Trial 层支持 15 RPM / 30K uncached TPM，单请求限 2 张图片。",
       "changeText": "free_models：**`gpt-oss-120b`** —— Free Trial 层限额 **5 RPM / 30K uncached TPM（90K total TPM）/ 1M TPH / 1M TPD**、**`qwen-3.8-27b`** —— Free Trial 层限额 **300 RPM / 150K uncached TPM（临时提升至 750K total TPM）/ 无小时与每日限制**；单请求限 2 张图片、10 MiB 请求载荷、Llama 模型已不在公共目录（旧“永久免费 Developer Tier / 30 RPM / 60K TPM”说法均已过时） → **`inkling-2-small`** —— Free Trial 层限额 **15 RPM / 30K uncached TPM（150K total TPM）/ 1M TPH / 1M TPD**；单请求限 2 张图片、10 MiB 请求载荷（评估可用至 2027 年 1 月 13 日）、**`gpt-oss-120b`** —— Free Trial 层限额 **5 RPM / 30K uncached TPM（90K total TPM）/ 1M TPH / 1M TPD**、**`qwen-3.8-27b`** —— Free Trial 层限额 **300 RPM / 150",
       "changeDate": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-25-stepfun",
-      "providerName": "阶跃星辰 StepFun",
-      "changeText": "免费层个人账户 V0 TPM 上限 500,000 → 2,000,000（依据：free-llm-intel 变更日志 2026-12-25）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-parallel-ai",
-      "providerName": "Parallel Web API",
-      "changeText": "新增 Launch 免费 MCP 网页搜索（无需账号，限速随实际使用调整）；Build 每月 $5 免费额度维持不变（依据：free-llm-intel 变更日志 2026-12-25）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-morph-labs",
-      "providerName": "Morph Labs",
-      "changeText": "免费模型目录变更：新增 GLM-5.4、Qwen4 35B A3B、DeepSeek V4.1 Flash 1214，部分旧 abliterated 变体下架/转为需审批；Ultra $200/月不限量仅限 Kimi K3.1 与 DeepSeek V4.1 Flash（依据：free-llm-intel 变更日志 2026-12-25）",
-      "changeDate": "2026-12-25"
-    },
-    {
-      "guid": "refresh-2026-12-25-novita-ai",
-      "providerName": "Novita AI",
-      "changeText": "Ling 3.0 Flash Fin 旧模型价表条目已不可在现行公开价表确认，未核实当前公开可免费调用的模型（依据：free-llm-intel 变更日志 2026-12-25）",
-      "changeDate": "2026-12-25"
     }
   ],
-  "findingsCount": 28,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-inferencenet' dropped (kept first)",
