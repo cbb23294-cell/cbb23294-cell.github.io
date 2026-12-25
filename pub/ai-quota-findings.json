@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-25T00:07:59Z",
+  "generated_at": "2026-12-25T01:16:59Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -151,37 +151,37 @@
     {
       "guid": "refresh-2026-12-25-deepinfra",
       "providerName": "DeepInfra",
-      "changeText": "无免费模型层 → 无免费模型层（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "无免费模型层 → 代表模型 DeepSeek-V4-Pro（$1.30/$2.60）、DeepSeek-V4-Flash（$0.06/$0.18）、DeepSeek-R1-0528、Qwen3-Max、Qwen3-Coder-480B、Llama-4-Maverick/Scout、Llama-3.3-70B-Turbo、语音 Voxtral 系列均需绑卡或预付后调用",
       "changeDate": "2026-12-25"
     },
     {
       "guid": "refresh-2026-12-25-novita-ai",
       "providerName": "Novita AI",
-      "changeText": "Apodex 1.1 Mini 曾上线限免，现行目录未确认仍可免费调用。LLM API 按使用量计费；符合资格的账号可依活动条款用试用额度抵扣，具体以账号可用额度为准。（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "Apodex 1.1 Mini 曾上线限免。现行模型目录未列出，原详情入口返回 404，无法确认仍可免费调用。LLM API 按使用量计费；符合资格的账号可依活动条款用试用额度抵扣，具体以账号可用额度为准。Ling 3.0 Flash Fin 的旧模型价表条目已不可在现行公开价表确认",
       "changeDate": "2026-12-25"
     },
     {
       "guid": "refresh-2026-12-25-openrouter",
       "providerName": "OpenRouter",
-      "changeText": "免费模型请求如使用付费插件（如网页搜索）仍受预算限制，辅助服务可能计费；免费模型限额维持不变。（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "免费模型请求如使用付费插件（如网页搜索）仍受预算限制，辅助服务可能计费；免费模型限额维持不变",
       "changeDate": "2026-12-25"
     },
     {
       "guid": "refresh-2026-12-25-parallel-ai",
       "providerName": "Parallel Web API",
-      "changeText": "Launch 免费 MCP 无需账号与 Build 绑卡赠额为不同服务入口，维持 API 月赠 $5 条款。（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "Launch 免费 MCP 无需账号与 Build 绑卡赠额为不同服务入口，维持 API 月赠 $5 条款。Build（Pay-as-you-go）：符合条件的绑卡组织每月自动获一笔 $5 免费额度，按各 API 单价抵扣；注册最高另赠 $80，另有最高 $250 startup credits。Web 数据与搜索 API —— 共享每月 $5 额度。按最低单价计算，最多抵扣 5,000 次 Search 请求或 5,000 个 Extract URL；混用各 API 时按实际单价扣减",
       "changeDate": "2026-12-25"
     },
     {
       "guid": "refresh-2026-12-25-stepfun",
       "providerName": "阶跃星辰 StepFun",
-      "changeText": "个人 V0 按量 API 的 TPM 上调到 200 万；公开价表新增 DeepSeek V4.1 Flash 峰谷计价，均非免费权益。（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "个人 V0 按量 API 的 TPM 上调到 200 万；公开价表新增 DeepSeek V4.1 Flash 峰谷计价，均非免费权益",
       "changeDate": "2026-12-25"
     },
     {
       "guid": "refresh-2026-12-25-morph-labs",
       "providerName": "Morph Labs",
-      "changeText": "免费层 **每月 200 次请求**（200 req free every month，按月重置）；付费 Ultra **$200/月** 的不限量范围明确为 Kimi K3.1 和 DeepSeek V4.1 Flash，不代表全模型不限量。（依据：free-llm-intel 变更日志 2026-12-25）",
+      "changeText": "免费层每月 200 次请求（200 req free every month，按月重置）；另有 Ultra 订阅 $200/月不限量范围仅 Kimi K3.1 和 DeepSeek V4.1 Flash，不代表全模型不限量。、专用 API：Fast Apply `morph-v3-fast`（$0.80 输入 / $1.20 输出每 1M，262K）、`morph-v3-large`（$0.90 输入 / $1.90 输出每 1M，262K）、WarpGrep `morph-warp-grep-v2`（$0.80/100K，100K 上下文，Pro 为 1M）、Compact `morph-compact`（$0.20 输入 / $0.50 输出每 1M，1M）、System One `reflex`（$0.042 输入 / $0.002 cached 每 1M，64K）、Prism `prism-text`（AI 文本检测，$0.042 输入/1M，300 词窗口）、Router `morph-router`（$0.005/次）、语音转文字 `morph-transcribe`（$4.00 输入 / $0.00 输出每 1M，1 小时音频；音频按输入 token 计费，每音频小时 45,000 token，输出免费）、实时流式 `morph-transcribe-live`（$4.40 输入 / $0.00 输出每 1M，实时；同一音频 token 计量规则）",
       "changeDate": "2026-12-25"
     }
   ],
@@ -225,7 +225,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response",
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
     "publish[30] dropped (over MAX_FINDINGS=30 cap)",
     "publish[31] dropped (over MAX_FINDINGS=30 cap)",
     "publish[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -289,7 +289,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
