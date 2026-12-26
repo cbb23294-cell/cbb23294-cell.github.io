@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-25T23:18:43Z",
+  "generated_at": "2026-12-26T01:17:42Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -11,40 +11,28 @@
       "changeDate": "2026-12-26"
     },
     {
-      "guid": "refresh-2026-12-26-iflytek-maas",
-      "providerName": "讯飞星辰 MaaS",
-      "changeText": "年终活动新增付费抢购入口：前为仅列注册免费领 10 亿 Tokens；后为保留注册免费领 10 亿 Spark-X2.6 Tokens，另列 1 亿 Tokens 的 ¥2.9 抢购入口，并明确该入口为付费非免费额度。依据：免费 LLM Intel 变更日志（2026-12-26）",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-inference-net",
-      "providerName": "Inference.net",
-      "changeText": "免费推理权益被移除：前为“不适用；付费 Starter 按月重置，Pro/Fleet 按周重置”；后明确为“无已核实免费推理权益”。依据：免费 LLM Intel 变更日志（2026-12-26）",
-      "changeDate": "2026-12-26"
-    },
-    {
       "guid": "refresh-2026-12-26-moss",
       "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "MOSS-MOVA-1.1 限免截止日期变更：前为“暂未公示截止日期”；后为官方公告将于 2026-12-28 15:00 开始计费。依据：免费 LLM Intel 变更日志（2026-12-26）",
+      "changeText": "免费活动截止日由“暂未公示”变为 2026-12-28 15:00 开始计费（MOSS-MOVA-1.1；依据：llm-intel-changelog.md 2026-12-26 条目，官方公告）。",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-siliconflow",
       "providerName": "硅基流动",
-      "changeText": "免费模型清单调整：Xing4.1-Preview 从 0 元免费调整为已标价（输入 ¥0.30、输出 ¥1.20/百万 tokens，缓存 ¥0.015/百万 tokens）；XingChenGSR V1.0 未复核到免费标价，不再列为已确认免费模型。依据：免费 LLM Intel 变更日志（2026-12-26）",
+      "changeText": "免费模型 `Xing4.1-Preview` 已下架（转为收费：输入 ¥0.30/输出 ¥1.20 百万 tokens），`XingChenGSR V1.0` 移出已确认免费模型（依据：llm-intel-changelog.md 2026-12-26 条目，硅基流动定价页）。",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-together-ai",
       "providerName": "Together AI",
-      "changeText": "零价模型权益被移除：Ternary Bonsai 27B 和 Tev1 4B Experimental 此前列为 Free，本次公开定价页未复核到其有效零价权益，不再作为当前可用免费模型。依据：免费 LLM Intel 变更日志（2026-12-26）",
+      "changeText": "`Ternary Bonsai 27B` 与 `Tev1 4B Experimental` 移出已确认免费模型（公开定价页未复核到零价权益，待核实；依据：llm-intel-changelog.md 2026-12-26 条目）。",
       "changeDate": "2026-12-26"
     }
   ],
-  "findingsCount": 6,
+  "findingsCount": 4,
   "no_change": false,
   "warnings": [
-    "fetch: changes feed unavailable: IncompleteRead(65536 bytes read, 207700 more expected)",
+    "fetch: changes feed unavailable: IncompleteRead(81920 bytes read, 191316 more expected)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -60,7 +48,7 @@
     },
     "changesFeed": {
       "ok": false,
-      "error": "IncompleteRead(65536 bytes read, 207700 more expected)"
+      "error": "IncompleteRead(81920 bytes read, 191316 more expected)"
     }
   },
   "pool": {
