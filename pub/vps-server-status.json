@@ -1,43 +1,43 @@
 {
- "collectedAt": "2026-12-26T12:02:28Z",
+ "collectedAt": "2026-12-26T12:08:10Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-26T12:02:28Z",
+   "collectedAt": "2026-12-26T12:08:10Z",
    "cpuPct": 9.4,
-   "load1": 0.42,
-   "load5": 0.26,
-   "load15": 0.14,
+   "load1": 0.38,
+   "load5": 0.31,
+   "load15": 0.19,
    "uptimeDays": 183.9,
-   "memUsedMb": 465,
+   "memUsedMb": 463,
    "memTotalMb": 1019,
    "diskUsedGb": 9.4,
    "diskTotalGb": 18.2,
-   "netMonthUsedGb": 325.6,
+   "netMonthUsedGb": 325.7,
    "netMonthLimitGb": 1074,
    "netRxTotalGb": 375.0,
-   "netTxTotalGb": 397.9,
-   "netRxMbps": 2.29,
-   "netTxMbps": 2.23,
+   "netTxTotalGb": 398.0,
+   "netRxMbps": 0.74,
+   "netTxMbps": 0.76,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 138.309,
-     "packetLoss": 0.0
+     "latencyMs": 137.152,
+     "packetLoss": 40.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 185.086,
+     "latencyMs": 184.839,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 184.585,
+     "latencyMs": 186.921,
      "packetLoss": 20.0
     }
    ]
@@ -47,13 +47,13 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-26T12:02:34Z",
-   "cpuPct": 4.5,
-   "load1": 0.04,
+   "collectedAt": "2026-12-26T12:08:17Z",
+   "cpuPct": 0.0,
+   "load1": 0.05,
    "load5": 0.01,
    "load15": 0.0,
    "uptimeDays": 39.9,
-   "memUsedMb": 485,
+   "memUsedMb": 468,
    "memTotalMb": 1775,
    "diskUsedGb": 6.7,
    "diskTotalGb": 39.3,
@@ -61,24 +61,24 @@
    "netMonthLimitGb": 100.0,
    "netRxTotalGb": 3.3,
    "netTxTotalGb": 2.5,
-   "netRxMbps": 0.01,
-   "netTxMbps": 0.01,
+   "netRxMbps": 0.05,
+   "netTxMbps": 0.03,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 24.543,
+     "latencyMs": 24.545,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 38.107,
+     "latencyMs": 38.182,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.163,
+     "latencyMs": 7.268,
      "packetLoss": 0.0
     }
    ]
