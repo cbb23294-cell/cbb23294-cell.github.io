@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-26T05:14:41Z",
+  "generated_at": "2026-12-26T07:13:59Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -143,39 +143,34 @@
       "changeDate": "Wed, 16 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#4-kimi-月之暗面",
-      "providerName": "额度变化 · 月之暗面 Kimi：15 元代金券的领取门槛由「注册并完成实名认证」改为「完成首次充值后领取」，赠券不再是完成认证即可得，而是付费后的首充福利。",
-      "changeText": "free_quota：实名认证赠送 **15 元代金券**（官方问答明确：“国内新用户注册并完成认证后获赠的 15 元代金券可用于 Kimi K3.1 Pro 和 Kimi K3，不可用于高速版 Kimi K3.1 Pro Highspeed”）；有效期官方未载明，以券面标注为准 → 国内用户**完成首次充值后可领取 15 元代金券**（官方问答明确：“国内用户完成首次充值后领取的 15 元代金券可用于 Kimi K3.1 Pro 和 Kimi K3，不可用于高速版 Kimi K3.1 Pro Highspeed”）；有效期官方未载明，以券面标注为准。个人充值仍需先完成个人认证。 free_models：`kimi-k3.1-pro`、`kimi-k3`（1,048,576 tokens 上下文）—— 付费模型，**可用 15 元代金券抵扣**；不可用于高速版 `Kimi K3.1 Pro Highspeed`、`kimi-k2.7-code`、`kimi-k2.6`（256K）—— 付费模型；官方提示将于 2026 年 10 月 31 日起停止向新注册用户开放，计划 12 月底下线、旧 `moonshot-v1` 全系列与 `kimi-k2.5` 已下线 → `kimi-k3.1-pro`、`kimi-k3`（1,048,576 tokens 上下文）—— 付费模型，**完成首次",
-      "changeDate": "Wed, 16 Dec 2026 00:00:00 +0000"
-    },
-    {
       "guid": "refresh-2026-12-26-moss",
       "providerName": "复旦 MOSS",
-      "changeText": "活动截止日从未公示明确至 2026-12-28 15:00 开始计费（依据：复旦 MOSS 官方公告）",
+      "changeText": "MOSS-MOVA-1.1 限时免费结束，自 2026-12-28 15:00 开始计费，免费额度 0 → 付费",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-siliconflow",
       "providerName": "硅基流动",
-      "changeText": "免费模型 Xing4.1-Preview 移除（现标价 ¥0.30/¥1.20/百万tokens），新增免费模型 GLM-Z1-9B-0414（依据：硅基流动定价页）",
+      "changeText": "Xing4.0-29B 与 XingChenGSR-V1.0 两款模型从免费列表中移除",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-together-ai",
       "providerName": "Together AI",
-      "changeText": "免费模型 Ternary Bonsai 27B / Tev1 4B Experimental 确认不再提供零价权益（现需首充 $15 方可调用，依据：Together AI 官方价格页与充值文档）",
+      "changeText": "Tev1-4B-experimental 模型下架",
       "changeDate": "2026-12-26"
     }
   ],
-  "findingsCount": 27,
+  "findingsCount": 26,
   "no_change": false,
   "warnings": [
-    "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
-    "fetch: feed[19] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[20] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
-    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
-    "fetch: feed[29] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#14-硅基流动-silicon' dropped (kept first)",
+    "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#40-together-ai' dropped (kept first)",
+    "fetch: feed[17] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
+    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
+    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[26] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
     "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -207,7 +202,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
@@ -221,12 +216,12 @@
     },
     "changesFeed": {
       "ok": true,
-      "items": 145
+      "items": 147
     }
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
@@ -266,7 +261,7 @@
       "url": "https://console.groq.com/docs/rate-limits",
       "ok": false,
       "chars": 0,
-      "error": "Remote end closed connection without response"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "商汤日日新 Token Plan",
