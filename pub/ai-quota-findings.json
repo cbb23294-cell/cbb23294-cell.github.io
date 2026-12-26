@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-26T03:15:42Z",
+  "generated_at": "2026-12-26T05:14:41Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -150,42 +150,24 @@
     },
     {
       "guid": "refresh-2026-12-26-moss",
-      "providerName": "复旦 MOSS (MOSI)",
-      "changeText": "MOSS-MOVA-1.1 限时免费计费节点由“暂未公示截止日期” → 官方公告 2026-12-28 15:00 开始计费（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
+      "providerName": "复旦 MOSS",
+      "changeText": "活动截止日从未公示明确至 2026-12-28 15:00 开始计费（依据：复旦 MOSS 官方公告）",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-siliconflow",
-      "providerName": "SiliconFlow 硅基流动",
-      "changeText": "免费模型 Xing4.1-Preview 由“0 元调用” → 标价输入 ¥0.30、输出 ¥1.20/百万 tokens、缓存 ¥0.015/百万 tokens，并移出推荐免费模型列表（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
+      "providerName": "硅基流动",
+      "changeText": "免费模型 Xing4.1-Preview 移除（现标价 ¥0.30/¥1.20/百万tokens），新增免费模型 GLM-Z1-9B-0414（依据：硅基流动定价页）",
       "changeDate": "2026-12-26"
     },
     {
       "guid": "refresh-2026-12-26-together-ai",
       "providerName": "Together AI",
-      "changeText": "Ternary Bonsai 27B 与 Tev1 4B Experimental 由公开定价页列出的零价权益 → 本次未复核到有效零价模型权益，移出可用免费模型（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-stepfun",
-      "providerName": "阶跃星辰 StepFun",
-      "changeText": "个人账户 V0 限速 TPM 由 500,000 → 2,000,000（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-morph-labs",
-      "providerName": "Morph Labs",
-      "changeText": "免费模型列表变更：移除 morph-ergo-abliterated、morph-kimik3-abliterated、morph-glm53-744b、morph-dsv41flash 等旧变体 → 新增 morph-glm54（GLM-5.4）、morph-dsv41flash-1214（DeepSeek V4.1 Flash 1214）、morph-qwen4-35b-a3b（Qwen4 35B A3B）（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-tencent-hunyuan",
-      "providerName": "腾讯混元 (TokenHub)",
-      "changeText": "新人免费体验包领取活动截止日由未明确 → 明确为 2026-12-31（依据：免费大模型额度情报变更日志 llm-intel-changelog.md）",
+      "changeText": "免费模型 Ternary Bonsai 27B / Tev1 4B Experimental 确认不再提供零价权益（现需首充 $15 方可调用，依据：Together AI 官方价格页与充值文档）",
       "changeDate": "2026-12-26"
     }
   ],
-  "findingsCount": 30,
+  "findingsCount": 27,
   "no_change": false,
   "warnings": [
     "fetch: feed[15] duplicate guid 'https://github.com/rockbenben/free-llm-intel#53-inferencenet' dropped (kept first)",
@@ -225,8 +207,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response",
-    "publish[30] dropped (over MAX_FINDINGS=30 cap)"
+    "verify: 页面抓取失败 Groq 限速文档：Remote end closed connection without response"
   ],
   "sources": {
     "openrouter": {
