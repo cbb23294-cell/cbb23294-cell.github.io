@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-26T07:13:59Z",
+  "generated_at": "2026-12-26T17:47:55Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -141,27 +141,9 @@
       "providerName": "额度变化 · DeepSeek：DeepSeek-V4.1-Flash-1017 已升级为 DeepSeek-V4.1-Flash-1214，调用方式保持不变；旧模型名仍可调用，但请求也会由该新版本提供服务，并按 Flash 价格计费。",
       "changeText": "free_models：**无免费模型层**，全量模型按量计费：`deepseek-flash`（DeepSeek-V4.1-Flash-1017，支持图像理解与思考模式）、`deepseek-v4-pro`（DeepSeek-V4-Pro-0813）；上下文 1M（最大输出 384K）、峰谷定价（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-flash 输出 8 高峰/4 空闲、缓存命中输入 0.04/0.02；deepseek-v4-pro 输出 27.0/13.5、缓存命中输入 0.30/0.15、旧模型名 `deepseek-v4-flash`、`deepseek-v4-flash-vision-exp` 对应模型已下线，调用自动由 DeepSeek-V4.1-Flash-1017 提供服务并按 Flash 计费 → **无免费模型层**，全量模型按量计费：`deepseek-flash`（DeepSeek-V4.1-Flash-1214，支持图像理解与思考模式）、`deepseek-v4-pro`（DeepSeek-V4-Pro-0813）；上下文 1M（最大输出 384K）、峰谷定价（元/百万 tokens，高峰为工作日 9:00–12:00、14:00–18:00，空闲半价）：deepseek-fla",
       "changeDate": "Wed, 16 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-26-moss",
-      "providerName": "复旦 MOSS",
-      "changeText": "MOSS-MOVA-1.1 限时免费结束，自 2026-12-28 15:00 开始计费，免费额度 0 → 付费",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-siliconflow",
-      "providerName": "硅基流动",
-      "changeText": "Xing4.0-29B 与 XingChenGSR-V1.0 两款模型从免费列表中移除",
-      "changeDate": "2026-12-26"
-    },
-    {
-      "guid": "refresh-2026-12-26-together-ai",
-      "providerName": "Together AI",
-      "changeText": "Tev1-4B-experimental 模型下架",
-      "changeDate": "2026-12-26"
     }
   ],
-  "findingsCount": 26,
+  "findingsCount": 23,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#14-硅基流动-silicon' dropped (kept first)",
