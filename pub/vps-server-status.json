@@ -1,15 +1,15 @@
 {
- "collectedAt": "2026-12-27T07:29:13Z",
+ "collectedAt": "2026-12-27T07:35:59Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-27T07:29:13Z",
+   "collectedAt": "2026-12-27T07:35:59Z",
    "cpuPct": 6.2,
-   "load1": 0.0,
-   "load5": 0.0,
+   "load1": 0.07,
+   "load5": 0.04,
    "load15": 0.0,
    "uptimeDays": 184.7,
    "memUsedMb": 441,
@@ -27,17 +27,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 137.078,
+     "latencyMs": 137.1,
      "packetLoss": 20.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 184.437,
+     "latencyMs": 186.407,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 184.392,
+     "latencyMs": 184.195,
      "packetLoss": 0.0
     }
    ]
@@ -47,13 +47,13 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-27T07:29:19Z",
-   "cpuPct": 4.8,
-   "load1": 0.0,
-   "load5": 0.0,
-   "load15": 0.0,
+   "collectedAt": "2026-12-27T07:36:12Z",
+   "cpuPct": 54.5,
+   "load1": 0.08,
+   "load5": 0.02,
+   "load15": 0.01,
    "uptimeDays": 40.7,
-   "memUsedMb": 513,
+   "memUsedMb": 503,
    "memTotalMb": 1775,
    "diskUsedGb": 6.7,
    "diskTotalGb": 39.3,
@@ -61,24 +61,24 @@
    "netMonthLimitGb": 100.0,
    "netRxTotalGb": 3.4,
    "netTxTotalGb": 2.5,
-   "netRxMbps": 0.13,
-   "netTxMbps": 0.02,
+   "netRxMbps": 0.17,
+   "netTxMbps": 0.03,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 24.476,
+     "latencyMs": 24.487,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 38.304,
+     "latencyMs": 38.076,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.252,
+     "latencyMs": 7.244,
      "packetLoss": 0.0
     }
    ]
