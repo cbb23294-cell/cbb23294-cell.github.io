@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-27T04:08:55Z",
+  "generated_at": "2026-12-27T07:35:00Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -155,33 +155,33 @@
       "changeDate": "Sat, 19 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-27-cohere",
-      "providerName": "Cohere",
-      "changeText": "Audio Transcriptions 限速 5 req/min → 20 req/min，每月总调用次数上限 1,000 次",
-      "changeDate": "2026-12-27"
-    },
-    {
       "guid": "refresh-2026-12-27-cloudflare-workers-ai",
       "providerName": "Cloudflare Workers AI",
-      "changeText": "免费可用模型范围收紧：@cf/zai-org/glm-5.3 等模型不再仅凭免费账户使用，需 Workers Paid 或预付 AI Gateway credits；免费共享额度保持每日 10,000 Neurons（UTC 0 点刷新）",
+      "changeText": "免费共享每日 10,000 Neurons 额度未变，但新增明确多款模型需 Workers Paid 或预付 AI Gateway credits，不能仅凭免费账户使用（如 @cf/moonshotai/kimi-k2.6、@cf/zai-org/glm-5.3 等）（依据：free-llm-intel 变更日志 2026-12-27 Cloudflare Workers AI）",
       "changeDate": "2026-12-27"
     },
     {
-      "guid": "refresh-2026-12-27-stepfun",
-      "providerName": "阶跃星辰",
-      "changeText": "StepAudio 3 四个 -preview ID 于 2026-12-31 失效迁移至正式 ID；step-router-v1 已于 12-22 下线",
+      "guid": "refresh-2026-12-27-cohere",
+      "providerName": "Cohere",
+      "changeText": "Trial Key Audio Transcriptions 限速 5 req/min → 20 req/min，并明确每月 1,000 次（依据：free-llm-intel 变更日志 2026-12-27 Cohere）",
       "changeDate": "2026-12-27"
     },
     {
-      "guid": "refresh-2026-12-27-siliconflow",
-      "providerName": "硅基流动",
-      "changeText": "模型下线：Xing4.0-29B（2026-12-04），XingChenGSR-V1.0（2026-12-25）；启用动态限流，不再沿用 L0-L5 固定权益；免费模型清单随定价调整",
+      "guid": "refresh-2026-12-27-github-copilot",
+      "providerName": "GitHub Copilot",
+      "changeText": "已验证学生可免费使用 Copilot Student；已验证教师及热门开源维护者可能有资格获 Copilot Pro；付费档位新增 Max（依据：free-llm-intel 变更日志 2026-12-27 GitHub Copilot）",
+      "changeDate": "2026-12-27"
+    },
+    {
+      "guid": "refresh-2026-12-27-jina-ai",
+      "providerName": "Jina AI",
+      "changeText": "新增免费模型 jina-embeddings-v4：基于 Qwen2.5-VL 研究许可，API 免费提供，仅限研究和非商用，吞吐受限（依据：free-llm-intel 变更日志 2026-12-27 Jina AI）",
       "changeDate": "2026-12-27"
     },
     {
       "guid": "refresh-2026-12-27-kiro",
       "providerName": "Kiro",
-      "changeText": "Free 模型表更新：开源权重模型可用（DeepSeek 3.2、MiniMax M2.1 等），Claude Sonnet 4.5 限量可用，Auto、Claude Sonnet 4.0 标记可用；按模型倍率消耗每月 50 Credits",
+      "changeText": "Free 档新增可用模型 Auto、Claude Sonnet 4.0，受每月 50 Credits 及平台限制（依据：free-llm-intel 变更日志 2026-12-27 Kiro）",
       "changeDate": "2026-12-27"
     }
   ],
@@ -223,9 +223,12 @@
     "fetch: feed[57] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
+    "verify: 页面抓取失败 free-llm-intel README：HTTP Error 503: Backend.max_conn reached",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
-    "publish[30] dropped (over MAX_FINDINGS=30 cap)"
+    "publish[30] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[31] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[32] dropped (over MAX_FINDINGS=30 cap)"
   ],
   "sources": {
     "openrouter": {
@@ -244,15 +247,16 @@
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
-    "attempt": 1
+    "path": "/v1/chat/completions",
+    "attempt": 3
   },
   "pages": [
     {
       "name": "free-llm-intel README",
       "url": "https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/README.md",
-      "ok": true,
-      "chars": 12006
+      "ok": false,
+      "chars": 0,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "free-llm-intel 变更日志",
