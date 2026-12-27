@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-27T11:31:57Z",
+  "generated_at": "2026-12-27T19:53:55Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -155,13 +155,31 @@
       "changeDate": "Sat, 19 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "refresh-2026-12-27-cloudflare-workers-ai",
+      "guid": "refresh-2026-12-28-cloudflare-workers-ai",
       "providerName": "Cloudflare Workers AI",
-      "changeText": "免费共享额度维持每日 10,000 Neurons，但官方明确部分需要 Workers Paid 或预付 AI Gateway credits 的模型不再仅凭免费账户可用。",
-      "changeDate": "2026-12-27"
+      "changeText": "部分模型（如 @cf/moonshotai/kimi-k2.6、@cf/moonshotai/kimi-k2.7-code、@cf/zai-org/glm-5.2、@cf/zai-org/glm-5.3、@cf/zai-org/glm-5.3-flash、@cf/deepseek-ai/deepseek-v4-flash-0731、@cf/deepseek-ai/deepseek-v4.1-flash-1017、@cf/deepseek-ai/deepseek-v4.1-flash-1214、@cf/deepseek-ai/deepseek-v4-pro-0813、@cfingmachines/inkling-2-small）不再免费，需 Workers Paid 或预付 AI Gateway credits",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-cohere",
+      "providerName": "Cohere",
+      "changeText": "Audio Transcriptions 试用速率从 5 req/min 提升至 20 req/min，每月 1,000 次免费调用",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-moss",
+      "providerName": "复旦 MOSS",
+      "changeText": "MOSS-MOVA-1.1 限时免费期截止至 2026-12-28 15:00，之后按费用计费",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-stepfun",
+      "providerName": "阶跃星辰 StepFun",
+      "changeText": "StepAudio 3 四个 preview ID 于 2026-12-31 失效，step-router-v1 于 12-22 下线，相关模型不再免费",
+      "changeDate": "2026-12-28"
     }
   ],
-  "findingsCount": 26,
+  "findingsCount": 29,
   "no_change": false,
   "warnings": [
     "fetch: feed[13] duplicate guid 'https://github.com/rockbenben/free-llm-intel#14-硅基流动-silicon' dropped (kept first)",
@@ -220,7 +238,7 @@
   "pool": {
     "ok": true,
     "path": "/v1/chat/completions",
-    "attempt": 3
+    "attempt": 1
   },
   "pages": [
     {
