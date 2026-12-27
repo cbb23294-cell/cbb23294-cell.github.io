@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-27T19:53:55Z",
+  "generated_at": "2026-12-27T21:50:11Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -153,33 +153,9 @@
       "providerName": "额度变化 · 通义千问 Qwen：新用户免费额度明确仅适用于华北 2（北京），其他地域调用按目标地域计费。",
       "changeText": "free_quota：新用户完成实名认证并首次开通千问AI平台后，大部分模型会自动获得独立的免费额度（通常每模型 100 万 Token），具体以权益页面显示为准；新模型上线仍会发放额度；部分模型额度下架后新用户不再获得，老用户可用至到期或耗尽 → 新用户完成实名认证并首次开通千问AI平台后，仅北京地域的部分模型会自动获得独立免费额度；其他地域调用按目标地域价格计费。",
       "changeDate": "Sat, 19 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-28-cloudflare-workers-ai",
-      "providerName": "Cloudflare Workers AI",
-      "changeText": "部分模型（如 @cf/moonshotai/kimi-k2.6、@cf/moonshotai/kimi-k2.7-code、@cf/zai-org/glm-5.2、@cf/zai-org/glm-5.3、@cf/zai-org/glm-5.3-flash、@cf/deepseek-ai/deepseek-v4-flash-0731、@cf/deepseek-ai/deepseek-v4.1-flash-1017、@cf/deepseek-ai/deepseek-v4.1-flash-1214、@cf/deepseek-ai/deepseek-v4-pro-0813、@cfingmachines/inkling-2-small）不再免费，需 Workers Paid 或预付 AI Gateway credits",
-      "changeDate": "2026-12-28"
-    },
-    {
-      "guid": "refresh-2026-12-28-cohere",
-      "providerName": "Cohere",
-      "changeText": "Audio Transcriptions 试用速率从 5 req/min 提升至 20 req/min，每月 1,000 次免费调用",
-      "changeDate": "2026-12-28"
-    },
-    {
-      "guid": "refresh-2026-12-28-moss",
-      "providerName": "复旦 MOSS",
-      "changeText": "MOSS-MOVA-1.1 限时免费期截止至 2026-12-28 15:00，之后按费用计费",
-      "changeDate": "2026-12-28"
-    },
-    {
-      "guid": "refresh-2026-12-28-stepfun",
-      "providerName": "阶跃星辰 StepFun",
-      "changeText": "StepAudio 3 四个 preview ID 于 2026-12-31 失效，step-router-v1 于 12-22 下线，相关模型不再免费",
-      "changeDate": "2026-12-28"
     }
   ],
-  "findingsCount": 29,
+  "findingsCount": 25,
   "no_change": false,
   "warnings": [
     "fetch: feed[13] duplicate guid 'https://github.com/rockbenben/free-llm-intel#14-硅基流动-silicon' dropped (kept first)",
@@ -217,6 +193,7 @@
     "fetch: feed[57] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
+    "verify: 页面抓取失败 free-llm-intel README：HTTP Error 503: Backend.max_conn reached",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
     "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
@@ -237,15 +214,16 @@
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
-    "attempt": 1
+    "path": "/chat/completions",
+    "attempt": 2
   },
   "pages": [
     {
       "name": "free-llm-intel README",
       "url": "https://raw.githubusercontent.com/rockbenben/free-llm-intel/main/README.md",
-      "ok": true,
-      "chars": 12006
+      "ok": false,
+      "chars": 0,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "free-llm-intel 变更日志",
