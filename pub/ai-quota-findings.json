@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-28T03:01:09Z",
+  "generated_at": "2026-12-28T04:51:13Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -151,11 +151,41 @@
     {
       "guid": "refresh-2026-12-28-jina-ai",
       "providerName": "Jina AI",
-      "changeText": "新用户 API Key 含一次性 10M tokens 免费额度（限非商用），此前未明确提供此免费额度。",
+      "changeText": "新用户免费 Key 领取条件变更：仅通过 jina.ai/api-key 人工创建且当日免费 Key 名额未用尽时才含一次性 10M tokens 免费额度；机器人、脚本、AI Agent 或控制台创建的 Key 不赠额（依据：free-llm-intel 变更日志 2026-12-28，官方定价页）",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-volcengine-doubao",
+      "providerName": "火山引擎 (火山方舟 / 豆包)",
+      "changeText": "旧 Coding Plan 活动链接失效，当前奖励未核实；新增 Agent Plan Small/Medium 邀请活动，截止 2026-12-31，仅为付费套餐抵扣券，非免费 API 额度（依据：free-llm-intel 变更日志 2026-12-28）",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-aliyun-qwen",
+      "providerName": "通义千问 (阿里云)",
+      "changeText": "旧云大使入口不可达，旧返利比例不予采信；2026 年 5 月起不再按等级确定返利，具体见每月官方规则，不认作千问 AI 平台免费额度（依据：free-llm-intel 变更日志 2026-12-28）",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-moonshot-kimi",
+      "providerName": "Kimi (月之暗面)",
+      "changeText": "首充测试券有效期由「未载明」明确为自代金券发放日起 3 个月，到期失效，适用范围仅 K3/K3.1 Pro（依据：free-llm-intel 变更日志 2026-12-28，官方帮助中心）",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-fireworks-ai",
+      "providerName": "Fireworks AI",
+      "changeText": "Inkling 2 Small 与 GLM-5.3-Flash 免费训练活动截止日由「截至 1 月 7 日」明确为 2027-01-07（依据：free-llm-intel 变更日志 2026-12-28）",
+      "changeDate": "2026-12-28"
+    },
+    {
+      "guid": "refresh-2026-12-28-ppio",
+      "providerName": "PPIO 派欧云 (分布式大模型算力)",
+      "changeText": "渠道专属 50 元券等促销实际到账、叠加、期限与范围待核实；Trae 邀请码 15 元资格待核（依据：free-llm-intel 变更日志 2026-12-28）",
       "changeDate": "2026-12-28"
     }
   ],
-  "findingsCount": 25,
+  "findingsCount": 30,
   "no_change": false,
   "warnings": [
     "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-jina-ai-read' dropped (kept first)",
@@ -195,7 +225,8 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "publish[30] dropped (over MAX_FINDINGS=30 cap)"
   ],
   "sources": {
     "openrouter": {
