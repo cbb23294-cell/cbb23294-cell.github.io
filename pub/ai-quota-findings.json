@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-28T21:15:29Z",
+  "generated_at": "2026-12-28T23:11:28Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -147,21 +147,9 @@
       "providerName": "额度变化 · Parallel Web API：明确 Launch 免费 MCP 无需账号与 Build 绑卡赠额为不同服务入口，维持 API 月赠 $5 条款。",
       "changeText": "free_quota：Build（Pay-as-you-go）：符合条件的绑卡组织每月自动获一笔 **$5 免费额度**，按各 API 单价抵扣；注册最高另赠 **$80**，另有最高 **$250 startup credits** → Launch：通过 Parallel MCP 免费使用个人 AI 工具的网页搜索，无需账号，限速随实际使用调整。Build（Pay-as-you-go）：符合条件的绑卡组织每月自动获 $5 免费额度，按各 API 单价抵扣；注册最高另赠 $80，另有最高 $250 startup credits。 free_models：Web 数据与搜索 API —— 共享每月 $5 额度。按最低单价计算，最多抵扣 5,000 次 Search 请求或 5,000 个 Extract URL；混用各 API 时按实际单价扣减 → Launch — 免费 MCP 网页搜索，非模型推理；按个人使用的可变限速。、Build Web 数据与搜索 API — 共享每月 $5 额度，最多抵扣 5,000 次 Search 请求或 5,000 个 Extract URL；混用按实际单价扣减。 preconditions：月度 $5 需绑卡，每张卡仅能为一个组织开通；Marketplace 和后付费组织不符合月度赠额资格 → Launch 免费 MCP 网页搜索无需账号。Bu",
       "changeDate": "Fri, 25 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2026-12-29-jina-ai",
-      "providerName": "Jina AI",
-      "changeText": "新用户 API Key 含一次性 10M tokens 免费额度（非商用），此前未提供此类免费额度",
-      "changeDate": "2026-12-29"
-    },
-    {
-      "guid": "refresh-2026-12-29-moss",
-      "providerName": "MOSS",
-      "changeText": "MOSS-MOVA-1.1 音视频生成免费额度截至 2026-12-28 15:00后转为付费，之前提供免费额度",
-      "changeDate": "2026-12-29"
     }
   ],
-  "findingsCount": 26,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[13] duplicate guid 'https://github.com/rockbenben/free-llm-intel#46-jina-ai-read' dropped (kept first)",
@@ -220,8 +208,8 @@
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
-    "attempt": 2
+    "path": "/chat/completions",
+    "attempt": 1
   },
   "pages": [
     {
