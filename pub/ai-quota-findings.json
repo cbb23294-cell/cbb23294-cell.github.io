@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-29T13:07:03Z",
+  "generated_at": "2026-12-29T15:10:02Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -192,9 +192,8 @@
     }
   },
   "pool": {
-    "ok": true,
-    "path": "/v1/chat/completions",
-    "attempt": 1
+    "ok": false,
+    "reason": "judge pool exhausted: /chat/completions (call 2): HTTP Error 502: Bad Gateway | /v1/chat/completions (call 2): HTTP Error 502: Bad Gateway | /chat/completions (call 3): HTTP Error 502: Bad Gateway | /v1/chat/completions (call 3): HTTP Error 502: Bad Gateway"
   },
   "pages": [
     {
@@ -242,7 +241,7 @@
       "chars": 24
     }
   ],
-  "judged": true,
+  "judged": false,
   "maxAgeSec": 259200,
   "cronIntervalSec": 86400
 }
