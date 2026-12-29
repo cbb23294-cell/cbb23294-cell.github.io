@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-29T06:43:49Z",
+  "generated_at": "2026-12-29T08:42:50Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -129,9 +129,21 @@
       "providerName": "额度变化 · Together AI：当前公开价表未能复核原列两款模型的零价权益；官方充值文档仍要求首次至少 15 美元，免费赠额不解除 Limited 档。",
       "changeText": "free_models：`Ternary Bonsai 27B` —— 输入与输出均定价为 **Free**（需充值门槛）、`Tev1 4B Experimental` —— 输出免费（Free），输入收取 **$0.042/1M tokens**（需充值门槛）、**平台调用限制**：官方计费文档明确平台不提供免费试用，使用前组织必须完成最低 $15 充值，且需保持正余额才能调用 API。 → 本次公开定价页未复核到原所列 Ternary Bonsai 27B / Tev1 4B Experimental 的有效零价模型权益，不将旧价格作为当前可用免费模型。、**平台调用限制**：组织首次充值至少 $15 后方能解除 Limited 档；免费赠额不计入门槛。",
       "changeDate": "Sat, 26 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-29-kimi-moonshot",
+      "providerName": "月之暗面 Kimi",
+      "changeText": "openai_compat models 添加 kimi-k3.2-flash；Kimi K3.2 Flash 已正式开放原生 API 接入说明",
+      "changeDate": "2026-12-29"
+    },
+    {
+      "guid": "refresh-2026-12-29-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "新增免费层模型：gemini-live-1、gemini-live-duplex-1；移除免费层：Gemini 4 Carbon、Gemini 4 Neon、Gemini 4 Argon、Genie 4、Gemini 3.1 Pro Preview、Gemini Omni Flash、Nano Banana 图像系列、Lyria 4",
+      "changeDate": "2026-12-29"
     }
   ],
-  "findingsCount": 21,
+  "findingsCount": 23,
   "no_change": false,
   "warnings": [
     "fetch: feed[8] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
@@ -193,7 +205,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/chat/completions",
+    "path": "/v1/chat/completions",
     "attempt": 1
   },
   "pages": [
