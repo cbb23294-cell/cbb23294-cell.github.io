@@ -1,43 +1,43 @@
 {
- "collectedAt": "2026-12-30T15:58:41Z",
+ "collectedAt": "2026-12-30T16:04:41Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-30T15:58:41Z",
-   "cpuPct": 9.4,
-   "load1": 0.11,
-   "load5": 0.08,
+   "collectedAt": "2026-12-30T16:04:41Z",
+   "cpuPct": 3.2,
+   "load1": 0.05,
+   "load5": 0.09,
    "load15": 0.08,
    "uptimeDays": 188.1,
-   "memUsedMb": 479,
+   "memUsedMb": 482,
    "memTotalMb": 1019,
    "diskUsedGb": 9.6,
    "diskTotalGb": 18.2,
-   "netMonthUsedGb": 393.9,
+   "netMonthUsedGb": 394.0,
    "netMonthLimitGb": 1074,
    "netRxTotalGb": 408.5,
-   "netTxTotalGb": 432.7,
-   "netRxMbps": 28.04,
-   "netTxMbps": 31.55,
+   "netTxTotalGb": 432.8,
+   "netRxMbps": 0.11,
+   "netTxMbps": 0.14,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 137.234,
+     "latencyMs": 139.583,
      "packetLoss": 40.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 185.178,
+     "latencyMs": 185.139,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 185.068,
+     "latencyMs": 184.58,
      "packetLoss": 20.0
     }
    ]
@@ -47,13 +47,13 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2026-12-30T15:58:46Z",
-   "cpuPct": 0.0,
+   "collectedAt": "2026-12-30T16:04:46Z",
+   "cpuPct": 4.5,
    "load1": 0.0,
    "load5": 0.0,
    "load15": 0.0,
    "uptimeDays": 44.1,
-   "memUsedMb": 511,
+   "memUsedMb": 477,
    "memTotalMb": 1775,
    "diskUsedGb": 6.7,
    "diskTotalGb": 39.3,
@@ -68,17 +68,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 23.874,
+     "latencyMs": 23.86,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 38.521,
+     "latencyMs": 38.509,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.078,
+     "latencyMs": 7.095,
      "packetLoss": 0.0
     }
    ]
