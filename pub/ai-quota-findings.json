@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-30T13:01:11Z",
+  "generated_at": "2026-12-30T15:10:12Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -141,9 +141,27 @@
       "providerName": "额度变化 · 阶跃星辰 StepFun：StepAudio 3 四个 preview ID 公告 12 月 31 日失效；Step Plan 的 step-router-v1 已于 12 月 22 日下线。",
       "changeText": "tier_caveats：原限免只覆盖指定模型，2026-11-23 中午起的官方新价表计费。、Step 5 Preview 仅缓存命中输入价格：2026-10-14 00:30 前已按量调用该模型的用户保留 0.35 元/百万 tokens；其他用户为 0.70 元，非缓存输入与输出另计费。、个人账户 V0（累计现金充值不足 ¥100）：并发 5、100 RPM、2,000,000 TPM；随充值档位提升，容量不足时官方可能临时调整。、DeepSeek V4.1 Flash 按低谷/高峰时段分别计费；高峰为北京时间工作日 09:00–12:00、14:00–18:00（不含中国法定节假日），其余为低谷。、收录依据：阶跃星辰自研 Step 系列与 StepAudio 语音模型，并提供 DeepSeek V4.1 Flash 的付费托管推理。 → 原限免只覆盖指定模型，2026-11-23 中午起的官方新价表计费。、Step 5 Preview 仅缓存命中输入价格：2026-10-14 00:30 前已按量调用该模型的用户保留 0.35 元/百万 tokens；其他用户为 0.70 元，非缓存输入与输出另计费。、个人账户 V0（累计现金充值不足 ¥100）：并发 5、100 RPM、2,000,000 TPM；随充值档位提升，容量不足时官方可能临时调整。、DeepSeek V4.1",
       "changeDate": "Sun, 27 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2026-12-30-iflytek-maas",
+      "providerName": "讯飞星辰 MaaS",
+      "changeText": "免费额度变更：注册后领取的 Spark-X2.6 10亿 Tokens 免费入口被移除，现仅提供 ¥2.9 购买 1亿 Tokens 尝鲜包（付费），原注册免费权益的领取资格、截止日及有效期待核实。",
+      "changeDate": "2026-12-30"
+    },
+    {
+      "guid": "refresh-2026-12-30-munito-ai",
+      "providerName": "Munito AI",
+      "changeText": "免费模型调整：deepseek-ai/deepseek-v4.1-flash-1214 保持每日 100 万 tokens 免费额度；old版 DeepSeek-V4.1-Flash-1017 已标弃用，不再计入免费额度；GLM-5.3-Flash 从免费名单移除，实际可用状态待核实。",
+      "changeDate": "2026-12-30"
+    },
+    {
+      "guid": "refresh-2026-12-30-volcengine-doubao",
+      "providerName": "豆包大模型",
+      "changeText": "免费推理试用模式说明变更：由原「接近免费额度暂停」改为「免费额度用尽后暂停服务」，避免产生额外推理费，具体计费规则以控制台为准。",
+      "changeDate": "2026-12-30"
     }
   ],
-  "findingsCount": 23,
+  "findingsCount": 26,
   "no_change": false,
   "warnings": [
     "fetch: feed[10] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
