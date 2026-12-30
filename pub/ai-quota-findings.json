@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-30T21:10:29Z",
+  "generated_at": "2026-12-30T22:26:30Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -184,7 +184,8 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "verify: 页面抓取失败 商汤日日新 Token Plan：<urlopen error _ssl.c:983: The handshake operation timed out>"
   ],
   "sources": {
     "openrouter": {
@@ -248,8 +249,9 @@
     {
       "name": "商汤日日新 Token Plan",
       "url": "https://platform.sensenova.cn/docs",
-      "ok": true,
-      "chars": 24
+      "ok": false,
+      "chars": 0,
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>"
     }
   ],
   "judged": true,
