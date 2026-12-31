@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-31T05:07:37Z",
+  "generated_at": "2026-12-31T06:25:37Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -131,31 +131,61 @@
       "changeDate": "Sun, 27 Dec 2026 00:00:00 +0000"
     },
     {
+      "guid": "refresh-2026-12-31-fireworks-ai",
+      "providerName": "Fireworks AI",
+      "changeText": "Serverless 价目新增 Kimi K3.2 Flash、Muse Spark Open Ultra-fast Preview、Nemotron 3.5 Super VL；均为付费。",
+      "changeDate": "2026-12-31"
+    },
+    {
       "guid": "refresh-2026-12-31-google-gemini",
       "providerName": "Google Gemini",
-      "changeText": "免费模型自动由 gemini-2.5-flash 切换至 gemini-3.5-flash-lite（含定率调整），原型号下架。免费层 grounding 查询每月 5000 次（共享），超额 $14/千次，默认每日上限 1500 次（太平洋时间午夜重置）。2026年3月起 $300 Google Cloud 试用金不可用于 Gemini API / AI Studio。",
+      "changeText": "Gemini 付费层搜索 grounding 的免费查询及超额计费单位为 search query，默认每日上限按 grounded API 请求计，不能混用。",
       "changeDate": "2026-12-31"
     },
     {
-      "guid": "refresh-2026-12-31-fudan-moss",
-      "providerName": "复旦MOSS",
-      "changeText": "模型 MOSS-MOVA-1.1 视频生成从免费转为付费，自 2026-12-28 15:00 北京时间开始计费，不再视为免费权益。",
+      "guid": "refresh-2026-12-31-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "DeepSeek V4.1 Flash 1214 输出定价从 $0.22 降至 $0.154/M tokens。",
       "changeDate": "2026-12-31"
     },
     {
-      "guid": "refresh-2026-12-31-qiniu-conatus",
+      "guid": "refresh-2026-12-31-modal",
+      "providerName": "Modal",
+      "changeText": "Modal Model APIs 价目新增 Kimi K3.2 Flash，现成模型 API 仍从首次请求计费。",
+      "changeDate": "2026-12-31"
+    },
+    {
+      "guid": "refresh-2026-12-31-moss",
+      "providerName": "复旦大学 MOSS (MOSI)",
+      "changeText": "MOSS-MOVA-1.1 480p/768p 视频生成付费价格下调至 ¥0.05/¥0.10 每秒；不是免费。",
+      "changeDate": "2026-12-31"
+    },
+    {
+      "guid": "refresh-2026-12-31-qiniu",
       "providerName": "七牛云 Conatus",
-      "changeText": "Conatus 大额活动截止日延长至 2027-01-31 23:59 北京时间，原每日 1 亿 Token 免费额度保持不变，活动期条件 unchanged。",
+      "changeText": "Conatus 活动续期至 2027 年 1 月 31 日 23:59 北京时间，原免费档及充值条件不变。",
+      "changeDate": "2026-12-31"
+    },
+    {
+      "guid": "refresh-2026-12-31-together-ai",
+      "providerName": "Together AI",
+      "changeText": "DeepSeek V4.1 Flash 1214 Spot 价格调整：输入 $0.075、缓存 $0.0015、输出 $0.30 每百万 tokens。",
       "changeDate": "2026-12-31"
     },
     {
       "guid": "refresh-2026-12-31-volcengine-doubao",
-      "providerName": "火山引擎",
-      "changeText": "免费推理试用模式说明由「接近免费额度暂停」改为「免费额度用尽后暂停服务」；新用户获取模型权限受限：glm-5.3、kimi-k2.8-preview、deepseek-v4-flash 均已于 2026-12-22/23 停止向新用户提供服务，建议使用 glm-5.4、kimi-k3.1-pro、deepseek-v4.1-flash。普通按量 Kimi-K3.2-Flash 在线推理缓存写入按成功写入 token 计费，不等于新增免费额度。",
+      "providerName": "豆包大模型",
+      "changeText": "付费 Agent Plan Large 及以上新增语音模型；补明免费在线推理不抵扣知识库费。",
+      "changeDate": "2026-12-31"
+    },
+    {
+      "guid": "refresh-2026-12-31-deepinfra",
+      "providerName": "DeepInfra",
+      "changeText": "Qwen4-35B-A3B 官方定价页显示未注明期限的 8 折优惠：每百万输入/缓存输入/输出 token 分别为 $0.048/$0.0024/$0.288；仍是付费推理。",
       "changeDate": "2026-12-31"
     }
   ],
-  "findingsCount": 25,
+  "findingsCount": 30,
   "no_change": false,
   "warnings": [
     "fetch: feed[13] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
@@ -198,7 +228,12 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "publish[30] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[31] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[32] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[33] dropped (over MAX_FINDINGS=30 cap)",
+    "publish[34] dropped (over MAX_FINDINGS=30 cap)"
   ],
   "sources": {
     "openrouter": {
