@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-31T15:40:36Z",
+  "generatedAt": "2026-12-31T17:21:58Z",
   "judged": true,
   "round": "deal-scan",
   "deals": [
     {
-      "title": "RackNerd 1GB VPS，年付 $21.99 限时优惠",
+      "title": "RackNerd 1GB VPS，年付特价",
       "provider": "RackNerd",
       "category": "server",
-      "specs": "1GB VPS；CPU、存储、流量及机房信息未在摘要中说明",
+      "specs": "1GB VPS；其他配置未注明",
       "gpuModel": "",
       "gpuVramGb": null,
       "ipType": "",
@@ -34,19 +34,19 @@
       "url": "https://lowendbox.com/blog/last-call-racknerds-december-giveaway-ends-tonight-get-a-1gb-vps-for-only-21-99-year/",
       "source": "LowEndBox",
       "testTarget": null,
-      "comment": "标价较低，但套餐细项和续费价未说明，购买前建议核验。",
+      "comment": "年付价格明确，适合预算有限且需求轻量的用户。",
       "isNewUserOnly": null,
       "requiresRealName": null,
       "renewalPriceAmount": null,
       "renewalPriceCurrency": "CNY",
-      "renewalNote": "续费价格未说明",
-      "foundDate": "2026-12-31"
+      "renewalNote": "",
+      "foundDate": "2027-01-01"
     },
     {
-      "title": "Godlike.Host 2GB KVM VPS，首年 $1.83/月优惠",
+      "title": "Godlike.Host 2GB KVM VPS，首年优惠",
       "provider": "Godlike.Host",
       "category": "server",
-      "specs": "2GB KVM VPS；CPU、存储、流量及机房信息未在摘要中说明",
+      "specs": "2GB KVM VPS；首年优惠，其他配置未注明",
       "gpuModel": "",
       "gpuVramGb": null,
       "ipType": "",
@@ -72,51 +72,13 @@
       "url": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
       "source": "LowEndBox",
       "testTarget": null,
-      "comment": "首年月价有吸引力，但需留意优惠即将结束且续费价未说明。",
-      "isNewUserOnly": null,
-      "requiresRealName": null,
-      "renewalPriceAmount": null,
-      "renewalPriceCurrency": "CNY",
-      "renewalNote": "标价为首年优惠，续费价格未说明",
-      "foundDate": "2026-12-31"
-    },
-    {
-      "title": "Porkbun · .COM 域名促销（售价未公示）",
-      "provider": "Porkbun",
-      "category": "domain",
-      "specs": ".COM 域名促销，具体价格与注册条件未注明",
-      "gpuModel": "",
-      "gpuVramGb": null,
-      "ipType": "",
-      "trafficQuota": "",
-      "domainTld": ".com",
-      "domainConditions": "促销价格及注册条件未注明",
-      "simType": "",
-      "simCountries": "",
-      "simDataGb": null,
-      "simDataUnlimited": false,
-      "simValidityDays": null,
-      "simNetwork": "",
-      "simIsKeepNumber": false,
-      "simKeepAnnualCost": null,
-      "simKeepCycleDays": null,
-      "simKeepRequirement": "",
-      "priceAmount": null,
-      "priceCurrency": "USD",
-      "pricePeriod": "year",
-      "memoryGb": null,
-      "cpuCores": null,
-      "region": "",
-      "url": "https://porkbun.com/event/christmas-domain-name-sale",
-      "source": "Porkbun",
-      "testTarget": "porkbun.com",
-      "comment": "标题明确标注 .COM 促销，具体售价需到页面核验。",
+      "comment": "首年月价有吸引力，但需留意优惠期限及续费价格。",
       "isNewUserOnly": null,
       "requiresRealName": null,
       "renewalPriceAmount": null,
       "renewalPriceCurrency": "CNY",
       "renewalNote": "",
-      "foundDate": "2026-12-31"
+      "foundDate": "2027-01-01"
     }
   ],
   "sourceResults": [
@@ -125,49 +87,49 @@
       "ok": true,
       "rateLimited": false,
       "count": 2,
-      "note": "已抓到 · 价格未公示；摘要仅提及新 VPS 产品线，未提供套餐价格或配置。"
+      "note": "已抓到 · 价格未公示；脚本直抓到 1 条 ServerHost VPS 新品公告，标题和摘要未提供价格、具体配置或优惠信息，未收录。"
     },
     {
       "source": "LowEndTalk",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增"
+      "note": "无新增：本批未提供候选。"
     },
     {
       "source": "RackNerd",
       "ok": true,
       "rateLimited": false,
       "count": 0,
-      "note": "已抓到 · 价格未公示（摘要为空）"
+      "note": "已抓到 · 价格未公示：仅有特价页链接，未提供价格或套餐信息。"
     },
     {
       "source": "Porkbun",
       "ok": true,
       "rateLimited": false,
-      "count": 1,
-      "note": "已抓到 · 价格未公示：本轮候选含 .COM SALE 页面，未提供售价。"
+      "count": 0,
+      "note": "已抓到 · 价格未公示：官网直抓发现 .COM 促销，但未见价格或有效期，本轮不收录。"
     },
     {
       "source": "Namecheap",
       "ok": false,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增：本批未提供候选。"
+      "note": "无新增：本轮直抓候选表未返回该来源的条目。"
     },
     {
       "source": "Airalo",
       "ok": true,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增：本轮抓到国家页面及价格，但缺少套餐规格，未收录"
+      "note": "无新增：候选仅列国家和价格，缺少流量及有效期等套餐信息，未收录。"
     },
     {
       "source": "Nomad eSIM",
       "ok": true,
       "rateLimited": false,
       "count": 0,
-      "note": "无新增（候选仅见常规套餐页，未能确认特价优惠）"
+      "note": "无新增：本批仅有套餐价格及介绍页，未发现可确认的优惠"
     },
     {
       "source": "Linux Do",
