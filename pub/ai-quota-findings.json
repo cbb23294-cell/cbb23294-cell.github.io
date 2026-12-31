@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-31T18:37:44Z",
+  "generated_at": "2026-12-31T19:52:43Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -129,33 +129,9 @@
       "providerName": "额度变化 · Cloudflare Workers AI：明确 Workers AI 需要付费计费方式的前沿模型范围，免费共享额度不变。",
       "changeText": "free_models：目录内可免费使用的模型共享 **每日 10,000 Neurons 免费额度**（官方定价页原文 “use a total of 10,000 Neurons per day at no charge”），UTC 0 点刷新；代表模型 `@cf/meta/llama-4-scout-17b`、`llama-3.3-70b-fp8`、`@cf/openai/gpt-oss-120b/20b`、`@cf/qwen/qwen3.8-27b` 等；部分模型（例如 `@cf/zai-org/glm-5.3`、`@cf/deepseek-ai/deepseek-v4.1-flash-1017`）**需 Workers Paid 或预付 AI Gateway credits** → 目录内可免费使用的模型共享 **每日 10,000 Neurons 免费额度**（官方定价页原文 “use a total of 10,000 Neurons per day at no charge”），UTC 0 点刷新；代表模型 `@cf/meta/llama-4-scout-17b`、`llama-3.3-70b-fp8`、`@cf/openai/gpt-oss-120b/20b`、`@cf/qwen/qwen3.8-27b` 等；部分模型（例如 `@cf/zai-org/glm-5.",
       "changeDate": "Sun, 27 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2027-01-01-qiniu-conatus",
-      "providerName": "七牛云 Conatus",
-      "changeText": "活动截止日 2026-12-31 → 2027-01-31（依据：free-llm-intel 变更日志 2026-12-31 七牛云 Conatus 条目；README 中亦标注 Conatus 限免至 2027-01-31）",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-iflytek-maas",
-      "providerName": "讯飞星辰 MaaS",
-      "changeText": "免费额度 原注册即领 Spark-X2.6 10亿 Tokens → 现活动页仅确认 ¥2.9 购买 1亿 Tokens 尝鲜包，原免费权益是否继续领取待核（依据：free-llm-intel 变更日志 2026-12-30 讯飞星辰 MaaS 条目）",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-munito-ai",
-      "providerName": "Munito AI",
-      "changeText": "免费模型目录 GLM-5.3-Flash 已不见于当前 Free 档限额目录，实际可用状态及额度待核；DeepSeek-V4.1-Flash-1017 已标弃用，仅保留 deepseek-v4.1-flash-1214 每日 100 万 tokens（依据：free-llm-intel 变更日志 2026-12-30 Munito AI 条目）",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-google-gemini",
-      "providerName": "Google Gemini",
-      "changeText": "模型下架/换代 旧“Gemini 1.5 Flash/Pro、Gemma 2、15 RPM/1500 RPD”等型号与数字均已换代或下架（依据：free-llm-intel 变更日志 2026-12-31 Google Gemini 条目）",
-      "changeDate": "2027-01-01"
     }
   ],
-  "findingsCount": 25,
+  "findingsCount": 21,
   "no_change": false,
   "warnings": [
     "fetch: feed[13] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
