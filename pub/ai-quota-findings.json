@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2026-12-31T22:47:43Z",
+  "generated_at": "2027-01-01T00:12:41Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -131,13 +131,25 @@
       "changeDate": "Mon, 28 Dec 2026 00:00:00 +0000"
     },
     {
+      "guid": "refresh-2027-01-01-fireworks-ai",
+      "providerName": "Fireworks AI",
+      "changeText": "Kimi K3.2 Flash Flex 缓存输入价格 $0.003/百万 tokens → 限时 $0.00/百万 tokens（至 2027-01-31）（依据：免费额度变更日志 2027-01-01 Fireworks AI 条目）",
+      "changeDate": "2027-01-01"
+    },
+    {
+      "guid": "refresh-2027-01-01-ppio",
+      "providerName": "PPIO 派欧云",
+      "changeText": "qwen/qwen3.5-397b-a17b、qwen/qwen3.6-35b-a3b 计划于 2027-01-19 10:00 下线（依据：免费额度变更日志 2027-01-01 PPIO 条目）",
+      "changeDate": "2027-01-01"
+    },
+    {
       "guid": "refresh-2027-01-01-v0-vercel",
       "providerName": "v0 by Vercel",
-      "changeText": "原免费生成上限每日 7 次且不限团队/个人区分，易误判为每月 210 次保证。现明确免费团队成员合计每天最多 7 次，每人跨所有免费团队及个人账户合计每天最多 7 次，任一上限达即暂停，两个上限均于 UTC 00:00 重置，不可折算为每月保证 210 次。",
+      "changeText": "Free 每日限制由“每日最多 7 条”细化为“免费团队合计每天 7 条，且每人跨团队/个人合计每天 7 条，任一达标即暂停”（依据：免费额度变更日志 2027-01-01 v0 by Vercel 条目）",
       "changeDate": "2027-01-01"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#41-fireworks-ai' dropped (kept first)",
