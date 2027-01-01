@@ -1,18 +1,18 @@
 {
- "collectedAt": "2027-01-01T18:18:11Z",
+ "collectedAt": "2027-01-01T18:23:59Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2027-01-01T18:18:11Z",
-   "cpuPct": 12.5,
-   "load1": 0.06,
-   "load5": 0.08,
-   "load15": 0.09,
-   "uptimeDays": 190.1,
-   "memUsedMb": 604,
+   "collectedAt": "2027-01-01T18:23:59Z",
+   "cpuPct": 9.7,
+   "load1": 0.19,
+   "load5": 0.11,
+   "load15": 0.1,
+   "uptimeDays": 190.2,
+   "memUsedMb": 606,
    "memTotalMb": 1019,
    "diskUsedGb": 9.8,
    "diskTotalGb": 18.2,
@@ -20,24 +20,24 @@
    "netMonthLimitGb": 1074,
    "netRxTotalGb": 436.6,
    "netTxTotalGb": 461.5,
-   "netRxMbps": 1.27,
-   "netTxMbps": 0.3,
+   "netRxMbps": 0.18,
+   "netTxMbps": 0.27,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 151.48,
-     "packetLoss": 40.0
+     "latencyMs": 152.036,
+     "packetLoss": 20.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 178.886,
+     "latencyMs": 178.808,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 182.79,
+     "latencyMs": 183.157,
      "packetLoss": 0.0
     }
    ]
@@ -47,8 +47,8 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2027-01-01T18:18:18Z",
-   "cpuPct": 4.5,
+   "collectedAt": "2027-01-01T18:24:03Z",
+   "cpuPct": 0.0,
    "load1": 0.0,
    "load5": 0.0,
    "load15": 0.0,
@@ -68,17 +68,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 24.979,
+     "latencyMs": 25.18,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 38.575,
+     "latencyMs": 38.631,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.076,
+     "latencyMs": 7.197,
      "packetLoss": 0.0
     }
    ]
