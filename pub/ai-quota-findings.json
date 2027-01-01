@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2027-01-01T03:46:57Z",
+  "generated_at": "2027-01-01T05:21:11Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -129,27 +129,9 @@
       "providerName": "额度变化 · 通义千问 (阿里云)：阿里云云大使产品返佣机制独立于千问 AI 平台的免费额度，不能跨产品套用。",
       "changeText": "invite_reward：旧云大使入口不可达，旧返利比例不予采信 → 阿里云云大使按符合条件的付费产品返佣，2026 年 5 月起不再按等级确定返利；具体产品与比例见每月官方规则。不能将其认作千问 AI 平台免费额度。",
       "changeDate": "Mon, 28 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "guid": "refresh-2027-01-01-fireworks-ai",
-      "providerName": "Fireworks AI",
-      "changeText": "Kimi K3.2 Flash Flex 缓存输入限时零价：$0.003/百万 tokens → $0.00/百万 tokens（至 2027-01-31，之后恢复 $0.003；仅适用 Flex）（依据：免费大模型额度变更日志 Fireworks AI 条目）",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-ppio",
-      "providerName": "PPIO 派欧云",
-      "changeText": "模型计划下线：qwen/qwen3.5-397b-a17b、qwen/qwen3.6-35b-a3b 可用 → 将于 2027-01-19 10:00 下线（依据：免费大模型额度变更日志 PPIO 条目）",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-v0-by-vercel",
-      "providerName": "v0 by Vercel",
-      "changeText": "Free 档限速规则变更：每日最多 7 条（单一限制）→ 免费团队成员合计每天最多 7 条；每人跨所有免费团队及个人账户合计每天最多 7 条，任一上限达到即暂停，UTC 00:00 重置（依据：免费大模型额度变更日志 v0 by Vercel 条目）",
-      "changeDate": "2027-01-01"
     }
   ],
-  "findingsCount": 24,
+  "findingsCount": 21,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#41-fireworks-ai' dropped (kept first)",
@@ -211,7 +193,7 @@
   },
   "pool": {
     "ok": true,
-    "path": "/v1/chat/completions",
+    "path": "/chat/completions",
     "attempt": 1
   },
   "pages": [
