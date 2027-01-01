@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2027-01-01T08:11:11Z",
+  "generated_at": "2027-01-01T09:37:10Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -133,53 +133,23 @@
     {
       "guid": "refresh-2027-01-01-fireworks-ai",
       "providerName": "Fireworks AI",
-      "changeText": "Kimi K3.2 Flash Flex 缓存输入限时零价至 2027-01-31",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-inference-net",
-      "providerName": "Inference.net",
-      "changeText": "DeepSeek V4.1 Flash 1214 按量输入、缓存输入和输出单价均上调",
+      "changeText": "Kimi K3.2 Flash Flex 缓存输入单价 $0.003/百万 tokens → $0.00/百万 tokens（限时至 2027-01-31，之后恢复 $0.003；仅适用 Flex 非 Standard/Spot）（依据：免费 LLM 额度情报变更日志 2027-01-01 Fireworks AI 条目）",
       "changeDate": "2027-01-01"
     },
     {
       "guid": "refresh-2027-01-01-ppio",
       "providerName": "PPIO 派欧云",
-      "changeText": "PPIO 公告两款 Qwen 模型的计划下线及替换 ID",
+      "changeText": "官方公告计划下架 `qwen/qwen3.5-397b-a17b`、`qwen/qwen3.6-35b-a3b`（北京时间 2027-01-19 10:00），建议迁移至 `qwen/qwen3.8-flash`、`qwen/qwen4-35b-a3b`（依据：免费 LLM 额度情报变更日志 2027-01-01 PPIO 派欧云 条目）",
       "changeDate": "2027-01-01"
     },
     {
       "guid": "refresh-2027-01-01-v0-vercel",
       "providerName": "v0 by Vercel",
-      "changeText": "明确 v0 Free 每日 7 条同时包含免费团队共享与个人跨账户两道限制",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-xai-grok",
-      "providerName": "xAI Grok",
-      "changeText": "Grok 5 Beta 新 API 五折定价与长上下文费率已经公布",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-qiniu",
-      "providerName": "七牛云 Conatus",
-      "changeText": "Conatus 活动续期至 2027 年 1 月 31 日 23:59 北京时间",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-together-ai",
-      "providerName": "Together AI",
-      "changeText": "DeepSeek V4.1 Flash 1214 Spot 价格调整",
-      "changeDate": "2027-01-01"
-    },
-    {
-      "guid": "refresh-2027-01-01-volcengine-doubao",
-      "providerName": "豆包大模型",
-      "changeText": "付费 Agent Plan Large 及以上新增语音模型；补明免费在线推理不抵扣知识库费",
+      "changeText": "Free 档每日 7 条限制细化：免费团队成员合计每天最多 7 条；每人跨所有免费团队及个人账户合计每天最多 7 条，任一上限达到即暂停，UTC 00:00 重置（依据：免费 LLM 额度情报变更日志 2027-01-01 v0 by Vercel 条目）",
       "changeDate": "2027-01-01"
     }
   ],
-  "findingsCount": 29,
+  "findingsCount": 24,
   "no_change": false,
   "warnings": [
     "fetch: feed[5] duplicate guid 'https://github.com/rockbenben/free-llm-intel#41-fireworks-ai' dropped (kept first)",
