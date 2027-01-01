@@ -1,43 +1,43 @@
 {
- "collectedAt": "2027-01-01T05:11:16Z",
+ "collectedAt": "2027-01-01T05:17:06Z",
  "servers": [
   {
    "serverId": 1,
    "ok": true,
    "error": "",
    "note": "KiwiVM API 桥接刷新（全量采集恢复前）；API 缺字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2027-01-01T05:11:16Z",
+   "collectedAt": "2027-01-01T05:17:06Z",
    "cpuPct": 6.2,
-   "load1": 0.28,
-   "load5": 0.28,
-   "load15": 0.31,
+   "load1": 0.85,
+   "load5": 0.52,
+   "load15": 0.38,
    "uptimeDays": 189.6,
-   "memUsedMb": 610,
+   "memUsedMb": 524,
    "memTotalMb": 1019,
    "diskUsedGb": 9.7,
    "diskTotalGb": 18.2,
-   "netMonthUsedGb": 5.7,
+   "netMonthUsedGb": 5.8,
    "netMonthLimitGb": 1074,
    "netRxTotalGb": 425.8,
    "netTxTotalGb": 450.3,
-   "netRxMbps": 0.14,
+   "netRxMbps": 0.17,
    "netTxMbps": 0.16,
    "gpuModel": null,
    "gpuPct": null,
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 153.42,
-     "packetLoss": 20.0
+     "latencyMs": 153.28,
+     "packetLoss": 40.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 183.504,
+     "latencyMs": 184.736,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 184.027,
+     "latencyMs": 183.536,
      "packetLoss": 0.0
     }
    ]
@@ -47,7 +47,7 @@
    "ok": true,
    "error": "",
    "note": "华为云 API 桥接刷新（ECS+CES）；API 无机内字段来源，机内字段靠 SSH 实采补齐；机内指标与三网 ping 经 SSH 实采（2026-12-22 恢复）",
-   "collectedAt": "2027-01-01T05:11:25Z",
+   "collectedAt": "2027-01-01T05:17:12Z",
    "cpuPct": 0.0,
    "load1": 0.0,
    "load5": 0.0,
@@ -68,17 +68,17 @@
    "threeNet": [
     {
      "carrier": "telecom",
-     "latencyMs": 25.212,
+     "latencyMs": 25.208,
      "packetLoss": 0.0
     },
     {
      "carrier": "unicom",
-     "latencyMs": 38.716,
+     "latencyMs": 38.556,
      "packetLoss": 0.0
     },
     {
      "carrier": "mobile",
-     "latencyMs": 7.08,
+     "latencyMs": 7.09,
      "packetLoss": 0.0
     }
    ]
