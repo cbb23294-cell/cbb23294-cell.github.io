@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2027-01-02T05:24:16Z",
+  "generated_at": "2027-01-02T09:53:19Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -20,6 +20,18 @@
       "guid": "https://github.com/rockbenben/free-llm-intel#52-munito-ai",
       "providerName": "额度变化 · Munito AI：官方 Free 档限额文档新增 OCR 页数规则：两个 OCR 模型分别按组织限速，无每日页数上限。",
       "changeText": "free_models：deepseek-ai/deepseek-v4.1-flash-1214 —— Free 档每日 100 万 tokens；单次输入输出合计最多 256,000 tokens；模型文档当前为 2.5 RPM、输入 250K TPM、输出 2K TPM。、deepseek-ai/deepseek-v4.1-flash-1017 —— 当前限额页仍列每日 100 万 tokens，已标弃用，旧 ID、别名、替换模型不重复计额。2026-12-22 公告曾列 GLM-5.3-Flash 同为每日 100 万 tokens，现行明确限额名单和模型目录已不再列该型号，实际可用状态及额度待核。其他适用聊天模型文档列每日 400 万，上线与资格以现行目录为准。 → deepseek-ai/deepseek-v4.1-flash-1214 —— Free 档每日 100 万 tokens；单次输入输出合计最多 256,000 tokens；模型文档当前为 2.5 RPM、输入 250K TPM、输出 2K TPM。、deepseek-ai/deepseek-v4.1-flash-1017 —— 当前限额页仍列每日 100 万 tokens，已标弃用，旧 ID、别名、替换模型不重复计额。2026-12-22 公告曾列 GLM-5.3-Flash 同为每日 100 万 toke",
+      "changeDate": "Sat, 02 Jan 2027 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#47-morph-labs",
+      "providerName": "额度变化 · Morph Labs：官方定价页列明 Amazon Ergo Uncensored 的现行模型 ID、付费定价与申请限制；Ultra $200/月当前标注售罄。旧模型 ID 是否仍可调用未确认。",
+      "changeText": "free_models：现行公开定价列出的托管开源模型（OpenAI 兼容，均为 1M 上下文）：`morph-kimik31`（Kimi K3.1 Pro）、`morph-glm54`（GLM-5.4）、`morph-glm53flash`（GLM-5.3-Flash）、`morph-dsv41flash-1214`（DeepSeek V4.1 Flash 1214）、`morph-ergo`（Amazon Ergo；$1.00 输入 / $0.03 缓存 / $3.00 输出每 1M）、`morph-qwen4-35b-a3b`（Qwen4 35B A3B）；标注 Gated 的变体须另行申请。旧每月 200 次免费请求当前适用范围未核实。付费 Ultra **$200/月** 的不限量范围明确为 Kimi K3.1 和 DeepSeek V4.1 Flash，不代表全模型不限量。、专用 API：Fast Apply `morph-v3-fast`（$0.80 输入 / $1.20 输出每 1M，262K）、`morph-v3-large`（$0.90 输入 / $1.90 输出每 1M，262K）、WarpGrep `morph-warp-grep-v2`（$0.80/100K，100K 上下文，Pro 为 1M）、Compact `morph-compact`（$0.20",
+      "changeDate": "Sat, 02 Jan 2027 00:00:00 +0000"
+    },
+    {
+      "guid": "https://github.com/rockbenben/free-llm-intel#7-小米-mimo",
+      "providerName": "额度变化 · 小米 MiMo：现行公开活动导航改为首充专享，旧大陆首次实名 ¥5 赠金领取条款未能复核，改为待核而非断言取消；独立邀请赠金 ¥10 及 TTS 限免维持。",
+      "changeText": "free_quota：中国大陆尚未领过注册赠金的用户，注册并首次完成实名认证后自动到账 **¥5 API 体验金**。每账号限一次，自到账起 **40 天**有效，可抵扣按量计费模型 API。 → **旧中国大陆首次实名认证 ¥5 API 体验金的现行领取资格待核实**（当前官网原注册链接未展示该条款）；独立邀请活动合资格大陆新用户（注册 3 天内，前 30 次绑定）绑定邀请码后双方各得 ¥10 API 体验金，到账后 40 天有效。 validity：注册赠金 **40 天**有效（自到账日起、先到期先扣）；TTS 系列与缓存写入为「**限时免费**」，官方未公布截止日 → 已发放的邀请赠金自到账起 40 天有效（先到期先扣）；TTS 系列与缓存写入为「限时免费」，官方未公布截止日。旧首次实名 ¥5 赠金能否新领待核。 tier_caveats：**平台按量计费，语言模型没有免费层**：免费只覆盖 TTS 系列与缓存写入（均标注「限时」）；`mimo-v2.6-pro` 等主力模型按 token 计费，或改走 Token Plan 订阅（个人版 ¥39 / ¥99 / ¥329 / ¥659 每月）、**「限时免费」官方未公布截止日**，随时可能转正式计费 —— 接入前先看定价页「TTS 系列」那行是否仍写「限时免费」、**注册赠金 40 天过期**（先到期先扣、赠金优先于现金）",
       "changeDate": "Sat, 02 Jan 2027 00:00:00 +0000"
     },
     {
@@ -119,37 +131,72 @@
       "changeDate": "Tue, 29 Dec 2026 00:00:00 +0000"
     },
     {
-      "guid": "https://github.com/rockbenben/free-llm-intel#46-jina-ai-reader--embeddings--reranker",
-      "providerName": "额度变化 · Jina AI：1000万免费 Token 限官网人工创建 Key，机器人、脚本、AI Agent、控制台创建及达到每日免费 Key 上限均不发放",
-      "changeText": "free_quota：新用户 API Key 含一次性 **10M tokens 免费额度**（官方定价页），免费赠额限非商用；额度用尽后可购买 token 包 → 新用户在 jina.ai/api-key 官网亲自创建 API Key，符合条件含一次性 **10M tokens 免费额度**，限非商用；机器人、脚本、AI Agent 或控制台创建的 Key 不赠额，达到当日免费 Key 上限时新 Key 也无额度；用尽后可购买 token 包。 preconditions：GitHub 账号登录获取 API Key，免绑定信用卡 → 通过 jina.ai/api-key 亲自创建 Key；仅人工创建且当日免费 Key 名额未用尽时含赠额，dashboard、机器人和脚本/AI agent 创建的 Key 不赠额；Reader 的免 Key 入口独立。",
-      "changeDate": "Mon, 28 Dec 2026 00:00:00 +0000"
+      "guid": "refresh-2027-01-02-deepinfra",
+      "providerName": "DeepInfra",
+      "changeText": "Gemini 3.7 Flash 按量输入及输出单价上调；现行免费权益不变。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-inference-net",
+      "providerName": "Inference.net",
+      "changeText": "Kimi K3.1 Pro 和 GLM-5.3 的按量价格上调，DeepSeek V4.1 Flash 1214 价格不变。",
+      "changeDate": "2027-01-02"
     },
     {
       "guid": "refresh-2027-01-02-munito-ai",
       "providerName": "Munito AI",
-      "changeText": "GLM-5.3-Flash 免费额度：每日 100 万 tokens → 已从现行明确限额名单和模型目录移除，实际可用状态及额度待核（依据：free-llm-intel 变更日志 2027-01-02 Munito AI 条目）",
+      "changeText": "官方 Free 档限额文档新增 OCR 页数规则：两个 OCR 模型分别按组织限速，无每日页数上限。",
       "changeDate": "2027-01-02"
     },
     {
-      "guid": "refresh-2027-01-02-munito-ai-2",
-      "providerName": "Munito AI",
-      "changeText": "Free 档 OCR 模型限速：无 → 新增 lightonai/lightonocr-3-4b、munito/ocr-auto，每组织每模型每分钟 1 页，闲置容量充足时各最高 4 页/分钟，单文档超 4 页返回 429，无每日页数上限（依据：free-llm-intel 变更日志 2027-01-02 Munito AI 条目）",
+      "guid": "refresh-2027-01-02-morph-labs",
+      "providerName": "Morph Labs",
+      "changeText": "官方定价页列明 Amazon Ergo Uncensored 的现行模型 ID、付费定价与申请限制；Ultra $200/月当前标注售罄。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-xiaomi-mimo",
+      "providerName": "小米 MiMo",
+      "changeText": "现行公开活动导航改为首充专享，旧大陆首次实名 ¥5 赠金领取条款未能复核，改为待核而非断言取消；独立邀请赠金 ¥10 及 TTS 限免维持。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-fireworks-ai",
+      "providerName": "Fireworks AI",
+      "changeText": "Kimi K3.2 Flash Flex 缓存输入限时零价至 2027-01-31，输入输出仍按量付费。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-google-gemini",
+      "providerName": "Google Gemini",
+      "changeText": "Gemini 付费层搜索 grounding 的免费查询及超额计费单位为 search query，默认每日上限按 grounded API 请求计，不能混用。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-ppio",
+      "providerName": "PPIO 派欧云",
+      "changeText": "PPIO 公告两款 Qwen 模型的计划下线及替换 ID。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-v0-vercel",
+      "providerName": "v0 by Vercel",
+      "changeText": "v0 Free 每日 7 条同时包含免费团队共享与个人跨账户两道限制。",
       "changeDate": "2027-01-02"
     }
   ],
-  "findingsCount": 22,
+  "findingsCount": 30,
   "no_change": false,
   "warnings": [
-    "fetch: feed[4] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
-    "fetch: feed[8] duplicate guid 'https://github.com/rockbenben/free-llm-intel#41-fireworks-ai' dropped (kept first)",
-    "fetch: feed[10] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
-    "fetch: feed[16] duplicate guid 'https://github.com/rockbenben/free-llm-intel#42-deepinfra' dropped (kept first)",
-    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-munito-ai' dropped (kept first)",
-    "fetch: feed[21] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
-    "fetch: feed[22] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
-    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
-    "fetch: feed[26] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
-    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#29-google-gemin' dropped (kept first)",
+    "fetch: feed[6] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
+    "fetch: feed[10] duplicate guid 'https://github.com/rockbenben/free-llm-intel#41-fireworks-ai' dropped (kept first)",
+    "fetch: feed[12] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
+    "fetch: feed[18] duplicate guid 'https://github.com/rockbenben/free-llm-intel#42-deepinfra' dropped (kept first)",
+    "fetch: feed[20] duplicate guid 'https://github.com/rockbenben/free-llm-intel#52-munito-ai' dropped (kept first)",
+    "fetch: feed[23] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
+    "fetch: feed[24] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
+    "fetch: feed[26] duplicate guid 'https://github.com/rockbenben/free-llm-intel#19-复旦-moss-mosi' dropped (kept first)",
+    "fetch: feed[28] duplicate guid 'https://github.com/rockbenben/free-llm-intel#6-火山引擎-火山方舟--豆包' dropped (kept first)",
     "fetch: feed[30] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[31] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[32] dropped (over MAX_FINDINGS=30 cap)",
@@ -181,7 +228,8 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
+    "publish[30] dropped (over MAX_FINDINGS=30 cap)"
   ],
   "sources": {
     "openrouter": {
@@ -195,7 +243,7 @@
     },
     "changesFeed": {
       "ok": true,
-      "items": 194
+      "items": 196
     }
   },
   "pool": {
