@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2027-01-02T09:53:19Z",
+  "generated_at": "2027-01-02T11:48:32Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -167,12 +167,6 @@
       "changeDate": "2027-01-02"
     },
     {
-      "guid": "refresh-2027-01-02-google-gemini",
-      "providerName": "Google Gemini",
-      "changeText": "Gemini 付费层搜索 grounding 的免费查询及超额计费单位为 search query，默认每日上限按 grounded API 请求计，不能混用。",
-      "changeDate": "2027-01-02"
-    },
-    {
       "guid": "refresh-2027-01-02-ppio",
       "providerName": "PPIO 派欧云",
       "changeText": "PPIO 公告两款 Qwen 模型的计划下线及替换 ID。",
@@ -181,7 +175,13 @@
     {
       "guid": "refresh-2027-01-02-v0-vercel",
       "providerName": "v0 by Vercel",
-      "changeText": "v0 Free 每日 7 条同时包含免费团队共享与个人跨账户两道限制。",
+      "changeText": "明确 v0 Free 每日 7 条同时包含免费团队共享与个人跨账户两道限制。",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-xai-grok",
+      "providerName": "xAI Grok",
+      "changeText": "Grok 5 Beta 新 API 五折定价与长上下文费率已经公布。",
       "changeDate": "2027-01-02"
     }
   ],
@@ -228,8 +228,7 @@
     "fetch: feed[58] dropped (over MAX_FINDINGS=30 cap)",
     "fetch: feed[59] dropped (over MAX_FINDINGS=30 cap)",
     "verify: 页面抓取失败 OpenRouter 免费模型与定价：HTTP Error 403: Forbidden",
-    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden",
-    "publish[30] dropped (over MAX_FINDINGS=30 cap)"
+    "verify: 页面抓取失败 Groq 限速文档：HTTP Error 403: Forbidden"
   ],
   "sources": {
     "openrouter": {
