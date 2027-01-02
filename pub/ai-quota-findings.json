@@ -1,7 +1,7 @@
 {
   "ok": true,
   "reason": "",
-  "generated_at": "2027-01-02T04:04:16Z",
+  "generated_at": "2027-01-02T05:24:16Z",
   "round": "ai-quota-refresh",
   "findings": [
     {
@@ -123,9 +123,21 @@
       "providerName": "额度变化 · Jina AI：1000万免费 Token 限官网人工创建 Key，机器人、脚本、AI Agent、控制台创建及达到每日免费 Key 上限均不发放",
       "changeText": "free_quota：新用户 API Key 含一次性 **10M tokens 免费额度**（官方定价页），免费赠额限非商用；额度用尽后可购买 token 包 → 新用户在 jina.ai/api-key 官网亲自创建 API Key，符合条件含一次性 **10M tokens 免费额度**，限非商用；机器人、脚本、AI Agent 或控制台创建的 Key 不赠额，达到当日免费 Key 上限时新 Key 也无额度；用尽后可购买 token 包。 preconditions：GitHub 账号登录获取 API Key，免绑定信用卡 → 通过 jina.ai/api-key 亲自创建 Key；仅人工创建且当日免费 Key 名额未用尽时含赠额，dashboard、机器人和脚本/AI agent 创建的 Key 不赠额；Reader 的免 Key 入口独立。",
       "changeDate": "Mon, 28 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "guid": "refresh-2027-01-02-munito-ai",
+      "providerName": "Munito AI",
+      "changeText": "GLM-5.3-Flash 免费额度：每日 100 万 tokens → 已从现行明确限额名单和模型目录移除，实际可用状态及额度待核（依据：free-llm-intel 变更日志 2027-01-02 Munito AI 条目）",
+      "changeDate": "2027-01-02"
+    },
+    {
+      "guid": "refresh-2027-01-02-munito-ai-2",
+      "providerName": "Munito AI",
+      "changeText": "Free 档 OCR 模型限速：无 → 新增 lightonai/lightonocr-3-4b、munito/ocr-auto，每组织每模型每分钟 1 页，闲置容量充足时各最高 4 页/分钟，单文档超 4 页返回 429，无每日页数上限（依据：free-llm-intel 变更日志 2027-01-02 Munito AI 条目）",
+      "changeDate": "2027-01-02"
     }
   ],
-  "findingsCount": 20,
+  "findingsCount": 22,
   "no_change": false,
   "warnings": [
     "fetch: feed[4] duplicate guid 'https://github.com/rockbenben/free-llm-intel#54-inferencenet' dropped (kept first)",
